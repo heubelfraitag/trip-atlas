@@ -98079,7 +98079,7 @@
           "id": "d6-2c",
           "time": "09:45",
           "title": "Mizunosato checkout",
-          "description": "Before you check out, hand the big bags to the front desk for the Yamato Kyoto Gion office (held for pickup, code 162620); the Japanese card is on Confirmations → Luggage. Keep the receipt. Check-out is strictly before 10:00. Take the hotel's free 10:00 shuttle to Kawaguchiko Station with the carry-ons.",
+          "description": "Before you check out, hand the big bags to the front desk for the Yamato Kyoto Gion office (held for pickup, code 162620); the Japanese card is on Confirmations → Luggage. Keep the receipt. Check-out is strictly before 10:00. Keep your backpacks with you. Request the taxi in Uber (or GO / DiDi) about 15–20 minutes before you want to leave; destination 新倉山浅間公園 (Arakurayama Sengen Park).",
           "category": "hotel",
           "lat": 35.510469,
           "lng": 138.7567048,
@@ -98091,118 +98091,42 @@
                 35.510469
               ],
               [
-                138.76861,
-                35.49833
+                138.8013852,
+                35.5012626
               ]
             ],
-            "durationMin": 8,
+            "durationMin": 20,
             "mode": "taxi"
           }
         },
         {
-          "id": "d6-kst",
-          "time": "10:10",
-          "title": "Kawaguchiko Station — lockers, train to Shimoyoshida",
-          "category": "transit",
-          "lat": 35.49833,
-          "lng": 138.76861,
-          "mapsQuery": "河口湖駅",
-          "description": "Put the carry-ons in a coin locker. Take the Fujikyu line toward Otsuki, two stops to Shimoyoshida (下吉田), about 13 minutes. A local train is listed at 10:32, arriving 10:45; confirm on the departure board. Suica works.",
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                138.76861,
-                35.49833
-              ],
-              [
-                138.8032647,
-                35.4976962
-              ]
-            ],
-            "durationMin": 13,
-            "mode": "subway"
-          }
-        },
-        {
-          "id": "d6-shimo",
-          "time": "10:45",
-          "title": "Shimoyoshida Station",
-          "category": "transit",
-          "lat": 35.4976962,
-          "lng": 138.8032647,
-          "mapsQuery": "下吉田駅",
-          "description": "Follow the signs for Arakurayama Sengen Park / Chureito Pagoda, about 10 minutes on foot to the base of the hill.",
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                138.8032647,
-                35.4976962
-              ],
-              [
-                138.8013852,
-                35.5012626
-              ]
-            ],
-            "durationMin": 15,
-            "mode": "walk"
-          }
-        },
-        {
           "id": "d6-pagoda",
-          "time": "11:00",
-          "title": "Chureito Pagoda (新倉山浅間公園)",
+          "time": "10:15",
+          "title": "Chureito Pagoda (新倉山浅間公園) — taxi drop-off",
           "category": "temple",
           "lat": 35.5012626,
           "lng": 138.8013852,
           "mapsQuery": "新倉山浅間公園 忠霊塔",
-          "description": "The five-storey pagoda with Mt Fuji behind it. 398 stone steps up from the shrine; a gentler zigzag path runs alongside if you'd rather. The observation deck is just above the pagoda (open 8:30–17:15). It gets crowded late morning, so allow about an hour including the climb.",
+          "description": "Show the driver: 新倉山浅間公園 (忠霊塔). Ask to be dropped at the park entrance by the shrine. The five-storey pagoda with Mt Fuji behind it: 398 stone steps up, or a gentler zigzag path alongside. The observation deck is just above the pagoda (open 8:30–17:15). Arriving around 10:15 beats the late-morning crowd. Then walk about 17 minutes south to Honchō Street.",
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
                 138.8013852,
                 35.5012626
-              ],
-              [
-                138.8030264,
-                35.4914464
-              ]
-            ],
-            "durationMin": 18,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d6-matsuya",
-          "time": "12:10",
-          "title": "Matcha at Matsuya Fujiyoshida",
-          "category": "food",
-          "lat": 35.4914464,
-          "lng": 138.8030264,
-          "mapsQuery": "Matsuya Fujiyoshida まつや 下吉田",
-          "address": "3-13-6 Shimoyoshida, Fujiyoshida",
-          "description": "Freshly whisked matcha and matcha dessert on tatami, upstairs in the owner's traditional house; one reviewer praises the Mt Fuji view from the window. Opens 12:00. Looks like a small souvenir shop from outside. Google 4.8 (109); too few Tabelog reviews to rate. Food can be slow, so stick to drinks and sweets.",
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                138.8030264,
-                35.4914464
               ],
               [
                 138.804085,
                 35.492682
               ]
             ],
-            "durationMin": 3,
+            "durationMin": 17,
             "mode": "walk"
           }
         },
         {
           "id": "d6-hikawa",
-          "time": "12:50",
+          "time": "11:35",
           "title": "Hikawa Clock Shop — watch hunt",
           "category": "shop",
           "lat": 35.492682,
@@ -98228,13 +98152,13 @@
         },
         {
           "id": "d6-honcho",
-          "time": "13:20",
+          "time": "12:00",
           "title": "Honchō Street — the Mt Fuji street photo",
           "category": "walk",
           "lat": 35.4926106,
           "lng": 138.8038045,
           "mapsQuery": "本町二丁目商店街 富士吉田",
-          "description": "The retro shopping street with Mt Fuji towering at the end, right outside the clock shop. Traffic wardens manage the crossing, so shoot from the pavement. Optional before the train: Harukiya Getteki-an, 300 m south, for a matcha affogato to go (9:30–18:00), with Harukiya Coffee Roastery next door (10:00–17:00).",
+          "description": "The retro shopping street with Mt Fuji towering at the end, right outside the clock shop. Traffic wardens manage the crossing, so shoot from the pavement. Optional: Harukiya Getteki-an, 300 m south, for a matcha affogato to go (9:30–18:00), with Harukiya Coffee Roastery next door (10:00–17:00).",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -98243,69 +98167,45 @@
                 35.4926106
               ],
               [
-                138.8032647,
-                35.4976962
+                138.8030264,
+                35.4914464
               ]
             ],
-            "durationMin": 8,
+            "durationMin": 3,
             "mode": "walk"
           }
         },
         {
-          "id": "d6-back",
-          "time": "13:50",
-          "title": "Shimoyoshida Station — train back",
-          "category": "transit",
-          "lat": 35.4976962,
-          "lng": 138.8032647,
-          "mapsQuery": "下吉田駅",
-          "description": "About 8 minutes' walk north from Honchō Street. Trains to Kawaguchiko run roughly twice an hour; check the board. Gekkōji Station is about the same distance to the west if a train is due there sooner.",
+          "id": "d6-matsuya",
+          "time": "12:10",
+          "title": "Matcha at Matsuya Fujiyoshida",
+          "category": "food",
+          "lat": 35.4914464,
+          "lng": 138.8030264,
+          "mapsQuery": "Matsuya Fujiyoshida まつや 下吉田",
+          "address": "3-13-6 Shimoyoshida, Fujiyoshida",
+          "description": "Freshly whisked matcha and matcha dessert on tatami, upstairs in the owner's traditional house; one reviewer praises the Mt Fuji view from the window. Opens 12:00. Looks like a small souvenir shop from outside. Google 4.8 (109); too few Tabelog reviews to rate. Food can be slow, so stick to drinks and sweets. When you're done, request a taxi in Uber / GO / DiDi straight to FUFU: ふふ河口湖 山梨県富士河口湖町河口字水口2211-1 (about 20–25 minutes).",
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
-                138.8032647,
-                35.4976962
-              ],
-              [
-                138.76861,
-                35.49833
-              ]
-            ],
-            "durationMin": 13,
-            "mode": "subway"
-          }
-        },
-        {
-          "id": "d6-kst2",
-          "time": "14:15",
-          "title": "Kawaguchiko Station — collect bags, taxi to FUFU",
-          "category": "transit",
-          "lat": 35.49833,
-          "lng": 138.76861,
-          "mapsQuery": "河口湖駅",
-          "description": "Pick up the carry-ons from the locker and take a taxi from the rank, about 10–15 minutes. Show: ふふ河口湖 山梨県富士河口湖町河口字水口2211-1.",
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                138.76861,
-                35.49833
+                138.8030264,
+                35.4914464
               ],
               [
                 138.7599385,
                 35.5282327
               ]
             ],
-            "durationMin": 12,
+            "durationMin": 25,
             "mode": "taxi"
           }
         },
         {
           "id": "d6-2d",
-          "time": "14:35",
+          "time": "13:30",
           "title": "Arrive FUFU Kawaguchiko",
-          "description": "Carry-ons only (the big bags went to Kyoto from Lakeland this morning). Check-in is from 15:00; if the suite isn't ready, wait in the lobby lounge. Ask for a 3rd-floor room, beds pushed together, mention the honeymoon, and confirm the massage booking.",
+          "description": "Backpacks only (the big bags went to Kyoto from Lakeland this morning). Standard check-in is 15:00; arrive early and wait in the lobby lounge if the suite isn't ready. Ask for a 3rd-floor room, beds pushed together, mention the honeymoon, and confirm the massage booking.",
           "category": "hotel",
           "lat": 35.5282327,
           "lng": 138.7599385
