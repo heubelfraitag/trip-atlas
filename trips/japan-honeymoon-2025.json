@@ -164,6 +164,7 @@
         "payment": "$589.19 total (~$147/night) via Booking.com — check the booking for whether it has been charged yet.",
         "meals": "None — it's an apartment hotel.",
         "warnings": [
+          "Entrance code: 1150 → E. Then go to the reception desk on the 1st floor. Your room number and entry instructions appear in the pre-check-in link only after 4:00 PM on Nov 30 (pre-check-in already done).",
           "The PIN is confidential — it can modify or cancel the booking.",
           "Verify before arrival: daily housekeeping, higher-floor request (Higashi-oji road noise), private entrance.",
           "5 min walk to Yasaka Shrine; 14 min to Kiyomizu via Sannenzaka/Ninenzaka."
@@ -98342,7 +98343,7 @@
           "id": "d7-4",
           "time": "17:00",
           "title": "Hotel check-in",
-          "description": "Apartment Hotel 11 Yasaka (Higashiyama).",
+          "description": "Apartment Hotel 11 Yasaka (Higashiyama). Entrance code: 1150 → E, then the reception desk on the 1st floor. Room number and entry instructions unlock in the pre-check-in link after 4:00 PM. Afterwards, the Yamato Gion office for the bags is a 2–3 minute walk west and closes at 7:00 PM.",
           "category": "hotel",
           "lat": 34.99244,
           "lng": 135.7564,
