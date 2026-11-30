@@ -98548,7 +98548,7 @@
     {
       "date": "2026-12-01",
       "dayNumber": 8,
-      "theme": "Gion to Nishiki, then the Philosopher's Path",
+      "theme": "Gion to Nishiki, then Nanzen-ji and the Philosopher's Path",
       "city": "Kyoto",
       "activities": [
         {
@@ -98716,7 +98716,7 @@
           "lng": 135.764723,
           "mapsQuery": "錦市場",
           "address": "Nishikikōji-dōri, Nakagyō",
-          "description": "Kyoto's Kitchen: about 390 m of covered arcade and some 120 stalls, trading here for 400 years. You've just eaten, so graze: KAI's tako tamago (baby octopus with a quail egg), Konnamonja soy-milk donuts, free pickle samples, fresh yuba, matcha soft serve. Eat at the stall you bought from; walking while eating is discouraged. Walk it west and come back.",
+          "description": "Kyoto's Kitchen: about 390 m of covered arcade and some 120 stalls, trading here for 400 years. You've just eaten, so graze: KAI's tako tamago (baby octopus with a quail egg), Konnamonja soy-milk donuts, free pickle samples, fresh yuba, matcha soft serve. Eat at the stall you bought from; walking while eating is discouraged. Walk it west; the brewery is halfway along.",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -98725,43 +98725,43 @@
                 35.0050258
               ],
               [
-                135.7668546,
-                35.0082205
+                135.764734,
+                35.0054372
               ]
             ],
-            "durationMin": 7,
+            "durationMin": 2,
             "mode": "walk"
           }
         },
         {
-          "id": "d8-thrift",
-          "time": "12:55",
-          "title": "Thrift along Teramachi and Shinkyōgoku",
-          "category": "shop",
-          "lat": 35.0082205,
-          "lng": 135.7668546,
-          "mapsQuery": "LOWECO by JAM 京都",
-          "address": "Teramachi / Shinkyōgoku arcades around Rokkaku-dōri, Nakagyō",
-          "description": "Walk north through the covered arcades; the vintage shops cluster around Rokkaku-dōri. Low-price picks: LOWECO by JAM (JAM's budget shop, Google 4.8 from 151, from 11:00), BLUE 2nd upstairs nearby (one reviewer says everything is ¥1,650; opens 12:00), and the big JAM Kyoto shop (4.6 from 267). Big Time and Achuu are curated and pricey; look, don't buy. This is the flexible stop: leave by 13:30.",
+          "id": "d8-brewery",
+          "time": "12:50",
+          "title": "Rest stop — Spring Valley Brewery Kyoto",
+          "category": "bar",
+          "lat": 35.0054372,
+          "lng": 135.764734,
+          "mapsQuery": "スプリングバレーブルワリー 京都",
+          "address": "587-2 Tominokōji-dōri, Nakagyō (a few steps north of Nishiki Market)",
+          "description": "Sit down for 40 minutes. A brewery inside a converted townhouse with big exposed beams, a few steps off the middle of the market. The pairing set is six small beers, each with a matched snack; good to split after the omurice. Open 11:30–23:00. Tabelog 3.58 (1,033), Google 4.3 (2,318). Leave by 13:35 and walk up the Teramachi arcade; the low-price vintage shops (LOWECO by JAM, BLUE 2nd) are on the way around Rokkaku-dōri if you want a quick look.",
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
-                135.7668546,
-                35.0082205
+                135.764734,
+                35.0054372
               ],
               [
                 135.7683106,
                 35.0103311
               ]
             ],
-            "durationMin": 4,
+            "durationMin": 10,
             "mode": "walk"
           }
         },
         {
           "id": "d8-honnoji",
-          "time": "13:32",
+          "time": "13:45",
           "title": "Honnō-ji — where Nobunaga's story ended",
           "category": "temple",
           "lat": 35.0103311,
@@ -98787,7 +98787,7 @@
         },
         {
           "id": "d8-subway",
-          "time": "13:50",
+          "time": "13:57",
           "title": "Tōzai subway — Kyoto Shiyakusho-mae → Keage",
           "category": "transit",
           "lat": 35.0109265,
@@ -98813,7 +98813,7 @@
         },
         {
           "id": "d8-incline",
-          "time": "14:00",
+          "time": "14:05",
           "title": "Keage Incline and the twisted tunnel",
           "category": "walk",
           "lat": 35.0105678,
@@ -98839,7 +98839,7 @@
         },
         {
           "id": "d8-sanmon",
-          "time": "14:10",
+          "time": "14:15",
           "title": "Nanzen-ji — climb the Sanmon gate",
           "category": "temple",
           "lat": 35.0112984,
@@ -98865,7 +98865,7 @@
         },
         {
           "id": "d8-aqueduct",
-          "time": "14:40",
+          "time": "14:45",
           "title": "Suirokaku — the brick aqueduct",
           "category": "walk",
           "lat": 35.0105815,
@@ -98891,7 +98891,7 @@
         },
         {
           "id": "d8-otoyo",
-          "time": "15:05",
+          "time": "15:08",
           "title": "Philosopher's Path — Ōtoyo Shrine",
           "category": "temple",
           "lat": 35.0182042,
@@ -98917,14 +98917,14 @@
         },
         {
           "id": "d8-honenin",
-          "time": "15:28",
-          "title": "Hōnen-in",
+          "time": "15:30",
+          "title": "Hōnen-in — the end of the walk",
           "category": "temple",
           "lat": 35.0240638,
           "lng": 135.7973229,
           "mapsQuery": "法然院",
           "address": "30 Shishigatani Goshonodanchō, Sakyō",
-          "description": "The quiet one most people walk past. A moss-thatched gate, then two raked white-sand mounds you pass between to purify yourself. Free, gate closes at 16:00. The novelist Tanizaki is buried in the cemetery. Google 4.5 (2,157).",
+          "description": "The quiet one most people walk past, and your turnaround. A moss-thatched gate, then two raked white-sand mounds you pass between to purify yourself. Free; the gate closes at 16:00. The novelist Tanizaki is buried in the cemetery. Google 4.5 (2,157). Afterwards walk down to the road below (Shishigatani-dōri) and take a taxi, or call one with Uber or GO. If you're running late, skip Ōtoyo Shrine on the way here.",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -98933,50 +98933,50 @@
                 35.0240638
               ],
               [
-                135.7982058,
-                35.0270213
-              ]
-            ],
-            "durationMin": 6,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d8-ginkakuji",
-          "time": "15:45",
-          "title": "Ginkaku-ji — the Silver Pavilion",
-          "category": "temple",
-          "lat": 35.0270213,
-          "lng": 135.7982058,
-          "mapsQuery": "銀閣寺",
-          "address": "2 Ginkakujichō, Sakyō",
-          "description": "Built from 1482 as the retirement villa of the shogun Ashikaga Yoshimasa. It was never covered in silver. See the Sea of Silver Sand and its flat-topped cone, then take the moss-garden loop up the hill for the view back over the pavilion. ¥500. December hours are 9:00–16:30, so be through the gate by 15:50. Afterwards walk down the shop-lined approach and take a taxi from the main road at the bottom (or call one with Uber or GO).",
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.7982058,
-                35.0270213
-              ],
-              [
                 135.7745134,
                 35.0055745
               ]
             ],
-            "durationMin": 18,
+            "durationMin": 15,
             "mode": "taxi"
           }
         },
         {
           "id": "d8-shirakawa",
-          "time": "16:50",
+          "time": "16:15",
           "title": "Shirakawa canal and Tatsumi Bridge at dusk",
           "category": "walk",
           "lat": 35.0055745,
           "lng": 135.7745134,
           "mapsQuery": "祇園 巽橋",
           "address": "Gion Shirakawa, Higashiyama",
-          "description": "Have the taxi drop you at Tatsumi Bridge (巽橋). Willows, a stone bridge and wooden teahouses over the canal, with the lanterns coming on just after sunset (about 16:45). Do NOT photograph geiko or maiko. The apartment is 10 minutes' walk through Yasaka Shrine. Dinner is open tonight."
+          "description": "Have the taxi drop you at Tatsumi Bridge (巽橋). Willows, a stone bridge and wooden teahouses over the canal, in the last light before sunset (about 16:45). Do NOT photograph geiko or maiko. The bar is 8 minutes' walk south, on the way home.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7745134,
+                35.0055745
+              ],
+              [
+                135.7769579,
+                35.0026416
+              ]
+            ],
+            "durationMin": 8,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d8-bar",
+          "time": "16:45",
+          "title": "Bar Craft Club Kyoto (BAR CRAFT倶楽部)",
+          "category": "bar",
+          "lat": 35.0026416,
+          "lng": 135.7769579,
+          "mapsQuery": "BAR CRAFT倶楽部 京都",
+          "address": "570-209 Gionmachi Minamigawa, Higashiyama (alley on the Yamato office block)",
+          "description": "Feet up before dinner. A cocktail and whisky bar in a Gion alley, three minutes from the apartment. Tell the bartender what you like and they build the drink; deep Japanese whisky shelf, English spoken. There is a cover charge. Opens 16:00 on Tuesday, closed Wednesdays. Google 4.9 (734). Dinner is open tonight."
         }
       ]
     },
