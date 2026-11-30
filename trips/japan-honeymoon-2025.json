@@ -98490,19 +98490,44 @@
                 35.0040157
               ],
               [
+                135.7685803,
+                35.0069832
+              ]
+            ],
+            "durationMin": 10,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d7-round1",
+          "time": "20:45",
+          "title": "Round One Kyoto Kawaramachi — arcade",
+          "category": "experience",
+          "lat": 35.0069832,
+          "lng": 135.7685803,
+          "mapsQuery": "ラウンドワン 京都河原町店",
+          "description": "Six floors on Kawaramachi-dori, about 10 minutes' walk from Issen Yōshoku across the Shijō bridge. Claw machines on the ground floor, then arcade and rhythm games, basketball hoops, bowling and karaoke higher up. Open until 6:00 AM tonight, so no rush. Machines take ¥100 coins; change machines inside. Google 3.7 (2,039).",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7685803,
+                35.0069832
+              ],
+              [
                 135.77531,
                 35.00343
               ]
             ],
-            "durationMin": 4,
+            "durationMin": 13,
             "mode": "walk"
           }
         },
         {
           "id": "d7-7",
-          "time": "21:00",
+          "time": "22:15",
           "title": "Hanamikoji, Gion",
-          "description": "Lantern-lit machiya street on the way home. Do NOT photograph geiko/maiko. From here it's about 8 minutes on foot to the apartment, past Yasaka Shrine with its lanterns lit. (Yoramu sake bar is closed on Mondays; it's open Wed–Sat from 18:00 if you want it another night.)",
+          "description": "Lantern-lit machiya street on the walk home from the arcade, back over the Shijō bridge. Do NOT photograph geiko/maiko. From here it's about 8 minutes on foot to the apartment, past Yasaka Shrine with its lanterns lit. (Yoramu sake bar is closed on Mondays; it's open Wed–Sat from 18:00 if you want it another night.)",
           "category": "walk",
           "lat": 35.00343,
           "lng": 135.77531,
