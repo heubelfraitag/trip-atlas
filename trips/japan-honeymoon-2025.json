@@ -171,7 +171,8 @@
         ],
         "phoneNote": "No front-desk line is listed for this building. The operator (HIWIN, Osaka office) is +81 6-6211-1680 — call only for problems, and never give it to a taxi: it's an Osaka number, so the car's navigation would route to Osaka. For a taxi, show the 日本語 address, which includes the building name メゾーン叡和.",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Apartment+Hotel+11+Yasaka%2C+487+Shimokawaracho%2C+Higashiyama%2C+Kyoto"
-      }
+      },
+      "wakeNote": "It's an apartment hotel with no breakfast, so eat at the first stop. Reception is on the 1st floor, and checkout on Dec 4 is by 10:00."
     },
     {
       "id": "hotel-osaka",
@@ -98547,7 +98548,7 @@
     {
       "date": "2026-12-01",
       "dayNumber": 8,
-      "theme": "Kimono + Kaiseki",
+      "theme": "Nishiki Market + Kaiseki",
       "city": "Kyoto",
       "activities": [
         {
@@ -98615,29 +98616,18 @@
           "lng": 135.78,
           "address": "484 Shimokawaracho, Higashiyama-ku, Kyoto",
           "routeToNext": {
-            "format": "polyline",
-            "data": "orstE{ov{XKiBjBc@HAALG|C?L@Hb@xCHfAAP@pA?lB?N?D?V@Pm@PSFK?K?MA{@Ik@GCn@APEjAC|AAxC?`@?\\?jB@jF?T?Z?|@?dA?R?L?N?F@H?P?F?dC?X@fA?R?H@H?B?J@jC@fAt@?d@Ad@?lAAJ?Z?J@HBH@HBJDPFh@R\\NxAl@`@PJDNFhDtAJDDBGTCJAJAH?VAzCJPBP?lB@hC@~C@jC@J@dC?nA?bA?T?^UjA?F?~CF?`DAP@`@?d@D~@@r@?`CBAi@?CAuB?G",
-            "durationMin": 26,
-            "distanceM": 2198,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d8-5",
-          "time": "14:00",
-          "title": "Yumeyakata kimono rental",
-          "description": "4 hr rental.",
-          "category": "experience",
-          "costPerPerson": 5500,
-          "currency": "JPY",
-          "lat": 34.9978,
-          "lng": 135.7619,
-          "address": "353 Shiogamacho, Shimogyo-ku, Kyoto 600-8104",
-          "routeToNext": {
-            "format": "polyline",
-            "data": "onrtE{~r{XAoC?kCBoC?mCCqCAG?gC?yC?WKC_DcA}@YSGDYDy@?S@S@GMIBGRkAEuD@G?MMEA?eDkAcFqBoEmBOISKkAc@kAc@_AUOCy@Oi@IGA?O?M?S?eA?}@?[?UAkF?kB?]?a@@yCB}ADkA@QBo@]QME]K@]EIEIS_@OQWS[[KMKOCGCGCI?I?M?MHcAF_A@IBIDCFEDAB?DAD?bARH@DABADADABCDCF[PgABWBy@@G?EBG@EBGBEBCBERAHH\\jG",
-            "durationMin": 25,
-            "distanceM": 2076,
+            "format": "geojson",
+            "data": [
+              [
+                135.78,
+                35.0033
+              ],
+              [
+                135.7787,
+                35.0036
+              ]
+            ],
+            "durationMin": 8,
             "mode": "walk"
           }
         },
@@ -100051,12 +100041,6 @@
       "priority": "weeks-2"
     },
     {
-      "id": "c8",
-      "title": "Yumeyakata kimono rental · Day 8",
-      "detail": "Gion branch + hair styling add-on.",
-      "priority": "weeks-2"
-    },
-    {
       "id": "c9",
       "title": "Camellia tea ceremony · Day 8 (6 PM English)",
       "priority": "weeks-2"
@@ -100120,7 +100104,7 @@
     {
       "id": "wl-kyoto-perfume",
       "title": "My Only Fragrance · custom perfume",
-      "description": "90-min experience: smell ~20 scents, pick 4-5, they blend a custom perfume for you both, named. ~¥9,500 pp. Could fit Day 8 afternoon (squeeze before/after kimono) or Day 11 morning. Walk-in possible but reservations smarter.",
+      "description": "90-min experience: smell ~20 scents, pick 4-5, they blend a custom perfume for you both, named. ~¥9,500 pp. Could fit Day 8 afternoon or Day 11 morning. Walk-in possible but reservations smarter.",
       "address": "Gion-Shijo area, Kyoto",
       "category": "experience",
       "city": "Kyoto",
