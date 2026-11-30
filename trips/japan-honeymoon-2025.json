@@ -98548,83 +98548,55 @@
     {
       "date": "2026-12-01",
       "dayNumber": 8,
-      "theme": "Nishiki Market + Kaiseki",
+      "theme": "Gion to Nishiki, then the Philosopher's Path",
       "city": "Kyoto",
       "activities": [
         {
-          "id": "d8-0a",
-          "time": "08:30",
-          "title": "Nishiki Market",
-          "description": "Kyoto's Kitchen — 400m covered arcade, ~120 shops. Most open 9:30-10:00 (verify your weekday — many close Wed). Mid-morning grazing + the trip's real knife-shopping anchor:\n\n**KNIVES (the anchor — open 9:00 sharp)**\n1. **Aritsugu** ⭐ — founded 1560 (originally swordsmiths). Free name/initial engraving on the blade. Gyuto (chef's), santoku (lighter), petty (compact for luggage), or the signature **hammered-copper tamagoyaki pan** (tin-lined). Get there 9:00; engraving takes 30-45min.\n\n**SAVORY**\n2. **KAI (Kyo Saiki)** — iconic Tako Tamago (baby octopus with quail egg). KAI is the original.\n3. **Daiyasu** — oysters raw/grilled/fried, standing counter, locals' choice.\n4. **Nishiki Konomonoten / tsukemono stalls** — 30+ varieties of Kyoto pickles with free samples (try senmaizuki sliced turnip).\n5. **Kyoyuba Senmaruya** — fresh yuba (tofu skin) sashimi.\n6. **Toriiwaro / Torisei** — chicken skewers from Kyoto free-range birds.\n7. **Curry pan stalls** — fresh-fried curry bread (generic, multiple).\n\n**SWEET**\n8. **Konnamonja** ⭐ — soy milk donuts + soy milk soft serve; run by tofu shop Kyotofu Fujino. Locals love this.\n9. **Shogoin Yatsuhashi** (Nishiki branch) — cinnamon-rice triangles raw + baked.\n10. **Strawberry daifuku / ichigo mochi vendors** (seasonal).\n11. **Mochi-yaki stalls** — grilled mochi on stick.\n12. **Matcha soft serve** — multiple vendors including a Tsujiri-style.\n\nTop 3 if pressed: **Aritsugu (knife engraving) → KAI Tako Tamago → Konnamonja soy donut.**",
-          "address": "Nishiki-koji, Nakagyo Ward, Kyoto",
-          "category": "food",
-          "lat": 35.00497,
-          "lng": 135.76467,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "a|stEuqs{XlFAP??OAaB?U?Q?uB?MAgAAa@?m@?OGeIAUAmAAgAAkC?K?CAI?I?SAgA?Y?eC?G?QAI?G?O?M?S?eA?}@?[?UAkF?kB?]?a@@yCB}ADkA@QBo@j@Fz@HL@J?J?RGl@Qh@MBGBKf@qBn@sBl@E\\Cd@?`BIPAB?B?`AMBA`@EN?@EN?z@AJ?@CxABN@?I?_BC{A?KAc@?gCVAPAd@MJA",
-            "durationMin": 24,
-            "distanceM": 2017,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d8-0",
-          "time": "10:00",
-          "title": "% Arabica Higashiyama",
-          "description": "First stop — minimalist Kyoto coffee with view of Yasaka Pagoda. Leave the hotel ~8 AM, ~20-30 min by taxi/bus.",
-          "category": "food",
-          "lat": 34.9994,
-          "lng": 135.7799,
-          "address": "87-5 Hoshino-cho, Higashiyama-ku, Kyoto 605-0853",
-          "routeToNext": {
-            "format": "polyline",
-            "data": "cyrtEkov{X?HJ?J@Ac@?gC?IAI?U?gAAIAKAKWaFAO@I?IBGBEDCDALEHCPENC^Eh@El@G`BMB?t@Af@CN?HBTf@F`@RbAH^^rA@JQtCx@@Na@@E?E@c@@I@GF]Hm@Fk@Dg@Fc@@A@ABAB?l@JBB?B?DA^ALAJHB@?@ABEDS@O@Q?[?CWQACAEHqBBOT}@DMFIFEFGBAB@NNFm@@K@EB[?Q@u@DCPELA",
-            "durationMin": 10,
-            "distanceM": 861,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d8-3",
-          "time": "11:30",
-          "title": "Kiyomizu-dera",
-          "description": "Wooden stage over Higashiyama.",
+          "id": "d8-yasaka",
+          "time": "09:45",
+          "title": "Yasaka Shrine",
           "category": "temple",
-          "costPerPerson": 500,
-          "currency": "JPY",
-          "lat": 34.9949,
-          "lng": 135.7851,
-          "address": "1-294 Kiyomizu, Higashiyama-ku, Kyoto 605-0862",
-          "routeToNext": {
-            "format": "polyline",
-            "data": "y_rtEamw{XM@QDEBAt@?PCZADAJGl@OOCAC@GFGDGHELU|@CNIpB@D@BVP?B?ZAPANERCDA@A?IC@K@M@_@?E?CCCm@KC?C@A@A@Gb@Ef@Gj@Il@G\\AFAHAb@?DADO`@y@APuCAK_@sAI_@ScAGa@Ug@ICO?g@Bu@@C?aBLm@Fi@D_@DOBQDIBMDE@EBCDCF?HAH@NV`F@J@J@H?fA?T@H?H?fC@b@KAK?SAM?kACq@Ae@AC?EAE?S?a@AC?UA{@Au@C_@A{@ACCAEBgBAC?CCCCA_@CgBKC?]AW@I@kBb@JhB",
-            "durationMin": 16,
-            "distanceM": 1304,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d8-4",
-          "time": "12:45",
-          "title": "Hisago oyakodon",
-          "description": "Chicken + egg over rice.\n\n**BACKUP LUNCH OPTIONS** if Hisago line is brutal (60-90min waits common):\n- **Okutan Kiyomizu** — oldest yudofu in Kyoto (1635), Sannenzaka/Ninenzaka intersection. ¥3,000 set.\n- **Akoya Chaya** (Ninenzaka) — ochazuke buffet with 20+ pickles. Cheap, fast — best bailout.\n- **Omen Kodaiji** — fat udon dipping noodles, locals + Anthony Bourdain favorite.\n- **Higashiyama Yuuzu** — Miyama yuba workshop restaurant, locals' yuba pick.\n- **Junsei Okabe-ya** — tofu + yuba kaiseki right at Kiyomizu base, garden seating.",
-          "category": "food",
-          "costPerPerson": 1500,
-          "currency": "JPY",
-          "lat": 35.0033,
-          "lng": 135.78,
-          "address": "484 Shimokawaracho, Higashiyama-ku, Kyoto",
+          "lat": 35.0036559,
+          "lng": 135.7785534,
+          "mapsQuery": "八坂神社",
+          "address": "625 Gionmachi Kitagawa, Higashiyama",
+          "description": "Two minutes from the apartment and open around the clock. Walk in past the lantern-hung dance stage, then look for Utsukushi Gozen-sha, a small side shrine to three goddesses of beauty with a spring that visitors dab on their skin. Leave by the west gate onto Shijō and turn down Hanamikoji, which is nearly empty at this hour.",
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
-                135.78,
-                35.0033
+                135.7785534,
+                35.0036559
               ],
               [
-                135.7787,
-                35.0036
+                135.7735632,
+                35.0000363
+              ]
+            ],
+            "durationMin": 9,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d8-kenninji",
+          "time": "10:00",
+          "title": "Kennin-ji — Kyoto's oldest Zen temple",
+          "category": "temple",
+          "lat": 35.0000363,
+          "lng": 135.7735632,
+          "mapsQuery": "建仁寺",
+          "address": "584 Komatsuchō, Higashiyama",
+          "description": "Founded in 1202 by the monk Eisai, who brought both Zen and tea-drinking back from China. Shoes off, then sit beside the raked gardens, see the Wind and Thunder Gods screen (a replica; the original is a National Treasure), and cross to the Dharma Hall for the Twin Dragons painted across the whole ceiling. Open 10:00–16:30, about ¥800, photos allowed. Allow 40 minutes. Google 4.5 (9,872).",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7735632,
+                35.0000363
+              ],
+              [
+                135.7724632,
+                35.0034444
               ]
             ],
             "durationMin": 8,
@@ -98632,83 +98604,381 @@
           }
         },
         {
-          "id": "d8-6",
-          "time": "15:30",
-          "title": "Yasaka Shrine",
-          "category": "temple",
-          "lat": 35.0036,
-          "lng": 135.7787,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "}qstEyjv{X]kGjBc@HAALG|C?L@Hb@xCHfAAP@pA?lB?N?D?V@P?P?@Dj@U`A]rAERANANALEjAI~A}@KgA?QIUI}AC_CKMAK?aBIK?E?Q?G?kA@y@GQAGAa@CQAUCSAc@Cw@Cw@GSAAZ@n@",
-            "durationMin": 9,
-            "distanceM": 732,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d8-7",
-          "time": "16:00",
-          "title": "Shirakawa geisha district",
-          "description": "Willow-lined canal. Map opens at Tatsumi Bridge — iconic Shirakawa photo spot.",
+          "id": "d8-minamiza",
+          "time": "10:50",
+          "title": "Minamiza and the Shijō bridge",
           "category": "walk",
-          "lat": 35.00795,
-          "lng": 135.77508,
-          "address": "Tatsumi Bridge, Gion Shirakawa, Higashiyama, Kyoto",
+          "lat": 35.0034444,
+          "lng": 135.7724632,
+          "mapsQuery": "南座",
+          "address": "Shijō Ōhashi east end, Higashiyama",
+          "description": "Japan's oldest kabuki theatre, on the spot by the river where the dancer Izumo no Okuni started kabuki in 1603; the current building dates from 1929. Her statue stands across the road at the corner of the bridge. Cross the Shijō bridge over the Kamo River for the view north to the hills.",
           "routeToNext": {
-            "format": "polyline",
-            "data": "aottEgqu{XAo@@[R@v@Fv@Bb@BR@TBP@`@BF@P@x@FjAAF?P?D?J?`BHJ?L@~BJ|ABTH?a@@yCB}ADkA@QBo@j@Fz@HL@J?J?RGl@Qh@MBGBKf@qBn@sBl@E\\C?}AJuD^@t@BH?",
-            "durationMin": 13,
-            "distanceM": 1093,
+            "format": "geojson",
+            "data": [
+              [
+                135.7724632,
+                35.0034444
+              ],
+              [
+                135.7710439,
+                35.0039339
+              ]
+            ],
+            "durationMin": 3,
             "mode": "walk"
           }
         },
         {
-          "id": "d8-8",
-          "time": "18:00",
-          "title": "Camellia tea ceremony",
-          "description": "45 min English session.",
-          "category": "experience",
-          "costPerPerson": 3000,
-          "currency": "JPY",
-          "lat": 34.9978,
-          "lng": 135.7818,
-          "address": "349-12 Masuyacho, Higashiyama-ku, Kyoto",
+          "id": "d8-pontocho",
+          "time": "11:00",
+          "title": "Pontochō alley and the Takase canal",
+          "category": "walk",
+          "lat": 35.0039339,
+          "lng": 135.7710439,
+          "mapsQuery": "先斗町",
+          "address": "Pontochō, Nakagyō",
+          "description": "A lane just wide enough for two people, lined with wooden teahouses and restaurants, most still shuttered in the morning, which makes it easy to look at. One block west runs the Takase River, a canal dug in 1611 for flat-bottomed cargo boats. Wander until it's time for lunch; Kawaramachi-dōri is two minutes on.",
           "routeToNext": {
-            "format": "polyline",
-            "data": "enrtEyyv{XCDMPEJKNABCBABC@ABC@C@C?A@C?C?U?}@FaAB@|@M@MBe@LQ@W@?fC@b@?JBzA?~A?HALIjDGhA?HCZRBlBP?NOjGEnAEnBEpBAp@Cf@Ex@?FCXANIhAKrAGr@AJb@FN?R@d@@J?CJCN_@~DMtAEn@?HAHA^ALAXJDnF`BzDtAbBh@x@Td@LXFB@ALCTADUnCAF?F?b@Ct@AXGz@EhAi@YDy@Ds@Fg@LeAWEC?MAe@G",
-            "durationMin": 19,
-            "distanceM": 1621,
+            "format": "geojson",
+            "data": [
+              [
+                135.7710439,
+                35.0039339
+              ],
+              [
+                135.7695881,
+                35.0022493
+              ]
+            ],
+            "durationMin": 6,
             "mode": "walk"
           }
         },
         {
-          "id": "d8-9",
-          "time": "19:30",
-          "title": "Giro Giro Hitoshina kaiseki",
-          "description": "Reserve ~1 month ahead.",
+          "id": "d8-omurice",
+          "time": "11:30",
+          "title": "Omurice at Shokudō Days (食堂デイズ)",
           "category": "food",
-          "costPerPerson": 8000,
-          "currency": "JPY",
-          "lat": 34.9962,
-          "lng": 135.7677,
-          "address": "420-7 Nambacho, Nishikiyamachidori-Matsubara-sagaru, Shimogyo-ku, Kyoto"
+          "lat": 35.0022493,
+          "lng": 135.7695881,
+          "mapsQuery": "食堂デイズ 京都",
+          "address": "2F Shikisai Kawaramachi Bldg, Kawaramachi-dōri Shijō-sagaru, Shimogyō",
+          "description": "The soft omelet on ketchup rice that you slit open with a knife yourself. Two kinds: classic and the white omurice. Lunch is 11:30–13:30 only and there are 23 seats, so be at the door at 11:30. It's on the 2nd floor behind a sliding door that looks closed. One reviewer says lunch is cash only. Closed Wed and Thu. Tabelog 3.47 (138), Google 4.6 (267).",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7695881,
+                35.0022493
+              ],
+              [
+                135.7672983,
+                35.0050475
+              ]
+            ],
+            "durationMin": 7,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d8-tenmangu",
+          "time": "12:15",
+          "title": "Nishiki Tenmangū shrine",
+          "category": "temple",
+          "lat": 35.0050475,
+          "lng": 135.7672983,
+          "mapsQuery": "錦天満宮",
+          "address": "537 Nakanochō, Nakagyō",
+          "description": "A lantern-filled shrine wedged between shops at the east end of the market. Look up at the stone torii on the approach: its ends run straight into the buildings on both sides. Rub the bronze ox and taste the spring water. Five minutes.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7672983,
+                35.0050475
+              ],
+              [
+                135.764723,
+                35.0050258
+              ]
+            ],
+            "durationMin": 3,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d8-nishiki",
+          "time": "12:20",
+          "title": "Nishiki Market",
+          "category": "food",
+          "lat": 35.0050258,
+          "lng": 135.764723,
+          "mapsQuery": "錦市場",
+          "address": "Nishikikōji-dōri, Nakagyō",
+          "description": "Kyoto's Kitchen: about 390 m of covered arcade and some 120 stalls, trading here for 400 years. You've just eaten, so graze: KAI's tako tamago (baby octopus with a quail egg), Konnamonja soy-milk donuts, free pickle samples, fresh yuba, matcha soft serve. Eat at the stall you bought from; walking while eating is discouraged. Walk it west and come back.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.764723,
+                35.0050258
+              ],
+              [
+                135.7668546,
+                35.0082205
+              ]
+            ],
+            "durationMin": 7,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d8-thrift",
+          "time": "12:55",
+          "title": "Thrift along Teramachi and Shinkyōgoku",
+          "category": "shop",
+          "lat": 35.0082205,
+          "lng": 135.7668546,
+          "mapsQuery": "LOWECO by JAM 京都",
+          "address": "Teramachi / Shinkyōgoku arcades around Rokkaku-dōri, Nakagyō",
+          "description": "Walk north through the covered arcades; the vintage shops cluster around Rokkaku-dōri. Low-price picks: LOWECO by JAM (JAM's budget shop, Google 4.8 from 151, from 11:00), BLUE 2nd upstairs nearby (one reviewer says everything is ¥1,650; opens 12:00), and the big JAM Kyoto shop (4.6 from 267). Big Time and Achuu are curated and pricey; look, don't buy. This is the flexible stop: leave by 13:30.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7668546,
+                35.0082205
+              ],
+              [
+                135.7683106,
+                35.0103311
+              ]
+            ],
+            "durationMin": 4,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d8-honnoji",
+          "time": "13:32",
+          "title": "Honnō-ji — where Nobunaga's story ended",
+          "category": "temple",
+          "lat": 35.0103311,
+          "lng": 135.7683106,
+          "mapsQuery": "本能寺",
+          "address": "522 Shimohonnōjimaechō, Nakagyō",
+          "description": "In 1582 the warlord Oda Nobunaga, close to unifying Japan, was betrayed by his general Akechi Mitsuhide and died as Honnō-ji burned. The temple was rebuilt on this site a few years later; Nobunaga's mausoleum is at the back. Grounds free, open 6:00–17:00, right off the arcade. Ten minutes.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7683106,
+                35.0103311
+              ],
+              [
+                135.7693484,
+                35.0109265
+              ]
+            ],
+            "durationMin": 2,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d8-subway",
+          "time": "13:50",
+          "title": "Tōzai subway — Kyoto Shiyakusho-mae → Keage",
+          "category": "transit",
+          "lat": 35.0109265,
+          "lng": 135.7693484,
+          "mapsQuery": "京都市役所前駅",
+          "address": "Kyoto Shiyakusho-mae Station (Tōzai line)",
+          "description": "Eastbound platform, trains for Rokujizō or Biwako-Hamaōtsu; both stop at Keage. Three stops (Sanjō Keihan, Higashiyama, Keage), about 5 minutes, ¥220, IC card works. At Keage take Exit 1.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7693484,
+                35.0109265
+              ],
+              [
+                135.7888729,
+                35.0105678
+              ]
+            ],
+            "durationMin": 5,
+            "mode": "subway"
+          }
+        },
+        {
+          "id": "d8-incline",
+          "time": "14:00",
+          "title": "Keage Incline and the twisted tunnel",
+          "category": "walk",
+          "lat": 35.0105678,
+          "lng": 135.7888729,
+          "mapsQuery": "蹴上インクライン",
+          "address": "Keage, by Keage Station Exit 1",
+          "description": "Outside Exit 1 is the Keage Incline, a 582 m slope of rails where boats from Lake Biwa were hauled on flatcars from 1891. The shortcut to Nanzen-ji runs under it through Nejirimanpo, a brick tunnel whose courses are laid in a spiral. Walk through it and follow the lane to the temple.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7888729,
+                35.0105678
+              ],
+              [
+                135.7925968,
+                35.0112984
+              ]
+            ],
+            "durationMin": 6,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d8-sanmon",
+          "time": "14:10",
+          "title": "Nanzen-ji — climb the Sanmon gate",
+          "category": "temple",
+          "lat": 35.0112984,
+          "lng": 135.7925968,
+          "mapsQuery": "南禅寺 三門",
+          "address": "Nanzenji Fukuchichō, Sakyō",
+          "description": "A 22 m gate built in 1628 in memory of those killed in the siege of Osaka Castle. ¥600 to climb the very steep stairs to the balcony for the view across Kyoto that a famous kabuki outlaw praises from this spot. Ticket desk closes 16:10. Grounds are free.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7925968,
+                35.0112984
+              ],
+              [
+                135.7939463,
+                35.0105815
+              ]
+            ],
+            "durationMin": 3,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d8-aqueduct",
+          "time": "14:40",
+          "title": "Suirokaku — the brick aqueduct",
+          "category": "walk",
+          "lat": 35.0105815,
+          "lng": 135.7939463,
+          "mapsQuery": "南禅寺 水路閣",
+          "address": "Nanzen-ji grounds, Sakyō",
+          "description": "A red-brick aqueduct on Roman-style arches running straight through a Zen temple, finished in 1888 to carry Lake Biwa water into Kyoto. It still flows; take the steps at the side to walk beside the channel. Then head north past Eikan-dō (optional: closes 16:00, with a higher autumn fee) to the start of the Philosopher's Path.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7939463,
+                35.0105815
+              ],
+              [
+                135.7964378,
+                35.0182042
+              ]
+            ],
+            "durationMin": 15,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d8-otoyo",
+          "time": "15:05",
+          "title": "Philosopher's Path — Ōtoyo Shrine",
+          "category": "temple",
+          "lat": 35.0182042,
+          "lng": 135.7964378,
+          "mapsQuery": "大豊神社",
+          "address": "Shishigatani Miyanomaechō, Sakyō",
+          "description": "The path follows the canal for 2 km and is named for the philosopher Nishida Kitarō, who walked it daily. Three minutes off it, this shrine founded in 887 has guardian mice in place of the usual lion-dogs, plus a monkey, a kite and foxes. Free. Ten minutes.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7964378,
+                35.0182042
+              ],
+              [
+                135.7973229,
+                35.0240638
+              ]
+            ],
+            "durationMin": 11,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d8-honenin",
+          "time": "15:28",
+          "title": "Hōnen-in",
+          "category": "temple",
+          "lat": 35.0240638,
+          "lng": 135.7973229,
+          "mapsQuery": "法然院",
+          "address": "30 Shishigatani Goshonodanchō, Sakyō",
+          "description": "The quiet one most people walk past. A moss-thatched gate, then two raked white-sand mounds you pass between to purify yourself. Free, gate closes at 16:00. The novelist Tanizaki is buried in the cemetery. Google 4.5 (2,157).",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7973229,
+                35.0240638
+              ],
+              [
+                135.7982058,
+                35.0270213
+              ]
+            ],
+            "durationMin": 6,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d8-ginkakuji",
+          "time": "15:45",
+          "title": "Ginkaku-ji — the Silver Pavilion",
+          "category": "temple",
+          "lat": 35.0270213,
+          "lng": 135.7982058,
+          "mapsQuery": "銀閣寺",
+          "address": "2 Ginkakujichō, Sakyō",
+          "description": "Built from 1482 as the retirement villa of the shogun Ashikaga Yoshimasa. It was never covered in silver. See the Sea of Silver Sand and its flat-topped cone, then take the moss-garden loop up the hill for the view back over the pavilion. ¥500. December hours are 9:00–16:30, so be through the gate by 15:50. Afterwards walk down the shop-lined approach and take a taxi from the main road at the bottom (or call one with Uber or GO).",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7982058,
+                35.0270213
+              ],
+              [
+                135.7745134,
+                35.0055745
+              ]
+            ],
+            "durationMin": 18,
+            "mode": "taxi"
+          }
+        },
+        {
+          "id": "d8-shirakawa",
+          "time": "16:50",
+          "title": "Shirakawa canal and Tatsumi Bridge at dusk",
+          "category": "walk",
+          "lat": 35.0055745,
+          "lng": 135.7745134,
+          "mapsQuery": "祇園 巽橋",
+          "address": "Gion Shirakawa, Higashiyama",
+          "description": "Have the taxi drop you at Tatsumi Bridge (巽橋). Willows, a stone bridge and wooden teahouses over the canal, with the lanterns coming on just after sunset (about 16:45). Do NOT photograph geiko or maiko. The apartment is 10 minutes' walk through Yasaka Shrine. Dinner is open tonight."
         }
-      ],
-      "routeFromHotel": {
-        "format": "polyline",
-        "data": "}|rtEohv{X]@O?ADO?a@DC@aALC??tBAnA@PM?E?aBHqBLG?A?I@mA\\i@Lm@PSFK?K?MA{@Ik@GCn@APEjAC|AAxC?`@?\\?jB@jF?T?Z?|@?dA?R?L?N?F@H?P?F?dC?X@fA?R?H@H?B?J@jC@fA@lA@TFdI?N?l@@`@@fA?L?tB?PQ?oFEG?G?cFE@pC~EBJ?F?@?",
-        "durationMin": 22,
-        "distanceM": 1803,
-        "mode": "walk"
-      },
-      "routeToHotel": {
-        "format": "polyline",
-        "data": "mertE}at{Xd@FL@B?VDB[RqC?EBSi@OyIsCiFaBKE?O@Y@M@_@@I?IDo@LuA^_EBOBKK?e@ASAO?c@G@KFs@JsAHiA@OBY?GDy@Bg@@q@DqBDoBDoANkG?O@ODm@B_@BaADy@Bs@Bm@gCCOAyACABK?]?",
-        "durationMin": 17,
-        "distanceM": 1422,
-        "mode": "walk"
-      }
+      ]
     },
     {
       "date": "2026-12-02",
