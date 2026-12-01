@@ -99009,62 +99009,38 @@
     {
       "date": "2026-12-02",
       "dayNumber": 9,
-      "theme": "Uji + Nara Day Trip",
+      "theme": "Nara: deer, the Great Buddha and mochi",
       "city": "Kyoto",
       "activities": [
         {
-          "id": "d9-1",
-          "time": "09:00",
-          "title": "Uji Station",
+          "id": "d9-go",
+          "time": "09:30",
+          "title": "Train to Nara — Keihan Gion-Shijō, change at Tambabashi",
           "category": "transit",
-          "lat": 34.892,
-          "lng": 135.7991,
+          "lat": 35.0037,
+          "lng": 135.7722,
+          "mapsQuery": "祇園四条駅",
+          "address": "Keihan Gion-Shijō Station, 10 min walk from the apartment",
+          "description": "Southbound Keihan line (limited express or express) to Tambabashi, about 10 minutes. Follow the signs across to Kintetsu-Tambabashi and take a Kintetsu express for Nara to the last stop, Kintetsu-Nara, about 35 minutes. Roughly an hour door to door and about ¥900 each; an IC card works on both lines. No reservation needed.",
           "routeToNext": {
-            "format": "polyline",
-            "data": "}y}sEofz{Xn@CQeDw@FGo@K}AA]EiArBTj@?Oc@k@iBIIC?KCe@IEEAIDa@La@BWNkAP{@N]HSBQIMU_@MSCEMUQe@I[I[EUMw@CQESU}AEYAGZWJGLGFCJCJCHAF?xBC`BAp@DlADD@`DTpBLfABl@BLAJACa@CYEa@?OCYASAWO}A?EMw@Ea@As@Bu@Fe@Nq@J]J]Xk@NSFGK[EWEa@Ei@C]oAlAIFYTeAx@uAbAQNIJC^",
-            "durationMin": 12,
-            "distanceM": 1039,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d9-2",
-          "time": "09:15",
-          "title": "Byodo-in Temple",
-          "description": "UNESCO. ¥10-coin temple.",
-          "category": "temple",
-          "lat": 34.8893,
-          "lng": 135.8076,
-          "address": "Renge-116, Uji 611-0021",
-          "routeToNext": {
-            "format": "polyline",
-            "data": "{j}sEu`|{XB_@HKPOtAcAdAy@XUHGnAmA@E^a@Za@^a@b@e@RYP]L]HYJSNCV?Ct@SxA_@hB]x@]f@]\\a@^]\\GFORYj@K\\K\\Op@Gd@Ct@@r@D`@Lv@?DN|A@V@RBX?ND`@BXB`@K@M@m@CgACqBMaDUEAmAE?G?_@Cu@OeBBEFML]Lc@\\kA@E?GAECI",
-            "durationMin": 2,
-            "distanceM": 198,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d9-3",
-          "time": "11:00",
-          "title": "Nakamura Tokichi Honten",
-          "description": "Matcha and a parfait here; lunch is in Nara at Hirasō, so keep this to sweets (or share one matcha soba).\n\n**UJI MATCHA BACKUP OPTIONS** if Nakamura line is brutal:\n- **Itohkyuemon Uji Honten** — matcha soba + matcha desserts, best fallback.\n- **Tsuen Tea** — founded 1160, oldest tea shop in Japan. By Uji Bridge — served Hideyoshi.\n- **Masuda Chaho** — front gate of Byodo-in. Freshly stone-ground matcha on ice cream. **Locals' pick over Nakamura.**\n- **Fukujuen Uji-cha Kobo** — workshop where you grind your own matcha.",
-          "category": "food",
-          "lat": 34.8907,
-          "lng": 135.8079,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "}o}sEy|{{XBH@D?FAD]jAMb@M\\GLCDNdBBt@?^?Fq@EaB@yBBG?I@KBKBGBMFKF[V@FDXT|ADRBPLv@DTHZHZPd@LTBDLRT^HLLPr@bAFJj@x@PP~@x@LJLJJHVX@@RXRZFHNVJPDLJTVp@Ld@BJFVPv@H\\^jALXNXBDV`@ONKFyAXG@E@aAJiABYBWBAX[pICjAIrBA\\ATMbEC|@ItA?JAn@CLG~@CLe@rCI\\EXSpAUjAKt@Cl@ATA\\At@El@Gn@K^CHCJKZUd@U^SVe@d@q@f@C@e@h@Q^EHUn@CDERAJCPAR?^@b@JrBF`B@^@V?j@@xC@xDA|@?^@r@@n@xBBX@jBBl@@jABxABrBLxARbAPTDPFtCdAhC~@xCjAt@TdDhALBLDTHvC`AJDz@Xv@VjF`BrAd@vAd@lBh@FBrCl@|Dx@zAZbATh@HfDRvKj@T@V@bADlCJN@l@B`AFp@DX@H?d@@T@h@DX@lCRD?P@l@@VBdEVl@BF@lGXh@BfADnAHlGZ~@DL@tAFnAFbBLdADfBHR@R@xFXL@hDPfDNp@D`GZD?D@|@Dx@@jACfAMx@MJCFAVIVI\\Mx@[VKj@YPKnAaA|AyAnAgABCDEvBkB~BwBJKPOtAmALKvBkBHK|BsBb@c@xAmAhAaATSTUjBgBNORSFEJK|@y@`A}@bAy@bAy@XU`CkAPEbA[lA]h@QVIlBg@pC{@r@WnBq@~Ak@NGf@S^MLEvBy@h@WRM^QfAu@PKBABANI`BcAXSfAo@dDmBbCyAzCcBfEcCnI_FtAu@t@Uz@MvFs@~H}@lH}@|AQ~@Kr@InBUJAzEm@pEg@tBYbEo@~Cg@bBQfCg@`Dk@ZIG]Ce@?c@Ba@DWv@gCNs@Ju@Bi@GoECkBAUGsAg@yDGqA?A?iAHgJCyAV?b@ADAjA?f@EJCZGd@OZS\\W^g@p@mAv@mA`@]j@]l@O`@GhA?bCBfGLhCDzBB^?b@E`@Gn@U^M`@St@c@b@a@DC^YFGpA}@tA_@|Dc@NAzC[n@EpFErDGb@?vCGv@EbAGjAAxBGzJMrDC`@AlHKl@DfA?v@AN@P?ZBTDNBVDR@XBRARC`@Il@QTERAt@A?G?_@?C?W@SFe@DSD]J}@Bk@@OH?b@?B?f@INA^Ir@Ij@E`@E\\Cf@EjAKRC|AUZEpASzAShAOPCz@M|@M^?HBHBFAXMx@]ZO\\OrAk@`Bs@\\Mn@WPEVARD^Fl@?v@Ct@MVMd@[lAe@l@UzAe@h@Ix@C|BAp@C|@QvCq@FANC`BKd@AT?H@F@PFD?RA`@MVG^Gr@Of@MXGPC`@Ih@GnAMj@Ar@Ah@?f@?\\?h@?ZCj@IDARGVKpAw@tAy@l@[DAFALCH?J?J?JBJBJB`@P^NjAd@|An@b@NTHh@TTJRHHBF@FBHBF@HBH@LBNBVBTBH?J?H?J?HAJ?HAHAJAHAHCNELCJCLGLGZOXQRORQPQ|AyA`A_Ar@s@DCdAiAPQXW^[b@[PKPKVMVKr@Sl@OPETCTC^C^A`@?^@RBr@J~APhAF~@?dAQ~Ba@v@MvAIfGBfAAxA@x@?f@?tB@zA@ZAXCXCXCbAS\\IjAYrBe@JEj@Q|@QNATA\\B|EVhAD\\@|ALt@Ln@LjDz@|BVlEFbEDhAAbBCxECdBCdCCb@B^J\\XRXXx@dAs@hAgA|@eAfAkB`AeBVg@\\q@v@uATg@`AcBHOHOh@eAP[T[PWTSRU^[TQRMVM\\O`@O|Ae@vBs@\\KJCDCdCy@ZM~@Yn@QhA[`A]JCpSsGLETIb@O`Bg@VGRCXEl@GT?\\Az@BL@d@BvCPlBJ`BJJ?bCPT@T@`EVvBHr@BP@P@L@`CHh@Bn@BnAHhAFpBP|@FV@z@F`AF~BNh@Fn@HTFXFrAXLBr@Hx@LN@RFVUPGjDwAFCPIfC_AXMnCgAvCgAp@Wr@Yj@Wj@Wz@c@~@e@fCqAlAk@JGpBcAXMl@YRI`@KXGlC_@x@KfCa@fBYbC_@jC_@zBc@j@QZKFCLGPMdEoCJIPKt@e@xBwA^UZQf@Qr@MXCdA?~BBv@IpAYh@Sb@QhCmAXIX\\pAzAj@t@pA|A\\XXPXNRHND`@Jn@Df@DxCNv@B^BnCPpAHhBJ`DNr@AvAGj@IjAYn@QxD{@tDy@pBc@r@GXAV?|A@P@f@Fj@Jl@PpAh@bAp@fAbAX^j@h@TR`@`@NNNNLLPNXTfAfANPRLPHPDJ@LAJAPCj@Uh@UVEBAZE^@P@PDLFj@TZLRBl@@b@Iz@_@XMLELGNANCLAT?bCAV?L?dDAD?pAA|BAx@?J?D?B?P?pCAdCAfEAP?NAzB?lA?j@?N?dDAV??[As@@aA?_@?kB?SR?H?N?Z?BD",
-            "durationMin": 59,
-            "distanceM": 28415,
-            "mode": "subway",
-            "osrmMin": 36,
-            "corrected": true
+            "format": "geojson",
+            "data": [
+              [
+                135.7722,
+                35.0037
+              ],
+              [
+                135.8278,
+                34.6831
+              ]
+            ],
+            "durationMin": 60,
+            "mode": "subway"
           }
         },
         {
           "id": "d9-4",
-          "time": "13:30",
+          "time": "10:35",
           "title": "Kintetsu-Nara Station",
           "category": "transit",
           "lat": 34.6831,
@@ -99083,11 +99059,12 @@
             ],
             "durationMin": 4,
             "mode": "walk"
-          }
+          },
+          "description": "Come up the escalators and you're at the top of the Higashimuki arcade. Everything today is on foot from here."
         },
         {
           "id": "d9-4b",
-          "time": "13:35",
+          "time": "10:40",
           "title": "Nakatanidou mochi pounding",
           "description": "**MUST-DO SPECTACLE.** Sanjo-dori × Higashimuki intersection, 5-min walk south of Kintetsu-Nara. Yomogi (mugwort) mochi ¥130 each, cash only. The pounding show happens 10-15x/day (no fixed schedule — best odds noon-late afternoon, weekends up to 30x). The video everyone has of two guys pounding mochi at superhuman speed — this is the place. Eat the mochi immediately, it's only good warm.\n\nAfter Nakatanidou, continue to Todai-ji (10-min walk N). **Other Nara grazing along Higashimuki arcade + Sanjo-dori:**\n- **Hiraso** — kakinoha-zushi (persimmon-leaf mackerel/salmon sushi), Nara classic\n- **Tanaka Honten** — alt kakinoha-zushi + Kintetsu-Nara grab-and-go bento\n- **Imanishi Honten / Yamato Shoten** — narazuke (sake-lees pickles) souvenirs, vacuum-packed\n- **Mizuya Chaya** (Kasuga Taisha approach) — warabi mochi + kuzu mochi in a forest setting\n- **Shika senbei** — for the deer not you (¥200/pack, photo content)",
           "address": "29 Hashimotocho, Nara 630-8217",
@@ -99104,45 +99081,45 @@
                 34.6798
               ],
               [
-                135.830463,
-                34.680106
+                135.8322,
+                34.683
               ]
             ],
-            "durationMin": 4,
+            "durationMin": 6,
             "mode": "walk"
           }
         },
         {
-          "id": "d9-lunch",
-          "time": "13:50",
-          "title": "Lunch — Hirasō (柿の葉ずし 平宗), persimmon-leaf sushi",
-          "category": "food",
-          "lat": 34.680106,
-          "lng": 135.830463,
-          "mapsQuery": "柿の葉ずし 平宗 奈良店",
-          "address": "30-1 Imamikado-chō, Nara (by Sarusawa Pond)",
-          "description": "Nara's signature dish: cured mackerel or salmon pressed on rice and wrapped in a persimmon leaf (unwrap it; you don't eat the leaf). The house dates from 1861. Lunch sets pair the sushi with noodles, and there's tea-scented rice porridge, another Nara dish. Open 11:30–20:00 on Wednesday, cards accepted. Tabelog 3.32 (307), Google 4.2 (1,161).\n\n**Backup 1 — Poku-Poku (ぽくぽく):** owner-run tonkatsu, 3 minutes further south at 23 Shōnami-chō. Tabelog 3.69 (336), Top-100 tonkatsu 2026; Google 4.5 (287). Lunch 11:15–14:30 on Wednesday, so only if you're seated by about 14:00.\n\n**Backup 2 — Omusubi Banshun:** made-to-order rice balls with about 20 fillings and free miso soup, 13 Kōmyōin-chō, 2 minutes west of Hirasō. Google 4.9 (1,854). Open 11:00–18:00. Ten minutes and you're done.",
+          "id": "d9-kofukuji",
+          "time": "10:55",
+          "title": "Kōfuku-ji and Sarusawa Pond",
+          "category": "temple",
+          "lat": 34.683,
+          "lng": 135.8322,
+          "mapsQuery": "興福寺",
+          "address": "48 Noboriōji-chō, Nara",
+          "description": "On the way into the park. The grounds are free to walk through: the octagonal halls, and the five-storey pagoda (it has been under long-term restoration, so expect it wrapped in scaffolding). Sarusawa Pond just below is the classic reflection spot. The deer start here.",
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
-                135.830463,
-                34.680106
+                135.8322,
+                34.683
               ],
               [
                 135.843,
                 34.6851
               ]
             ],
-            "durationMin": 12,
+            "durationMin": 8,
             "mode": "walk"
           }
         },
         {
           "id": "d9-5",
-          "time": "14:45",
+          "time": "11:15",
           "title": "Nara Park",
-          "description": "1,200 bowing deer. Shika senbei ¥200.",
+          "description": "About 1,200 wild deer roam the park. Deer crackers (shika senbei) are about ¥200 a stack from the stalls; bow and many will bow back. Feed them away from the stall or you'll be mobbed, show empty hands when you're out, and keep maps and paper bags out of reach.",
           "category": "nature",
           "lat": 34.6851,
           "lng": 135.843,
@@ -99158,45 +99135,150 @@
                 34.6889
               ]
             ],
-            "durationMin": 12,
+            "durationMin": 10,
             "mode": "walk"
           }
         },
         {
           "id": "d9-6",
-          "time": "15:05",
+          "time": "11:45",
           "title": "Todai-ji",
-          "description": "Largest wooden building. 15m Buddha.",
+          "description": "The largest wooden building in the world, holding a 15 m bronze Buddha cast in 752. Walk through the Nandaimon gate with its two giant guardian statues first. Inside, there's a pillar with a hole the size of the Buddha's nostril that people squeeze through for luck. Great Buddha Hall ¥800, open 8:00–17:00 in winter. Allow 45 minutes.",
           "category": "temple",
           "lat": 34.6889,
           "lng": 135.8398,
           "routeToNext": {
-            "format": "polyline",
-            "data": "civrEueb|X?dB@`ADvAD|AV~FLvCDv@Bz@Bd@@n@AD?l@?JHAv@?B?xBAP?T?pA?l@?~BCB?hBAdB@R?V?zEEJWBWAcC?eA@k@Dg@Hc@TcAb@gBTeAL_ADS^{CDo@NyAFi@DW@O@wBA}DB[FWx@}AFUBMBY@c@?CAK?Y@i@@s@@c@Dq@@o@?]Ag@Kq@Ww@AIx@wBBUdABNEp@q@HCl@Q\\B??",
-            "durationMin": 17,
-            "distanceM": 1433,
+            "format": "geojson",
+            "data": [
+              [
+                135.8398,
+                34.6889
+              ],
+              [
+                135.8443,
+                34.6893
+              ]
+            ],
+            "durationMin": 10,
             "mode": "walk"
           }
         },
         {
-          "id": "d9-7",
-          "time": "16:10",
-          "title": "Kasuga Taisha",
-          "description": "3,000 lanterns through forest.",
+          "id": "d9-nigatsudo",
+          "time": "12:45",
+          "title": "Nigatsu-dō — the balcony over Nara",
           "category": "temple",
-          "lat": 34.6814,
-          "lng": 135.8484
+          "lat": 34.6893,
+          "lng": 135.8443,
+          "mapsQuery": "東大寺 二月堂",
+          "address": "Tōdai-ji Nigatsu-dō, Zōshi-chō, Nara",
+          "description": "Ten minutes uphill behind the Great Buddha Hall, and most visitors skip it. A wooden hall on stilts with a lantern-hung balcony looking out over the rooftops and the whole Nara basin. Free, always open. From here it's about 25 minutes' walk back down through the park to lunch, or a short taxi. Optional extra if legs allow: Kasuga Taisha and its lantern-lined forest path are 20 minutes south.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.8443,
+                34.6893
+              ],
+              [
+                135.830463,
+                34.680106
+              ]
+            ],
+            "durationMin": 25,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d9-lunch",
+          "time": "13:45",
+          "title": "Lunch — Hirasō (柿の葉ずし 平宗), persimmon-leaf sushi",
+          "category": "food",
+          "lat": 34.680106,
+          "lng": 135.830463,
+          "mapsQuery": "柿の葉ずし 平宗 奈良店",
+          "address": "30-1 Imamikado-chō, Nara (by Sarusawa Pond)",
+          "description": "Nara's signature dish: cured mackerel or salmon pressed on rice and wrapped in a persimmon leaf (unwrap it; you don't eat the leaf). The house dates from 1861. Lunch sets pair the sushi with noodles, and there's tea-scented rice porridge, another Nara dish. Open 11:30–20:00 on Wednesday, cards accepted. Tabelog 3.32 (307), Google 4.2 (1,161).\n\n**Backup 1 — Poku-Poku (ぽくぽく):** owner-run tonkatsu, 3 minutes further south at 23 Shōnami-chō. Tabelog 3.69 (336), Top-100 tonkatsu 2026; Google 4.5 (287). Lunch 11:15–14:30 on Wednesday, so only if you're seated by about 14:00.\n\n**Backup 2 — Omusubi Banshun:** made-to-order rice balls with about 20 fillings and free miso soup, 13 Kōmyōin-chō, 2 minutes west of Hirasō. Google 4.9 (1,854). Open 11:00–18:00. Ten minutes and you're done.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.830463,
+                34.680106
+              ],
+              [
+                135.831,
+                34.679
+              ]
+            ],
+            "durationMin": 3,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d9-naramachi",
+          "time": "14:45",
+          "title": "Naramachi lanes and the mochi shop again",
+          "category": "walk",
+          "lat": 34.679,
+          "lng": 135.831,
+          "mapsQuery": "ならまち",
+          "address": "Naramachi, Nara",
+          "description": "The old merchant quarter starts right behind Hirasō: narrow lanes of wooden townhouses with red monkey charms hanging from the eaves, small craft shops and sake stores. Wander for half an hour, then walk back up the arcade past Nakatanidō; afternoon is the best time to catch the mochi pounding if you missed it this morning.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.831,
+                34.679
+              ],
+              [
+                135.8278,
+                34.6831
+              ]
+            ],
+            "durationMin": 10,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d9-back",
+          "time": "15:30",
+          "title": "Train back to Kyoto",
+          "category": "transit",
+          "lat": 34.6831,
+          "lng": 135.8278,
+          "mapsQuery": "近鉄奈良駅",
+          "address": "Kintetsu-Nara Station",
+          "description": "Kintetsu express toward Kyoto, change at Kintetsu-Tambabashi to the Keihan line north, off at Gion-Shijō. About an hour. Back at the apartment by about 16:45 for a rest before dinner.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.8278,
+                34.6831
+              ],
+              [
+                135.77121,
+                35.005548
+              ]
+            ],
+            "durationMin": 65,
+            "mode": "subway"
+          }
+        },
+        {
+          "id": "d9-jazz",
+          "time": "20:30",
+          "title": "Jazz bar — Hello Dolly, Pontochō",
+          "category": "bar",
+          "lat": 35.005548,
+          "lng": 135.77121,
+          "mapsQuery": "ハロードーリィ 先斗町",
+          "address": "161-2 Matsumoto-chō, Pontochō, Nakagyō",
+          "description": "A vinyl jazz bar that has been in Pontochō for about 50 years: dim, antique-filled, records playing, river side of the alley. Sit at the bar; they take parties of two without a booking. Open 17:30–00:30 on Wednesday. Google 4.3 (421), Tabelog 3.15 (49).\n\n**If you want live music instead:** Gion Capotasto, a basement jazz club 8 minutes from the apartment with a band and open-mic sit-ins, non-smoking, from 19:00 (Google 4.8 from 129). Or Le Club Jazz near Sanjō, sets from 19:00 with a cover of about ¥2,800 including a drink (Google 4.4 from 203).\n\nDinner beforehand is still to be chosen."
         }
-      ],
-      "routeFromHotel": {
-        "format": "polyline",
-        "data": "}|rtEohv{X\\?J?@CxABN@ALIjDGhA?HCZRBlBPN@nALPBtAL??NBL@|@LD?t@LVBnAPXDbANJBfANh@H`AL`@FJB\\FDB@?l@f@d@^VNRLpAx@f@`@zAdAXJFBLBT@??lBLxAJ`@BN@V@F?zCRfCJN@P@~@DX@Z@pCLP?t@DfAHP@N@lAJN@P@N@tAHD@p@BF?h@@B?\\@N?N?|ABpBBL@ZB@?n@Dj@FN@N@`@DN@b@Dr@FD@RBNFJDPLB@VVJPHJv@hAT\\d@n@DFNR|@nAf@p@JPHLHTFNDXD`@B\\F|Ad@`Nl@Ej@ElBQp@Ep@En@Ax@Cv@?t@@~@Dp@Dp@H`@Fp@Jn@JfB`@^HrBXb@@b@@d@A^Aj@KRGn@UJEfAg@HEv@YVKTGLAL?l@AlB?~B?j@?F?B?h@?T?~@@l@?V?F?n@?xA?r@?pA?Z?^?v@@F?p@?V?p@?dA@N?N?bA?j@?l@@fC?z@?P@r@?J?N?P?bD?fBAVDTFz@ND?f@DhA?H?R?nDAn@?pC?rA?jA?P?T?vB?T?H?J?rB?z@?`@@\\AbA?D?h@?LAJCFCFGDGFSFMDKBCHAJ?tANH?hALdAH`@BH@x@Hx@Jf@F`ANJBRDhDv@~Bd@pH`BJ@dBXd@JtAZD?fAV^FdAVJBHBzCn@~G~A`B\\D@HBPDBM@Mx@iFVcBBMD_@Jo@FWHUNURURQPINITEXCVAP@hCFvCHL?L@N?^DZFr@PZFPBfDNpBLJ?hDB^@R@^HPFHBVJv@VRFZHXDr@J`@@RB~@?pAGlASj@Kb@Kj@Ob@Eh@El@E`EAvB?P?R?rAAzCCF?L?H?rE@D?d@?`BDJ?JALAd@Az@?\\Cn@GVEd@MnBk@rBo@rFkBhBs@dBs@j@[^Sb@]b@_@h@g@h@m@`@k@f@q@p@iAJQnA}BDGHOn@iAzAkCHM@EtBsDPYDIBC^q@JQ@CDOZq@zB{DdCoEpDqG^m@Zi@z@}AnA{BLWBCd@i@`@y@Zi@d@w@f@{@HOh@w@BCHKPSLQf@c@j@_@RIXMh@Sx@OPEdAKPCZChCQRCRCxD[HA|@GZCb@EnAK`BOtE[`BIDAtAMf@E\\E`A@\\?h@@V?rBB\\?P?nB@hA@~@Bb@@jDH|@BfBBd@@dEJD?J?B?xBDh@@D@xABlA@pFLdABh@BjABdABfBDjCDH?jAB\\@~@BdCDR?fABrADd@?vCJp@BlADAo@As@?_@@}@AyDAyC?k@AWA_@GaBKsBAc@?_@@SBQ@KDSBETo@DIP_@d@i@BAp@g@d@e@RWT_@Te@J[BKBIJ_@Fo@Dm@@u@@]@UBm@Ju@TkARqADYH]d@sCBMF_ABM@o@?KHuAB}@LcE@U@]HsBBkAZqI@YQ@G?qADOEACON[@a@E{AR}AVNa@Xc@bAIJA",
-        "durationMin": 40,
-        "distanceM": 15098,
-        "mode": "subway",
-        "osrmMin": 23,
-        "corrected": true
-      }
+      ]
     },
     {
       "date": "2026-12-03",
