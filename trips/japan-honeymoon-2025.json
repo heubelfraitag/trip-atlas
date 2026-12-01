@@ -98976,7 +98976,33 @@
           "lng": 135.7769579,
           "mapsQuery": "BAR CRAFT倶楽部 京都",
           "address": "570-209 Gionmachi Minamigawa, Higashiyama (alley on the Yamato office block)",
-          "description": "Feet up before dinner. A cocktail and whisky bar in a Gion alley, three minutes from the apartment. Tell the bartender what you like and they build the drink; deep Japanese whisky shelf, English spoken. There is a cover charge. Opens 16:00 on Tuesday, closed Wednesdays. Google 4.9 (734). Dinner is open tonight."
+          "description": "Feet up before dinner. A cocktail and whisky bar in a Gion alley, three minutes from the apartment. Tell the bartender what you like and they build the drink; deep Japanese whisky shelf, English spoken. There is a cover charge. Opens 16:00 on Tuesday, closed Wednesdays. Google 4.9 (734).  Afterwards, feet up at the apartment before the 19:45 dinner.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7769579,
+                35.0026416
+              ],
+              [
+                135.7745747,
+                35.0050975
+              ]
+            ],
+            "durationMin": 7,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d8-dinner",
+          "time": "19:45",
+          "title": "Dinner — Hikiniku to Come (挽肉と米), reserved 19:45",
+          "category": "food",
+          "lat": 35.0050975,
+          "lng": 135.7745747,
+          "mapsQuery": "挽肉と米 京都",
+          "address": "363 Kiyomoto-chō, Higashiyama (by Tatsumi Bridge)",
+          "description": "Reserved this morning for 19:45, two people. Freshly ground wagyu patties grilled over charcoal in front of you and served one at a time on rice, three each, with free toppings. Be on time; they hold slots strictly, and you can arrive early for a drink in the upstairs bar. 8 minutes' walk from the apartment. Google 4.5 (2,474). Closed Wednesdays."
         }
       ]
     },
