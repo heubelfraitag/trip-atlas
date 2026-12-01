@@ -99013,15 +99013,41 @@
       "city": "Kyoto",
       "activities": [
         {
+          "id": "d9-breakfast",
+          "time": "09:00",
+          "title": "Breakfast — Kyoto Gion Saryō (京都祇園茶寮)",
+          "category": "food",
+          "lat": 35.0023062,
+          "lng": 135.7784558,
+          "mapsQuery": "京都祇園茶寮",
+          "address": "506 Gionmachi Minamigawa, Higashiyama (south side of Yasaka Shrine)",
+          "description": "2 minutes from the apartment (174 m). A calm café in a converted inn, known for its very soft house-baked loaf served as a set with white miso soup and seasonal sides, about ¥1,650. The bread set is limited to 30 a day and the matcha loaf to 20, so be there at the 9:00 opening. Allow 40 minutes. Tabelog 3.45 (142), Google 4.4 (365).\n\n**If you sleep in — Gion Coffee Nanafuku:** specialty coffee and thick toast or French toast, in and out in 20 minutes. 4 minutes from the apartment (360 m), then 6 minutes to the station. Open from 7:30. Google 4.6 (535).",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7784558,
+                35.0023062
+              ],
+              [
+                135.7722,
+                35.0037
+              ]
+            ],
+            "durationMin": 9,
+            "mode": "walk"
+          }
+        },
+        {
           "id": "d9-go",
-          "time": "09:30",
+          "time": "09:55",
           "title": "Train to Nara — Keihan Gion-Shijō, change at Tambabashi",
           "category": "transit",
           "lat": 35.0037,
           "lng": 135.7722,
           "mapsQuery": "祇園四条駅",
           "address": "Keihan Gion-Shijō Station, 10 min walk from the apartment",
-          "description": "Southbound Keihan line (limited express or express) to Tambabashi, about 10 minutes. Follow the signs across to Kintetsu-Tambabashi and take a Kintetsu express for Nara to the last stop, Kintetsu-Nara, about 35 minutes. Roughly an hour door to door and about ¥900 each; an IC card works on both lines. No reservation needed.",
+          "description": "Southbound Keihan line (limited express or express) to Tambabashi, about 10 minutes. Follow the signs across to Kintetsu-Tambabashi and take a Kintetsu express for Nara to the last stop, Kintetsu-Nara, about 35 minutes. The station is 9 minutes' walk from breakfast (729 m). Roughly an hour platform to platform and about ¥900 each; an IC card works on both lines. No reservation needed.",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -99040,7 +99066,7 @@
         },
         {
           "id": "d9-4",
-          "time": "10:35",
+          "time": "11:00",
           "title": "Kintetsu-Nara Station",
           "category": "transit",
           "lat": 34.6842485,
@@ -99064,7 +99090,7 @@
         },
         {
           "id": "d9-4b",
-          "time": "10:40",
+          "time": "11:05",
           "title": "Nakatanidou mochi pounding",
           "description": "5 minutes down the arcade. Two men pound green mugwort mochi at alarming speed, 10–15 times a day with no fixed schedule. One mochi is about ¥130–180, cash, and only good warm, so eat it on the spot. If they're not pounding now, you pass again at the end of the day. Open 10:00–18:00 on Wednesday.",
           "address": "29 Hashimotocho, Nara 630-8217",
@@ -99091,7 +99117,7 @@
         },
         {
           "id": "d9-kofukuji",
-          "time": "10:55",
+          "time": "11:20",
           "title": "Kōfuku-ji and Sarusawa Pond",
           "category": "temple",
           "lat": 34.6832311,
@@ -99117,7 +99143,7 @@
         },
         {
           "id": "d9-sarusawa",
-          "time": "11:15",
+          "time": "11:40",
           "title": "Sarusawa Pond",
           "category": "walk",
           "lat": 34.6812949,
@@ -99143,14 +99169,14 @@
         },
         {
           "id": "d9-lunch",
-          "time": "11:30",
+          "time": "11:55",
           "title": "Lunch — Hirasō (柿の葉ずし 平宗), persimmon-leaf sushi",
           "category": "food",
           "lat": 34.680106,
           "lng": 135.830463,
           "mapsQuery": "柿の葉ずし 平宗 奈良店",
           "address": "30-1 Imamikado-chō, Nara (by Sarusawa Pond)",
-          "description": "Nara's signature dish: cured mackerel or salmon pressed on rice and wrapped in a persimmon leaf (unwrap it; you don't eat the leaf). The house dates from 1861. Lunch sets pair the sushi with noodles, and there's tea-scented rice porridge, another Nara dish. Dining opens 11:30 on Wednesday; be there at opening. No reservation: they only take lunch bookings for groups of 10 or more. Cards accepted. Tabelog 3.32 (307), Google 4.2 (1,161).\n\n**Backup 1 — Poku-Poku (ぽくぽく):** owner-run tonkatsu, 3 minutes further south at 23 Shōnami-chō. Tabelog 3.69 (336), Top-100 tonkatsu 2026; Google 4.5 (287). Lunch 11:15–14:30 on Wednesday.\n\n**Backup 2 — Omusubi Banshun:** made-to-order rice balls with about 20 fillings and free miso soup, 13 Kōmyōin-chō, 2 minutes west of Hirasō. Google 4.9 (1,854). Open 11:00–18:00. Ten minutes and you're done.",
+          "description": "Nara's signature dish: cured mackerel or salmon pressed on rice and wrapped in a persimmon leaf (unwrap it; you don't eat the leaf). The house dates from 1861. Lunch sets pair the sushi with noodles, and there's tea-scented rice porridge, another Nara dish. Dining opens 11:30 on Wednesday; you'll arrive just before noon. No reservation: they only take lunch bookings for groups of 10 or more. Cards accepted. Tabelog 3.32 (307), Google 4.2 (1,161).\n\n**Backup 1 — Poku-Poku (ぽくぽく):** owner-run tonkatsu, 3 minutes further south at 23 Shōnami-chō. Tabelog 3.69 (336), Top-100 tonkatsu 2026; Google 4.5 (287). Lunch 11:15–14:30 on Wednesday.\n\n**Backup 2 — Omusubi Banshun:** made-to-order rice balls with about 20 fillings and free miso soup, 13 Kōmyōin-chō, 2 minutes west of Hirasō. Google 4.9 (1,854). Open 11:00–18:00. Ten minutes and you're done.",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -99163,13 +99189,13 @@
                 34.6770559
               ]
             ],
-            "durationMin": 9,
+            "durationMin": 8,
             "mode": "walk"
           }
         },
         {
           "id": "d9-harushika",
-          "time": "12:30",
+          "time": "12:55",
           "title": "Harushika sake brewery tasting",
           "category": "experience",
           "lat": 34.6770559,
@@ -99195,7 +99221,7 @@
         },
         {
           "id": "d9-ukimido",
-          "time": "13:05",
+          "time": "13:30",
           "title": "Ukimidō pavilion",
           "category": "nature",
           "lat": 34.6801167,
@@ -99215,13 +99241,13 @@
                 34.6815454
               ]
             ],
-            "durationMin": 16,
+            "durationMin": 15,
             "mode": "walk"
           }
         },
         {
           "id": "d9-kasuga",
-          "time": "13:30",
+          "time": "13:55",
           "title": "Kasuga Taisha by the lantern avenue",
           "category": "temple",
           "lat": 34.6815454,
@@ -99241,13 +99267,13 @@
                 34.6892747
               ]
             ],
-            "durationMin": 16,
+            "durationMin": 15,
             "mode": "walk"
           }
         },
         {
           "id": "d9-nigatsudo",
-          "time": "14:30",
+          "time": "14:55",
           "title": "Nigatsu-dō — the balcony over Nara",
           "category": "temple",
           "lat": 34.6892747,
@@ -99267,13 +99293,13 @@
                 34.6888653
               ]
             ],
-            "durationMin": 7,
+            "durationMin": 8,
             "mode": "walk"
           }
         },
         {
           "id": "d9-6",
-          "time": "15:05",
+          "time": "15:25",
           "title": "Todai-ji",
           "description": "7 minutes downhill. The largest wooden building in the world, holding a 15 m bronze Buddha cast in 752. Inside, a pillar has a hole the size of the Buddha's nostril that people squeeze through for luck. ¥800, open 8:00–17:00. Allow 40 minutes.",
           "category": "temple",
@@ -99297,7 +99323,7 @@
         },
         {
           "id": "d9-5",
-          "time": "15:50",
+          "time": "16:10",
           "title": "Nandaimon gate and the deer",
           "description": "6 minutes south. A 25 m wooden gate from 1199 with two 8 m guardian statues inside it. This is the busiest deer spot: crackers are about ¥200 a stack, bow and they bow back. Feed them away from the stall, show empty hands when you're out, and keep maps and paper bags out of reach.\n\n**Getting back:** the Tōdai-ji Daibutsuden bus stop is 3 minutes from the gate, and city buses run to Kintetsu-Nara in about 5 minutes (¥250, IC card). Or walk it in 20 minutes through the park.",
           "category": "nature",
@@ -99322,14 +99348,14 @@
         },
         {
           "id": "d9-back",
-          "time": "16:40",
+          "time": "17:00",
           "title": "Train back to Kyoto",
           "category": "transit",
           "lat": 34.6842485,
           "lng": 135.8275275,
           "mapsQuery": "近鉄奈良駅",
           "address": "Kintetsu-Nara Station",
-          "description": "If you missed the mochi pounding this morning, the shop is 5 minutes down the arcade and open until 18:00. Then Kintetsu express toward Kyoto, change at Kintetsu-Tambabashi to the Keihan line north, off at Gion-Shijō. About an hour; back at the apartment around 17:50.",
+          "description": "If you missed the mochi pounding this morning, the shop is 5 minutes down the arcade and open until 18:00. Then Kintetsu express toward Kyoto, change at Kintetsu-Tambabashi to the Keihan line north, off at Gion-Shijō. About an hour; back at the apartment around 18:10.",
           "routeToNext": {
             "format": "geojson",
             "data": [
