@@ -99048,7 +99048,7 @@
           "id": "d9-3",
           "time": "11:00",
           "title": "Nakamura Tokichi Honten",
-          "description": "Matcha soba + parfait.\n\n**UJI MATCHA BACKUP OPTIONS** if Nakamura line is brutal:\n- **Itohkyuemon Uji Honten** — matcha soba + matcha desserts, best fallback.\n- **Tsuen Tea** — founded 1160, oldest tea shop in Japan. By Uji Bridge — served Hideyoshi.\n- **Masuda Chaho** — front gate of Byodo-in. Freshly stone-ground matcha on ice cream. **Locals' pick over Nakamura.**\n- **Fukujuen Uji-cha Kobo** — workshop where you grind your own matcha.",
+          "description": "Matcha and a parfait here; lunch is in Nara at Hirasō, so keep this to sweets (or share one matcha soba).\n\n**UJI MATCHA BACKUP OPTIONS** if Nakamura line is brutal:\n- **Itohkyuemon Uji Honten** — matcha soba + matcha desserts, best fallback.\n- **Tsuen Tea** — founded 1160, oldest tea shop in Japan. By Uji Bridge — served Hideyoshi.\n- **Masuda Chaho** — front gate of Byodo-in. Freshly stone-ground matcha on ice cream. **Locals' pick over Nakamura.**\n- **Fukujuen Uji-cha Kobo** — workshop where you grind your own matcha.",
           "category": "food",
           "lat": 34.8907,
           "lng": 135.8079,
@@ -99070,32 +99070,24 @@
           "lat": 34.6831,
           "lng": 135.8278,
           "routeToNext": {
-            "format": "polyline",
-            "data": "{eurEmy_|X??@T?\\?RCHGFO?EM?qAO?I??R?rB@lC?ZI?K??[As@@aA?_@?kB?S?QAuBA{@E_@Is@Iy@Ai@?_A?aC?g@?cA?yC?I?E?E?G?{C?o@?]?Y?eGJc@JWBWAcC?eA@k@Dg@Hc@TcAb@gBTeAL_ADS^{CDo@NyAFi@DW@O@wBA}DB[FWx@}AFUBMBY@c@?CAK?Y@i@@s@@c@Dq@@o@?]Ag@Kq@Ww@AIM]Oa@Qi@?IA]EEKIGECCE?_@@YNUXOPSZI`@K\\INOJYBYGa@OOAS@YFWTUX[j@UZWV",
-            "durationMin": 21,
-            "distanceM": 1759,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d9-5",
-          "time": "13:55",
-          "title": "Nara Park",
-          "description": "1,200 bowing deer. Shika senbei ¥200.",
-          "category": "nature",
-          "lat": 34.6851,
-          "lng": 135.843,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "}purEwbc|X??[JU?UEUUkAy@e@[Rc@JYj@u@LODGRQ`@a@bA{@`BmAd@Wj@WxA]NGRWDIZuAZ}BNNBJBp@@|@P~BNtDBBFDJHDD@\\?HPh@N`@L\\@HVv@Jp@@f@?\\An@Ep@Ab@Ar@Ah@?X@J?BAb@CXCLGTy@|AGVCZ@|DAvBANEVT@t@BbA@Z?f@@l@BR@d@?fCJfAF`@Dd@HHAN?XQn@_@f@Mb@G^?n@Fn@LNDLDl@R~@Td@Bj@@L??PJ~ADt@Dz@PhDBp@?BAv@Ct@El@Eh@EbA?j@CtA?T?Z?`@H\\Lf@H\\Fb@Bz@?TAv@EXKLUFqBAWHG\\?l@?f@CzB?L?L?jCAN?zB?LK?aACCAA?oBCYAIB?pB?R?J?z@AzA?hC@dC?Ja@@",
-            "durationMin": 23,
-            "distanceM": 1919,
+            "format": "geojson",
+            "data": [
+              [
+                135.8278,
+                34.6831
+              ],
+              [
+                135.8275,
+                34.6798
+              ]
+            ],
+            "durationMin": 4,
             "mode": "walk"
           }
         },
         {
           "id": "d9-4b",
-          "time": "14:20",
+          "time": "13:35",
           "title": "Nakatanidou mochi pounding",
           "description": "**MUST-DO SPECTACLE.** Sanjo-dori × Higashimuki intersection, 5-min walk south of Kintetsu-Nara. Yomogi (mugwort) mochi ¥130 each, cash only. The pounding show happens 10-15x/day (no fixed schedule — best odds noon-late afternoon, weekends up to 30x). The video everyone has of two guys pounding mochi at superhuman speed — this is the place. Eat the mochi immediately, it's only good warm.\n\nAfter Nakatanidou, continue to Todai-ji (10-min walk N). **Other Nara grazing along Higashimuki arcade + Sanjo-dori:**\n- **Hiraso** — kakinoha-zushi (persimmon-leaf mackerel/salmon sushi), Nara classic\n- **Tanaka Honten** — alt kakinoha-zushi + Kintetsu-Nara grab-and-go bento\n- **Imanishi Honten / Yamato Shoten** — narazuke (sake-lees pickles) souvenirs, vacuum-packed\n- **Mizuya Chaya** (Kasuga Taisha approach) — warabi mochi + kuzu mochi in a forest setting\n- **Shika senbei** — for the deer not you (¥200/pack, photo content)",
           "address": "29 Hashimotocho, Nara 630-8217",
@@ -99105,16 +99097,74 @@
           "lat": 34.6798,
           "lng": 135.8275,
           "routeToNext": {
-            "format": "polyline",
-            "data": "wktrEoy_|XmA?eCBq@?]?iCAE??gF?s@?qDAy@?]?OAkDEwAEo@Cs@?iB?iA?Q?aCAuC@WO?oBA}I?{EDW?S?eBAiB@C?_CBm@?qA?U?Q?yB@C?w@?I@?K?m@@EAo@Ce@C{@Ew@MwCW_GE}AEwAAaA?eB",
-            "durationMin": 23,
-            "distanceM": 1891,
+            "format": "geojson",
+            "data": [
+              [
+                135.8275,
+                34.6798
+              ],
+              [
+                135.830463,
+                34.680106
+              ]
+            ],
+            "durationMin": 4,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d9-lunch",
+          "time": "13:50",
+          "title": "Lunch — Hirasō (柿の葉ずし 平宗), persimmon-leaf sushi",
+          "category": "food",
+          "lat": 34.680106,
+          "lng": 135.830463,
+          "mapsQuery": "柿の葉ずし 平宗 奈良店",
+          "address": "30-1 Imamikado-chō, Nara (by Sarusawa Pond)",
+          "description": "Nara's signature dish: cured mackerel or salmon pressed on rice and wrapped in a persimmon leaf (unwrap it; you don't eat the leaf). The house dates from 1861. Lunch sets pair the sushi with noodles, and there's tea-scented rice porridge, another Nara dish. Open 11:30–20:00 on Wednesday, cards accepted. Tabelog 3.32 (307), Google 4.2 (1,161).\n\n**Backup 1 — Poku-Poku (ぽくぽく):** owner-run tonkatsu, 3 minutes further south at 23 Shōnami-chō. Tabelog 3.69 (336), Top-100 tonkatsu 2026; Google 4.5 (287). Lunch 11:15–14:30 on Wednesday, so only if you're seated by about 14:00.\n\n**Backup 2 — Omusubi Banshun:** made-to-order rice balls with about 20 fillings and free miso soup, 13 Kōmyōin-chō, 2 minutes west of Hirasō. Google 4.9 (1,854). Open 11:00–18:00. Ten minutes and you're done.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.830463,
+                34.680106
+              ],
+              [
+                135.843,
+                34.6851
+              ]
+            ],
+            "durationMin": 12,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d9-5",
+          "time": "14:45",
+          "title": "Nara Park",
+          "description": "1,200 bowing deer. Shika senbei ¥200.",
+          "category": "nature",
+          "lat": 34.6851,
+          "lng": 135.843,
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.843,
+                34.6851
+              ],
+              [
+                135.8398,
+                34.6889
+              ]
+            ],
+            "durationMin": 12,
             "mode": "walk"
           }
         },
         {
           "id": "d9-6",
-          "time": "14:45",
+          "time": "15:05",
           "title": "Todai-ji",
           "description": "Largest wooden building. 15m Buddha.",
           "category": "temple",
@@ -99130,7 +99180,7 @@
         },
         {
           "id": "d9-7",
-          "time": "16:00",
+          "time": "16:10",
           "title": "Kasuga Taisha",
           "description": "3,000 lanterns through forest.",
           "category": "temple",
@@ -99145,15 +99195,6 @@
         "distanceM": 15098,
         "mode": "subway",
         "osrmMin": 23,
-        "corrected": true
-      },
-      "routeToHotel": {
-        "format": "polyline",
-        "data": "{wtrEymc|XNR@FHJDNETCFkBXi@GY]eACCTy@vB@HVv@Jp@@f@?\\An@Ep@Ab@Ar@Ah@?X@J?BAb@CXCLGTy@|AGVCZ@|DAvBANEVGh@OxAEn@_@zCERM~@UdAc@fBUbAIb@Ef@Aj@?dA@bCCVKV{EDW?S?eBAiB@C?_CBm@?qA?U?Q?yB@C?w@?I@G?eB@gC@O?{@?oAAaAA]AuFIe@Aa@Aq@K{@KOCe@OSEc@S[QKMMYQw@Ka@K[MYKSMOEGYWQMSOOIOEUIc@GsBSIAiBSqCYgAKmBOo@Ea@@_@BQ@i@HYFw@Pu@Nw@RmATMBwCp@uCp@}A\\gB`@EBq@VEBo@\\YTUPk@l@q@`AyBtCe@p@mDdFcBvB_ChCeAfAUZW\\e@d@q@j@i@^m@^sB~@{At@[NYHiClAc@Pi@RqAXw@H_CCeA?YBs@Lg@P[P_@TyBvAu@d@QJGMISEUAY@WD[HYD[C_@KQKMSCK@uB^QBBh@Fh@JdAFn@Hp@XnCFj@f@lEPvABRBd@Dh@V~BFt@@\\?\\?\\A\\AXCXCXEVQt@Wp@ABQf@Sd@Qb@y@rBa@|@w@hBO^q@xA}@tBQb@k@lAu@vAa@`AQd@Sf@KPYv@yAfD}@jBcCrFELIPYr@IZIPy@lBENGPEPERCRUnBCTETGRGTIRIPMPIJONMJOFOFe@J_@VMJ[V]\\]^]f@ONc@^MPCF]l@{A|Cm@hAaBvCOXGLGNKZ_@fA_@rAuB`IeB|GiA|DwAxEy@`CcClGk@tAi@fAw@zAw@rAmAdBgAxAkAnAcAbAsB`B}@p@{AhAy@l@yBxA{AnAUNm@^y@b@a@To@Zu@\\e@R_@L[JuAd@sBh@uBz@aBj@cE~AcCbAiAd@u@\\aAb@a@PwAr@{Az@_@P}BlAmAr@g@`@{A~@}AfA[R_Ap@cAr@o@d@u@h@kAbAkAbAaA|@iB~AmAjAyArAqAnAsAnAoAfAwBlBoAbAcBlAgBrAsAx@}A~@aAj@}@d@u@`@e@RqAl@o@ZcE`BaAZ]Je@Jy@V}Ad@mCp@kCf@mATiARy@Ly@J{@JaCT}AJ{BJ}BHmBDcABaBB{ADcCFmBHeBLeBN}@H}@LoAPaAP}@PoAVmAZeAV_Bd@m@Py@VqAh@_Bn@s@ZwCnAwAl@sEnB{@Xs@Vo@NeAZw@R}@TaB\\oCd@u@LuAVaBRoAHaADgDDkBBkA?uD@iB?cBB}ABeADo@FqANaBVqATmA\\}@Z}@^qAl@gAp@kA|@uAjAoAjAoAtAy@hA{A|Be@|@q@nA}@pBuAjDo@nA}@vBo@~AyBvE_AhBe@v@u@pAk@`Am@~@_AnAc@h@_@XiBfB}AxAs@n@gAz@gAt@aBdAuAt@mAj@{@`@qAh@wBr@oA^aB\\yB`@cCXuCRoCNgBHsBD{DN{CR_E`@eBb@uCv@_Bh@{Br@m@Za@RsC~AyEtCwBtAiAx@gBxA_Af@aAd@iGjBw@ZaErAyBh@wBf@gB\\oDh@eBTcBRmCZ[?m@FuCT_A@aDBgDGoCMiBI}AIgJw@]@e@Cm@AI?{BAkA@yAHeBR{AXkCv@gDrAo@RwBt@e@Ni@Nu@Nm@Ho@Fg@Bq@@q@?y@Cs@G}@Ky@Ou@Ow@Se@Mg@Qk@Uk@W{E}BcAa@o@OkBw@wDyAgA]u@]m@]cA{@g@c@GEWMe@Sy@Wg@YWQ[Se@]ITyAzDkA|CSd@]`@WR]T_Ah@kC|A{IhFuElCcDlByCfBeAn@IBoAv@]PwCdB_B`Ae@V{Av@wBl@oB^wAXc@HuAVgB\\oB^]HiCd@mAJ_AA_IMo@AyCEqACoACqACm@tNQlDE~@[jFQnBa@pCi@vC{@xDE^AFARAfAB`G?B?nA?F?f@?n@qCGqBKiGOs@Cg@Cw@Go@Gi@Ig@Ic@Kg@Mg@Qi@Ug@Sc@Qa@SYOa@Yg@Wu@a@o@c@iBoB_BaBmBiByAsA_AgA}@eAu@cA{@aA_CaCm@w@sAqA}ByBmHiHsAuAmBoBsMoMwEuEo@i@y@q@eAo@eAi@iAc@mA_@u@Qu@MgAK_AGoCGeCAwHCio@g@yCCoII{JIaQMeHCyPM}IAoKImFGeFEyGGmEC_TM_HCoCCmLK_EGaEGmISiDKgc@wB}CKiFa@wDYwBKcCGkBCiAAiDCwAAqKKcHGc^s@qEKoDGOA_HMsDKsFQ_FMkEKyCGgDE_HGgJGmFCoCA{@AoBAoCMaAGuAKcEMuOy@oFa@mHYm@Ec@I]I_@OYQg@]_@]s@s@Y_@SWS]Uc@M_@Kc@Ie@Ge@Cg@Ag@@e@HsBHuAFcABaA@m@?i@Ck@Gk@Ki@Mg@Qg@Sa@S[Y]WW[Y[UeAy@aAw@mA{@m@c@kA{@_BgAkEyBSMSKYQSQOKOMKMKIGIOOIIIIGGGEGEGCICGAG?G@I@G@GBGDEDEDCFCFCHAHAHAH@J?HBJ@FDHDJHFFDHDHBLBJ@J?L?JALCJEJEFEHGDGDKBIBK@I?KAI?MCICGEKEG_@g@_BcAg@U]MOGk@QaBGI?_@ASAiBE_AE{CI[?QA}@C]?UAaAC]AY?q@Ao@CIAQ?gBEkBIkACm@AOu@[uAaA_EGWEUCWCWAUYoIAUe@aNG}AC]Ea@EYGOIUIMKQg@q@}@oAOSEGe@o@U]w@iAIKKQWWCAQMKEOGSCEAs@Gc@EOAa@EOAOAk@Go@EA?[CMAqBC}ACO?O?]AC?i@AG?q@CEAuAIOAQAOAmAKOAQAgAIu@EQ?qCM[AYA_AEQAOAgCK{CSG?WAOAa@CyAKmBM??UAMCGCYK{AeAg@a@qAy@SMWOe@_@m@g@A?EC]GKCa@GaAMi@IgAOKCcAOYEoAQWCu@ME?}@MMAOC??uAMQCoAMOAmBQSCB[?IFiAHkD@MOAyACABK?]?",
-        "durationMin": 85,
-        "distanceM": 43304,
-        "mode": "subway",
-        "osrmMin": 54,
         "corrected": true
       }
     },
