@@ -99364,24 +99364,50 @@
                 34.6842485
               ],
               [
-                135.77121,
-                35.005548
+                135.7573015,
+                35.0042697
               ]
             ],
-            "durationMin": 65,
+            "durationMin": 85,
+            "mode": "subway"
+          }
+        },
+        {
+          "id": "d9-dinner",
+          "time": "18:40",
+          "title": "Dinner — Wajō Ryōmen Sugari (和醸良麺 すがり)",
+          "category": "food",
+          "lat": 35.0042697,
+          "lng": 135.7573015,
+          "mapsQuery": "和醸良麺 すがり",
+          "address": "471-1 Kannondō-chō, Nakagyō (near Shijō-Karasuma)",
+          "description": "Rich dipping noodles and ramen in an old townhouse with a low door; the signature is motsu (beef offal) tsukemen, with pork and curry versions too. Order at the ticket machine before joining the queue; waits run about 30 minutes at busy times. Evening hours 18:00–22:00. Tabelog 3.67 (2,185), Ramen Top 100 2025; Google 4.1 (2,983).\n\n**Getting there from Gion-Shijō:** cross the bridge to Hankyu Kyoto-Kawaramachi, ride one stop to Karasuma (2 min), then walk about 5 minutes. Walking the whole way is 1.5 km, 18 minutes.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7573015,
+                35.0042697
+              ],
+              [
+                135.7706162,
+                35.0031795
+              ]
+            ],
+            "durationMin": 14,
             "mode": "subway"
           }
         },
         {
           "id": "d9-jazz",
-          "time": "20:30",
-          "title": "Jazz bar — Hello Dolly, Pontochō",
+          "time": "20:00",
+          "title": "Cocktails — Bar Craft Club Kamogawa",
           "category": "bar",
-          "lat": 35.005548,
-          "lng": 135.77121,
-          "mapsQuery": "ハロードーリィ 先斗町",
-          "address": "161-2 Matsumoto-chō, Pontochō, Nakagyō",
-          "description": "A vinyl jazz bar that has been in Pontochō for about 50 years: dim, antique-filled, records playing, river side of the alley. Sit at the bar; they take parties of two without a booking. Open 17:30–00:30 on Wednesday. Google 4.3 (421), Tabelog 3.15 (49).\n\n**If you want live music instead:** Gion Capotasto, a basement jazz club 8 minutes from the apartment with a band and open-mic sit-ins, non-smoking, from 19:00 (Google 4.8 from 129). Or Le Club Jazz near Sanjō, sets from 19:00 with a cover of about ¥2,800 including a drink (Google 4.4 from 203).\n\nDinner beforehand is still to be chosen."
+          "lat": 35.0031795,
+          "lng": 135.7706162,
+          "mapsQuery": "BAR CRAFT倶楽部 KAMOGAWA",
+          "address": "RAKUAS Kiyamachi 4F, 123 Saitō-chō, Shimogyō",
+          "description": "Sister bar to the one from Tuesday, which is closed on Wednesdays. Same matcha old fashioned and yuzu whisky sour, plus a rooftop terrace over the Kamo River. The entrance is on the 4th floor, past a sukiyaki restaurant. Open 19:00–02:00. Google 5.0 (91); Tabelog not checked.\n\nFrom dinner: Hankyu one stop back to Kyoto-Kawaramachi, then 3 minutes on foot (or walk 1.35 km, 16 minutes). Home is 950 m, 11 minutes.\n\n**If you want music after:** Hello Dolly jazz bar in Pontochō is 300 m, 4 minutes away, open to 00:30."
         }
       ]
     },
