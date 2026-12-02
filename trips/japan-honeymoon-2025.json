@@ -99414,233 +99414,107 @@
     {
       "date": "2026-12-03",
       "dayNumber": 10,
-      "theme": "Arashiyama statues and bamboo, Fushimi Inari at dusk",
+      "theme": "Fushimi Inari summit, temple loop, Gion Corner, counter sushi and jazz",
       "city": "Kyoto",
       "activities": [
         {
-          "id": "d10-go",
-          "time": "10:00",
-          "title": "Train to Arashiyama — Hankyu from Kyoto-Kawaramachi, change at Katsura",
-          "category": "transit",
-          "lat": 35.0037,
-          "lng": 135.769,
-          "mapsQuery": "Kyoto-Kawaramachi Station",
-          "address": "Hankyu Kyoto-Kawaramachi Station",
-          "description": "Slow start: up at 9:00, quick coffee and toast at Gion Coffee Nanafuku (4 minutes from the apartment, open from 7:30). The Hankyu station is 1.2 km, about 14 minutes on foot, across the Shijō bridge. Ride to Katsura, change to the Arashiyama line; about 25 minutes in all. You arrive south of the river and cross the famous bridge on the way in.",
+          "id": "d10-coffee",
+          "time": "08:00",
+          "title": "B: coffee and pastries — Gion Coffee Nanafuku",
+          "category": "food",
+          "lat": 35.0033506,
+          "lng": 135.7773309,
+          "mapsQuery": "Gion Coffee Nanafuku",
+          "address": "540-2 Gionmachi Minamigawa, Higashiyama",
+          "description": "B picks up breakfast to bring back: 510 m, 6 minutes from the apartment. Opens 7:30; known for its sweet bread and the cat-face French toast, and coffee to go is a little cheaper. Google 4.6 (535).",
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
-                135.769,
+                135.7773309,
+                35.0033506
+              ],
+              [
+                135.7722,
+                35.0037
+              ]
+            ],
+            "durationMin": 6,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d10-go",
+          "time": "09:00",
+          "title": "Leave together — Keihan from Gion-Shijō to Fushimi-Inari",
+          "category": "transit",
+          "lat": 35.0037,
+          "lng": 135.7722,
+          "mapsQuery": "Gion-Shijo Station",
+          "address": "Keihan Gion-Shijō Station",
+          "description": "Apartment to the station is 990 m, 12 minutes. Take any southbound Keihan train (local, semi-express or express all stop at Fushimi-Inari); about 8 minutes, no change. Rain: 40% until 13:00, so carry umbrellas and wear shoes with grip — the stone steps get slick.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7722,
                 35.0037
               ],
               [
-                135.6815977,
-                35.0103207
+                135.7714,
+                34.9669
               ]
             ],
-            "durationMin": 25,
+            "durationMin": 10,
             "mode": "subway"
           }
         },
         {
-          "id": "d10-1",
-          "time": "10:35",
-          "title": "Hankyu Arashiyama Station",
-          "description": "Walk north across the river: 890 m, 11 minutes to Togetsukyō Bridge.",
-          "category": "transit",
-          "lat": 35.0103207,
-          "lng": 135.6815977,
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.6815977,
-                35.0103207
-              ],
-              [
-                135.677,
-                35.0136
-              ]
-            ],
-            "durationMin": 11,
-            "mode": "walk"
-          },
-          "mapsQuery": "Hankyu Arashiyama Station"
-        },
-        {
-          "id": "d10-3",
-          "time": "10:50",
-          "title": "Togetsukyo Bridge",
-          "description": "The classic Arashiyama postcard over the Katsura River. Cross it, then pick up a taxi on the north side for Otagi Nenbutsu-ji: about 3 km uphill, 10–12 minutes. Taking the taxi up means every step after it is downhill.",
-          "category": "walk",
-          "lat": 35.0136,
-          "lng": 135.677,
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.677,
-                35.0136
-              ],
-              [
-                135.6615546,
-                35.0311428
-              ]
-            ],
-            "durationMin": 12,
-            "mode": "taxi"
-          }
-        },
-        {
-          "id": "d10-2a",
-          "time": "11:15",
-          "title": "Otagi Nenbutsuji (1200 stone faces)",
-          "description": "1,200 mossy stone rakan figures carved by amateur sculptors in 1981–91, each with a different face: laughing, drinking, meditating, holding a cat. Quiet and very photogenic; allow 40 minutes. Open 9:00 to about 16:00, closed Wednesdays; admission ¥1,000. Google 4.6 (4,810).",
-          "address": "2-5 Sagatoriimoto Fukatanicho, Ukyo Ward, Kyoto",
+          "id": "d10-7",
+          "time": "09:30",
+          "title": "Fushimi Inari Taisha — up to the summit",
           "category": "temple",
-          "costPerPerson": 300,
-          "currency": "JPY",
-          "lat": 35.0311428,
-          "lng": 135.6615546,
+          "lat": 34.9672,
+          "lng": 135.7727,
+          "mapsQuery": "Fushimi Inari Taisha",
+          "address": "68 Fukakusa Yabunouchichō, Fushimi",
+          "description": "The shrine gate is 240 m, 3 minutes from the station. The full loop to the summit is about 4 km of stone steps: allow 2 to 2.5 hours with photos. The densest tunnels (Senbon Torii) are in the first 20–30 minutes; the Yotsutsuji viewpoint, about halfway, is the place to turn back if the rain is heavy. Free, open 24 hours.",
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
-                135.6615546,
-                35.0311428
+                135.7727,
+                34.9672
               ],
               [
-                135.6656131,
-                35.0269596
+                135.771991,
+                34.9678945
               ]
             ],
-            "durationMin": 8,
+            "durationMin": 2,
             "mode": "walk"
           }
         },
         {
-          "id": "d10-2b",
-          "time": "12:05",
-          "title": "Adashino Nenbutsuji (8,000 Buddhas)",
-          "description": "670 m, 8 minutes downhill from Otagi along the thatched-roof Saga-Toriimoto street. About 8,000 small weathered stone Buddhas and markers gathered for the forgotten dead, plus a small, nearly empty bamboo path behind the main hall. No photos inside the central stone enclosure. Open 9:00–15:30. Google 4.4 (2,296).",
-          "address": "17 Sagatoriimoto Adashinocho, Ukyo Ward, Kyoto",
-          "category": "temple",
-          "costPerPerson": 500,
-          "currency": "JPY",
-          "lat": 35.0269596,
-          "lng": 135.6656131,
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.6656131,
-                35.0269596
-              ],
-              [
-                135.6713013,
-                35.0168187
-              ]
-            ],
-            "durationMin": 18,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d10-2",
-          "time": "13:00",
-          "title": "Arashiyama Bamboo Grove",
-          "description": "1.5 km, 18 minutes downhill from Adashino through the quiet back lanes of Saga. You enter the grove from its north end and walk it toward town. It will be busy at this hour; the path is short, so 20 minutes is enough.",
-          "category": "nature",
-          "lat": 35.0168187,
-          "lng": 135.6713013,
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.6713013,
-                35.0168187
-              ],
-              [
-                135.6779,
-                35.0148
-              ]
-            ],
-            "durationMin": 12,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d10-2c",
-          "time": "13:35",
-          "title": "Lunch in Arashiyama town",
-          "description": "Walk back down toward Togetsukyo. Yudofu (tofu hot pot) is the Arashiyama signature — try Shoraian or Yudofu Sagano. Or grab matcha soba at Arashiyama Yoshimura with bridge views.\n\n**ARASHIYAMA LUNCH PICKS (mid-tier ¥1500-3000)**:\n1. **Shoraian** ⭐ — yuba/tofu kaiseki riverside with mountain view. Shofu set ¥5,800 (yudofu + wagyu). **Reserve.** Hike up the hill.\n2. **Yudofu Sagano** — the famous one; touristy but solid in a temple setting.\n3. **Arashiyama Yoshimura** — stone-milled soba with Togetsukyo Bridge view. Best non-tofu option.\n4. **Saga Tofu Ine** — fresh seasonal yuba + yudofu, less crowded than Sagano.\n5. **Unagi Hirokawa** — Michelin grilled eel, main street. Reserve.\n6. **Telacoya Honpo** (in front of Togetsukyo) — dango + senbei graze ¥200-400.\n7. **% Arabica Arashiyama** — riverside coffee, takeout only.",
-          "address": "Arashiyama, Ukyo Ward, Kyoto",
+          "id": "d10-lunch",
+          "time": "12:00",
+          "title": "Lunch — Niku no Odakichi, wagyu beef bowls",
           "category": "food",
-          "costPerPerson": 2500,
-          "currency": "JPY",
-          "lat": 35.0148,
-          "lng": 135.6779,
+          "lat": 34.9678945,
+          "lng": 135.771991,
+          "mapsQuery": "Niku no Odakichi Fushimi Inari",
+          "address": "2-3 Fukakusa Kaidōchō, Fushimi",
+          "description": "130 m, 2 minutes from the shrine gate. Order the large Inari beef bowl, which comes with a giant inari, or the tempura soba with a mini beef bowl. Open 10:00–20:30; expect a 15–20 minute wait at noon. Google 4.6 (1,373), Tabelog 3.14 (51).\n\n**If the line is long — Nezameya:** inari sushi stuffed to order, in business since 1540, steps away. Tabelog 3.48 (403).",
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
-                135.6779,
-                35.0148
-              ],
-              [
-                135.6788,
-                35.0184
-              ]
-            ],
-            "durationMin": 7,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d10-4",
-          "time": "14:45",
-          "title": "Train to Inari — JR Saga-Arashiyama, change at Kyoto",
-          "description": "590 m, 7 minutes from lunch. JR Sagano line to Kyoto Station (about 16 minutes), then the JR Nara line two stops to Inari (5 minutes). Allow 45 minutes with the change.",
-          "category": "transit",
-          "lat": 35.0184,
-          "lng": 135.6788,
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.6788,
-                35.0184
+                135.771991,
+                34.9678945
               ],
               [
                 135.7714,
                 34.9669
-              ]
-            ],
-            "durationMin": 45,
-            "mode": "subway"
-          },
-          "mapsQuery": "Saga-Arashiyama Station",
-          "address": "JR Saga-Arashiyama Station"
-        },
-        {
-          "id": "d10-6",
-          "time": "15:40",
-          "title": "Inari Station",
-          "description": "The shrine gate is directly across the road: 250 m, 3 minutes.",
-          "category": "transit",
-          "lat": 34.9669,
-          "lng": 135.7714,
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.7714,
-                34.9669
-              ],
-              [
-                135.7728,
-                34.967
               ]
             ],
             "durationMin": 3,
@@ -99648,59 +99522,301 @@
           }
         },
         {
-          "id": "d10-7",
-          "time": "15:45",
-          "title": "Fushimi Inari Taisha at dusk",
-          "description": "The afternoon tour groups thin out after 16:00 and sunset is about 16:45, so you climb in golden light and come down with the lanterns lit. The densest tunnels of gates are in the first 20–30 minutes. Go as far as the Yotsutsuji viewpoint (about 45 minutes up, 30 down) only if your legs are up for it; turning back at the Senbon Torii is completely fine. Free, open 24 hours.\n\nHome: Keihan Fushimi-Inari Station is 5 minutes west of the gate; direct train to Gion-Shijō, about 8 minutes.",
-          "category": "temple",
-          "lat": 34.967,
-          "lng": 135.7728,
+          "id": "d10-split",
+          "time": "13:00",
+          "title": "Keihan back north — split up",
+          "category": "transit",
+          "lat": 34.9669,
+          "lng": 135.7714,
+          "mapsQuery": "Fushimi-Inari Station Keihan",
+          "address": "Keihan Fushimi-Inari Station",
+          "description": "260 m, 3 minutes from lunch to the station. Northbound Keihan: B gets off at Shichijō (about 5 minutes) for the temple loop; Madison rides on to Gion-Shijō (about 8 minutes) for her massage.\n\n**Madison's massage, about 14:00 — not booked yet:** Hiyoshidō in Gion (traditional shiatsu, walk-ins, about ¥7,500 for 90 min), Riraku Spa at the Hyatt Regency (¥28,000 for 90 min shiatsu, or ¥29,000 for the cypress bath plus a 60-min treatment; get off at Shichijō with B), or Banyan Tree Higashiyama (¥50,000 private onsen plus massage, short taxi).",
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
-                135.7728,
-                34.967
+                135.7714,
+                34.9669
               ],
               [
-                135.77,
-                35.004
+                135.7717126,
+                34.9878845
               ]
             ],
-            "durationMin": 30,
+            "durationMin": 20,
             "mode": "subway"
           }
         },
         {
-          "id": "d10-7b",
-          "time": "18:30",
-          "title": "Torisei Shijo Kiyamachi dinner",
-          "description": "50+ year yakitori institution, **2-min walk from Bee's Knees speakeasy.** A proper dinner after the gates, before the late-night cocktails. ¥3-4K pp. Chicken skewers + tsukune + Kyoto-chicken sashimi. Solo or counter seating. Walk-in friendly.\n\n**ALTERNATIVES nearby Kiyamachi/Kawaramachi** if Torisei is full:\n- **Torigoro Kawaramachi** — ¥300/skewer izakaya, all-you-can-eat option.\n- **Issen Yoshoku (Gion)** — single-menu okonomiyaki novelty, walk-in.\n- **Honke Daiichi Asahi** (Kyoto Station) — Kyoto classic shoyu ramen, but it's a detour.\n- **Nishiki Warai** — okonomiyaki on Nishiki arcade fringe.\n- **Weekenders Coffee Tominokoji** — pre-dinner espresso in a hidden alley (Brian-coded).",
-          "address": "Shijo-Kiyamachi area, Nakagyo-ku, Kyoto",
-          "category": "food",
-          "costPerPerson": 3500,
-          "currency": "JPY",
-          "lat": 35.004,
-          "lng": 135.77,
+          "id": "d10-sanju",
+          "time": "13:15",
+          "title": "B: Sanjūsangen-dō — 1,001 golden statues",
+          "category": "temple",
+          "lat": 34.9878845,
+          "lng": 135.7717126,
+          "mapsQuery": "Sanjusangendo",
+          "address": "657 Sanjūsangendōmawari, Higashiyama",
+          "description": "630 m, 8 minutes from Shichijō station. The 120 m hall of 1,001 life-size gilded Kannon; shoes off, no photos inside. Allow 45 minutes. Open 9:00–16:00. Google 4.7 (18,244).",
           "routeToNext": {
-            "format": "polyline",
-            "data": "utstEqqt{XAiA?K?CAI?I?SAgA?Y?eC?G?QAI?Ge@EeAGeAEiACOA_GKM?QAeDEoAA[?]Am@?c@BuA?Y?@V@BN`D?JJxBB`@P?zA??I?a@",
-            "durationMin": 7,
-            "distanceM": 603,
+            "format": "geojson",
+            "data": [
+              [
+                135.7717126,
+                34.9878845
+              ],
+              [
+                135.7735738,
+                34.9879465
+              ]
+            ],
+            "durationMin": 5,
             "mode": "walk"
           }
         },
         {
-          "id": "d10-8",
-          "time": "21:00",
-          "title": "Bee's Knees · Kyoto speakeasy",
-          "description": "Last Kyoto nightcap. Quiet, tucked-away speakeasy, classic cocktails. Get dinner around Kawaramachi area first, then walk over. Cash preferred.",
-          "address": "364 Kamiyacho, Nakagyo-ku, Kyoto 604-0961 (Matsuya Bldg 1F)",
+          "id": "d10-yogen",
+          "time": "14:00",
+          "title": "B: Yōgen-in — the blood-stained ceiling",
+          "category": "temple",
+          "lat": 34.9879465,
+          "lng": 135.7735738,
+          "mapsQuery": "Yogen-in Temple Kyoto",
+          "address": "656 Sanjūsangendōmawari, Higashiyama",
+          "description": "430 m, 5 minutes. A tiny temple whose ceiling is made from floorboards stained by samurai who died defending Fushimi Castle, plus bold painted sliding doors. Admission ¥600. **Closes 14:30** — skip it if the statues ran long.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7735738,
+                34.9879465
+              ],
+              [
+                135.7764126,
+                34.9873481
+              ]
+            ],
+            "durationMin": 5,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d10-chishaku",
+          "time": "14:25",
+          "title": "B: Chishaku-in — garden and quiet halls",
+          "category": "temple",
+          "lat": 34.9873481,
+          "lng": 135.7764126,
+          "mapsQuery": "Chishaku-in Temple",
+          "address": "964 Higashikawarachō, Higashiyama",
+          "description": "430 m, 5 minutes. Big, uncrowded temple grounds; ¥500 for the garden hall. Open 9:00–16:00. Google 4.5 (2,596).",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7764126,
+                34.9873481
+              ],
+              [
+                135.772277,
+                34.9915898
+              ]
+            ],
+            "durationMin": 11,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d10-toyokuni",
+          "time": "15:05",
+          "title": "B: Toyokuni Shrine",
+          "category": "temple",
+          "lat": 34.9915898,
+          "lng": 135.772277,
+          "mapsQuery": "Toyokuni Shrine Kyoto",
+          "address": "530 Chayachō, Higashiyama",
+          "description": "900 m, 11 minutes. Shrine to the warlord Toyotomi Hideyoshi, with one of Japan's largest temple bells next door at Hōkō-ji. A short stop; open all day.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.772277,
+                34.9915898
+              ],
+              [
+                135.7743873,
+                34.9935914
+              ]
+            ],
+            "durationMin": 4,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d10-kawai",
+          "time": "15:20",
+          "title": "B: Kawai Kanjirō's House — a potter's home and kiln",
+          "category": "art",
+          "lat": 34.9935914,
+          "lng": 135.7743873,
+          "mapsQuery": "Kawai Kanjiro's House",
+          "address": "569 Kanegafuchichō, Gojōzaka, Higashiyama",
+          "description": "360 m, 4 minutes. The preserved wooden house, studio and climbing kiln of the folk-craft potter Kawai Kanjirō. Allow 30–45 minutes. Open 10:00–16:30, closed Mondays. Google 4.7 (952).",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7743873,
+                34.9935914
+              ],
+              [
+                135.7733663,
+                34.9970888
+              ]
+            ],
+            "durationMin": 6,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d10-rokuhara",
+          "time": "16:00",
+          "title": "B: Rokuharamitsu-ji",
+          "category": "temple",
+          "lat": 34.9970888,
+          "lng": 135.7733663,
+          "mapsQuery": "Rokuharamitsuji Temple",
+          "address": "81-1 Rokurochō, Higashiyama",
+          "description": "500 m, 6 minutes. A 1,000-year-old temple; the treasure hall holds the famous statue of the monk Kūya with six tiny Buddhas coming out of his mouth. Open 8:30–16:30.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7733663,
+                34.9970888
+              ],
+              [
+                135.7758058,
+                35.0001126
+              ]
+            ],
+            "durationMin": 8,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d10-yasui",
+          "time": "16:30",
+          "title": "B: Yasui Konpira-gū — the crawl-through stone",
+          "category": "temple",
+          "lat": 35.0001126,
+          "lng": 135.7758058,
+          "mapsQuery": "Yasui Konpiragu Shrine",
+          "address": "70 Shimobenten-chō, Higashiyama",
+          "description": "700 m, 8 minutes. Write a wish on a paper slip (¥100), crawl through the hole in the paper-covered boulder one way to cut bad ties and back to tie good ones, then stick the slip on the stone. Open all day.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7758058,
+                35.0001126
+              ],
+              [
+                135.7762665,
+                35.0036644
+              ]
+            ],
+            "durationMin": 6,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d10-gozu",
+          "time": "17:00",
+          "title": "Meet up — Gion Gozu soft serve",
+          "category": "food",
+          "lat": 35.0036644,
+          "lng": 135.7762665,
+          "mapsQuery": "GION GOZU 四条店",
+          "address": "555 Gionmachi Minamigawa, Higashiyama",
+          "description": "530 m, 6 minutes from Yasui Konpira-gū. Creamy vanilla or chocolate soft serve, and silky custard puddings (black sesame, roasted green tea). Open until 22:00. Google 4.6 (371).\n\nThen back to the apartment to rest and change if you like: 620 m, 8 minutes.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7762665,
+                35.0036644
+              ],
+              [
+                135.77535,
+                35.00135
+              ]
+            ],
+            "durationMin": 6,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d10-show",
+          "time": "18:45",
+          "title": "Gion Corner — 19:00 show",
+          "category": "experience",
+          "lat": 35.00135,
+          "lng": 135.77535,
+          "mapsQuery": "Gion Corner",
+          "address": "570-2 Gionmachi Minamigawa, Higashiyama",
+          "description": "Tickets are in your email. Apartment to the theatre is 510 m, 6 minutes; arrive by 18:45. About an hour of short pieces: Kyoto dance by a maiko, tea ceremony, flower arranging, koto, court dance and a kyōgen comedy.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.77535,
+                35.00135
+              ],
+              [
+                135.7726026,
+                35.0050081
+              ]
+            ],
+            "durationMin": 8,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d10-sushi",
+          "time": "20:10",
+          "title": "Dinner — Gion Sushi Shōkichi, counter (walk-in)",
+          "category": "food",
+          "lat": 35.0050081,
+          "lng": 135.7726026,
+          "mapsQuery": "Gion Sushi Shokichi",
+          "address": "MIRAI Gion Bldg 2F, 161-4 Tokiwachō, Higashiyama",
+          "description": "670 m, 8 minutes from Gion Corner; go straight there. Independent Edomae counter run by a young chef team; the chef introduces every piece. Open until 22:00. Courses: Tuna ¥10,000 (lean to fatty tuna), Special ¥15,000 (tuna, scallop, red prawn, eel), Premium ¥26,000; ask for uni. Google 4.9 (270); not on Tabelog.\n\nYou're walking in, so seats aren't guaranteed; the front desk can call 075-561-3456 in the afternoon to check.\n\n**If it's full:** Taishō Sushi Gion (order by the piece, open until 23:00, 3 minutes south on Shijō) or Sushi Dokoro Otowa (open until 2:00, Tabelog 3.24).",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.7726026,
+                35.0050081
+              ],
+              [
+                135.77121,
+                35.005548
+              ]
+            ],
+            "durationMin": 5,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d10-dolly",
+          "time": "21:45",
+          "title": "Nightcap — Hello Dolly jazz bar",
           "category": "bar",
-          "costPerPerson": 3500,
-          "currency": "JPY",
-          "lat": 35.0083,
-          "lng": 135.7707
+          "lat": 35.005548,
+          "lng": 135.77121,
+          "mapsQuery": "Hello Dolly Pontocho",
+          "address": "161-2 Matsumotochō, Pontochō, Nakagyō",
+          "description": "450 m, 5 minutes over the Shijō bridge. A Pontochō listening bar spinning jazz vinyl for about 50 years. Pairs are best at the bar. Open until 00:30. Google 4.3 (421), Tabelog 3.15 (49).\n\nHome: 1.3 km, 16 minutes."
         }
       ]
     },
