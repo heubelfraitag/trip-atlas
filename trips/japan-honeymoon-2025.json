@@ -96704,8 +96704,8 @@
                 34.6688
               ],
               [
-                135.5031,
-                34.6657
+                135.5027298,
+                34.6687742
               ]
             ],
             "durationMin": 2,
@@ -96720,14 +96720,14 @@
           "category": "food",
           "costPerPerson": 600,
           "currency": "JPY",
-          "lat": 34.6657,
-          "lng": 135.5031,
+          "lat": 34.6687742,
+          "lng": 135.5027298,
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
-                135.5031,
-                34.6657
+                135.5027298,
+                34.6687742
               ],
               [
                 135.50125,
@@ -96859,8 +96859,8 @@
                 34.6641368
               ],
               [
-                135.50171,
-                34.66816
+                135.5026104,
+                34.6681187
               ]
             ],
             "durationMin": 10,
@@ -96873,8 +96873,8 @@
           "title": "Hozenji Yokocho",
           "description": "Moss-covered Buddha, tiny bars. Map opens at Hozen-ji Temple (moss Buddha).",
           "category": "walk",
-          "lat": 34.66816,
-          "lng": 135.50171,
+          "lat": 34.6681187,
+          "lng": 135.5026104,
           "address": "Hozen-ji Temple, 1-2-16 Namba, Chuo, Osaka"
         }
       ]
