@@ -96542,7 +96542,7 @@
     {
       "date": "2026-12-04",
       "dayNumber": 11,
-      "theme": "Taxi to Osaka, Amemura thrift + Dotonbori street food",
+      "theme": "Osaka: Mizuno, Amemura + Horie thrift, Ura-Namba bars, Nayuta",
       "city": "Osaka",
       "activities": [
         {
@@ -96580,7 +96580,7 @@
           "lng": 135.5007625,
           "mapsQuery": "Cross Hotel Osaka",
           "address": "2-5-15 Shinsaibashisuji, Chuo-ku, Osaka",
-          "description": "Check-in is from 15:00, so leave all the bags at the front desk. While you're there: ask them to **add Brian to the reservation** (it's under Madison) and whether the exterior renovation is still noisy.\n\nThen head to the flea market: walk 7 min (600 m) to Shinsaibashi Station, Midosuji line 3 stops to Umeda (~8 min), then 6 min (500 m) to the shrine.",
+          "description": "Check-in is from 15:00, so leave all the bags at the front desk. While you're there: ask them to **add Brian to the reservation** (it's under Madison) and whether the exterior renovation is still noisy.\n\nThen walk 5 min to Mizuno. (Ohatsu Tenjin flea market is now optional — see the Kinji card.)",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -96589,61 +96589,19 @@
                 34.6697148
               ],
               [
-                135.5006,
-                34.675
-              ],
-              [
-                135.4983,
-                34.7023
-              ],
-              [
-                135.5007629,
-                34.6992683
-              ]
-            ],
-            "durationMin": 25,
-            "mode": "subway"
-          }
-        },
-        {
-          "id": "d11-flea",
-          "time": "11:45",
-          "title": "Ohatsu Tenjin flea market",
-          "category": "shop",
-          "lat": 34.6992683,
-          "lng": 135.5007629,
-          "mapsQuery": "Tsuyuno Shrine Ohatsu Tenjin",
-          "address": "2-5-4 Sonezaki, Kita-ku, Osaka",
-          "description": "Held on the first Friday of the month (today), 7:00–16:30, free. Antiques, ceramics and Shōwa-retro goods under the shrine's stone lanterns. Size varies: sources say 10–40 stalls. Bring cash. **Check @ohatsutenjin_nominoichi on Instagram in the morning in case rain cancels it** — if it's off, go straight to the Amemura thrift shops instead.\n\nAround 12:45, Midosuji line from Umeda to Namba (~10 min), then walk to Mizuno.",
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.5007629,
-                34.6992683
-              ],
-              [
-                135.4983,
-                34.7023
-              ],
-              [
-                135.5013,
-                34.6664
-              ],
-              [
                 135.5032226,
                 34.6683548
               ]
             ],
-            "durationMin": 30,
-            "mode": "subway"
+            "durationMin": 5,
+            "mode": "walk"
           }
         },
         {
           "id": "d11-7",
-          "time": "13:15",
+          "time": "11:25",
           "title": "Lunch — Okonomiyaki Mizuno",
-          "description": "Since 1945, open 11:00–22:00. Going at lunch instead of dinner to dodge the worst of the line. Get a couple of the mini okonomiyaki to try more flavours.",
+          "description": "Since 1945; Tabelog 3.57, Okonomiyaki Hyakumeiten 2025. No reservations, so go now, right after opening (11:00). Order the **yamaimo-yaki** (100% mountain-yam batter, no flour — soft at first, crisp later). The mini set lets you try the top three.",
           "category": "food",
           "lat": 34.6683548,
           "lng": 135.5032226,
@@ -96665,7 +96623,7 @@
         },
         {
           "id": "d11-otako",
-          "time": "14:00",
+          "time": "12:25",
           "title": "Takoyaki — Honke Ōtako",
           "category": "food",
           "lat": 34.6686734,
@@ -96681,29 +96639,6 @@
                 34.6686734
               ],
               [
-                135.5014,
-                34.6688
-              ]
-            ],
-            "durationMin": 3,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d11-4",
-          "time": "14:20",
-          "title": "Dotonbori Glico sign",
-          "category": "walk",
-          "lat": 34.6688,
-          "lng": 135.5014,
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.5014,
-                34.6688
-              ],
-              [
                 135.5027298,
                 34.6687742
               ]
@@ -96714,7 +96649,7 @@
         },
         {
           "id": "d11-5",
-          "time": "14:40",
+          "time": "12:35",
           "title": "Takoyaki Wanaka",
           "description": "¥600 for 8.\n\n**BONUS DOTONBORI CRAWL PICKS** beyond your 6 planned anchors:\n\n**OTHER TAKOYAKI**\n- **Otako** — oldest takoyaki in Dotonbori, larger octopus chunks (locals').\n- **Takoya Dotonbori Kukuru** — softer/creamier interior, giant octopus signboard, eat-in upstairs.\n- **Konamon Museum (Dotonbori)** — 5-brand takoyaki sampler under one roof (Aizuya + Kukuru + Juhachiban + Yamachan + Kogaryu).\n\n**ALT OKONOMIYAKI**\n- **Hozenji Sanpei** ⭐ — Time Out Osaka #1 pick, 40+ years, tiny counter inside Hozenji Yokocho (overlaps your anchor).\n- **Chibo Dotonbori** — big chain, reliable, less touristy than Mizuno.\n- **Negiyaki Yamamoto** (Namba branch) — green-onion pancake, locals' niche pick.\n\n**CRAB / SUSHI / ICONIC**\n- **Kani Doraku Honten** — giant moving crab sign; streetside stall has grilled crab legs + crab shumai.\n- **Kura Sushi Dotonbori** — ¥115/plate conveyor belt, gacha-prize gimmick.\n\n**PORK BUNS / RAMEN / LATE-NIGHT**\n- **551 Horai Namba/Dotonbori** ⭐ — Osaka butaman (pork buns) since 1945; red box is THE Osaka souvenir. Steam-grab-and-go.\n- **Ichiran Dotonbori Main Building** — 24-hour tonkotsu, the flagship destination branch.\n\n**DESSERT / PHOTO**\n- **Pablo Cheese Tart** (Shinsaibashi 1-chome flagship) — founding location, freshly baked half-baked tart.\n- **Strawberry Mania Dotonbori** — strawberry tanghulu (crystal-glazed skewer, ¥600).\n- **Rikuro's Cheesecake Namba Honten** — jiggly cheesecake from the oven with branded bell ring, 5 min south.",
           "category": "food",
@@ -96730,55 +96665,261 @@
                 34.6687742
               ],
               [
-                135.50125,
-                34.67278
+                135.5014,
+                34.6688
               ]
             ],
-            "durationMin": 8,
+            "durationMin": 2,
             "mode": "walk"
           }
         },
         {
-          "id": "d11-6",
-          "time": "15:10",
-          "title": "Shinsaibashi arcade",
-          "description": "Covered shopping street running 600m. Map opens mid-arcade — Street View to walk it.",
-          "category": "shop",
-          "lat": 34.67278,
-          "lng": 135.50125,
-          "address": "Shinsaibashi-suji Shopping Street, Chuo, Osaka",
+          "id": "d11-4",
+          "time": "12:45",
+          "title": "Dotonbori Glico sign",
+          "category": "walk",
+          "lat": 34.6688,
+          "lng": 135.5014,
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
-                135.50125,
-                34.67278
+                135.5014,
+                34.6688
+              ],
+              [
+                135.5015412,
+                34.6721086
+              ]
+            ],
+            "durationMin": 5,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-watchnian",
+          "time": "12:55",
+          "title": "Look only — Watchnian (used luxury watches)",
+          "category": "shop",
+          "lat": 34.6721086,
+          "lng": 135.5015412,
+          "mapsQuery": "WATCHNIAN Shinsaibashi Store",
+          "address": "1-5-18 Shinsaibashisuji, Chuo-ku",
+          "description": "Big pre-owned luxury watch shop right on the arcade (Google 4.9). Prices are firm and mostly Rolex/Omega level, so treat it as a 15-min look; the ~$100 watch hunt is at BB Amemura later.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5015412,
+                34.6721086
+              ],
+              [
+                135.5016161,
+                34.6726828
+              ]
+            ],
+            "durationMin": 2,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-mooken",
+          "time": "13:10",
+          "title": "MooKEN — viral mini cream puffs",
+          "category": "food",
+          "lat": 34.6726828,
+          "lng": 135.5016161,
+          "mapsQuery": "MooKEN Shinsaibashi",
+          "address": "1-5-26 Shinsaibashisuji, Chuo-ku",
+          "description": "TikTok-viral, Tabelog 3.48. Caramelized crackly shell, cold custard that isn't too sweet. Sold in 10s (¥800 for 10), max 30 per person. Open 11:00–15:00 or until sold out; closed Mon–Tue. Get 10 and snack while you thrift.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5016161,
+                34.6726828
               ],
               [
                 135.4987968,
                 34.6724243
               ]
             ],
-            "durationMin": 6,
+            "durationMin": 3,
             "mode": "walk"
           }
         },
         {
           "id": "d11-kinji",
-          "time": "15:40",
+          "time": "13:30",
           "title": "Thrift — Kinji used clothing (Amerikamura)",
           "category": "shop",
           "lat": 34.6724243,
           "lng": 135.4987968,
           "mapsQuery": "Kinji used clothing Amerikamura Osaka",
           "address": "Big Step 2F, 1-6-14 Nishishinsaibashi, Chuo-ku",
-          "description": "Locals' cheap used-clothing shop, open 11:00–20:00. Google reviewers put most items at ¥2,000–4,000, with some jackets for a few hundred yen, so jeans under ~$25 to customise are realistic. Dig toward the back by the fitting rooms.\n\n**Other cheap Amemura stops (all within a few minutes):**\n- **LOWECO by JAM** — JAM's budget line, American/European used clothing; reviewers call it cheaper than the shops around it. Big Step South B2 or 1-8-16 Nishishinsaibashi. 11:00–20:00.\n- **Chappie** — frequent sales, sometimes half off (next stop).\n- **BB Amemura / American Village Free Market** — junk-shop mix of vintage Seiko watches, cameras, records and knick-knacks; staff test the watches in front of you. 11:00–22:00. Good for your under-$100 watch hunt, but the Omegas will be over budget.\n- Skip TreFac Style for cheap finds: it skews to designer streetwear, and one reviewer got fake Nikes.",
+          "description": "Cheapest-per-item stop of the day — racks priced by weight/flat rates; good for the ~$25 jeans to customize. Give it ~25 min.\n\n**Flea market option:** Ohatsu Tenjin (Umeda) runs until 16:30 today. Only worth it if you're done thrifting by ~15:00 — Midosuji line from Shinsaibashi to Umeda, ~25 min door to door.",
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
                 135.4987968,
                 34.6724243
+              ],
+              [
+                135.497667,
+                34.6727347
+              ]
+            ],
+            "durationMin": 2,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-bb",
+          "time": "13:57",
+          "title": "Watches — BB Amemura (vintage Seiko)",
+          "category": "shop",
+          "lat": 34.6727347,
+          "lng": 135.497667,
+          "mapsQuery": "BB Amemura AMERICAN VILLAGE FREEMARKET",
+          "address": "1-16-12 Nishishinsaibashi, Chuo-ku (New American Plaza 1F)",
+          "description": "The real affordable-watch stop: vintage Seikos tested in front of you (reviews say no original box/papers). Also bags, cameras, records. Google 4.9. Open till 22:00.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.497667,
+                34.6727347
+              ],
+              [
+                135.4968938,
+                34.6732131
+              ]
+            ],
+            "durationMin": 3,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-calico",
+          "time": "14:30",
+          "title": "CALICO — curated vintage (6F)",
+          "category": "shop",
+          "lat": 34.6732131,
+          "lng": 135.4968938,
+          "mapsQuery": "CALICO Kitahorie",
+          "address": "1-2-2 Kitahorie, Nishi-ku (6F)",
+          "description": "Small curated vintage shop up on the 6th floor; strongest for women's pieces. Opens 13:00, closed Wed. Google 4.9.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.4968938,
+                34.6732131
+              ],
+              [
+                135.493214,
+                34.671285
+              ]
+            ],
+            "durationMin": 7,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-kindal",
+          "time": "15:05",
+          "title": "Kindal Horie — secondhand Japanese labels",
+          "category": "shop",
+          "lat": 34.671285,
+          "lng": 135.493214,
+          "mapsQuery": "kindal horie second hand store",
+          "address": "1-24-10 Minamihorie, Nishi-ku",
+          "description": "Best bet for **secondhand Japanese brands** (Comme des Garçons, Issey, Yohji-type labels down to everyday Japanese brands). Pricier than Amemura but tax-free with passport. Google 4.9.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.493214,
+                34.671285
+              ],
+              [
+                135.4922411,
+                34.6707821
+              ]
+            ],
+            "durationMin": 2,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-jamhorie",
+          "time": "15:30",
+          "title": "JAM Horie — big vintage on Orange Street",
+          "category": "shop",
+          "lat": 34.6707821,
+          "lng": 135.4922411,
+          "mapsQuery": "Furugiya JAM Horie",
+          "address": "2-4-4 Minamihorie, Nishi-ku (2F)",
+          "description": "Large vintage shop: Levi's, Carhartt, Ralph Lauren, tees. Tax-free with passport.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.4922411,
+                34.6707821
+              ],
+              [
+                135.4921166,
+                34.6705038
+              ]
+            ],
+            "durationMin": 1,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-oni",
+          "time": "15:55",
+          "title": "Sit-down break — Oni Coffee",
+          "category": "food",
+          "lat": 34.6705038,
+          "lng": 135.4921166,
+          "mapsQuery": "Oni Coffee Minamihorie",
+          "address": "2-5-2 Minamihorie, Nishi-ku",
+          "description": "Seated break next door to JAM. Reviewers rave about the desserts (tiramisu, pudding) made by a pastry-trained barista. Google 4.9; Tabelog not checked. Open till 19:00.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.4921166,
+                34.6705038
+              ],
+              [
+                135.4984006,
+                34.670903
+              ]
+            ],
+            "durationMin": 10,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-loweco",
+          "time": "16:35",
+          "title": "LOWECO by JAM — cheap racks",
+          "category": "shop",
+          "lat": 34.670903,
+          "lng": 135.4984006,
+          "mapsQuery": "LOWECO by JAM Amerikamura",
+          "address": "2-9-28 Nishishinsaibashi, Chuo-ku (Big Step B2F)",
+          "description": "JAM's low-price outlet in the Big Step basement — the other cheap-jeans stop.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.4984006,
+                34.670903
               ],
               [
                 135.4973499,
@@ -96791,7 +96932,7 @@
         },
         {
           "id": "d11-chappie",
-          "time": "16:15",
+          "time": "17:00",
           "title": "Thrift — Chappie Used Clothing",
           "category": "shop",
           "lat": 34.669803,
@@ -96817,14 +96958,14 @@
         },
         {
           "id": "d11-dogu",
-          "time": "16:55",
-          "title": "Sennichimae Doguyasuji — kitchenware street",
+          "time": "17:30",
+          "title": "Browse — Sennichimae Doguyasuji",
           "category": "shop",
           "lat": 34.6640141,
           "lng": 135.5035063,
           "mapsQuery": "Sennichimae Doguyasuji Shopping Street",
           "address": "Nanbasennichimae, Chuo-ku",
-          "description": "Knives, ceramics, chopsticks, cooking gear. Shops close at 18:00, so this is the last shopping stop. Most take cards.",
+          "description": "Kitchenware street, browse only (knife's done). Shops start closing ~17:30–18:00, so if you're running late skip it and go straight to Tahei (6 min).",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -96837,13 +96978,13 @@
                 34.6641368
               ]
             ],
-            "durationMin": 5,
+            "durationMin": 6,
             "mode": "walk"
           }
         },
         {
           "id": "d11-dinner",
-          "time": "17:40",
+          "time": "18:00",
           "title": "Dinner — Tahei, old-school yakiniku (walk-in)",
           "category": "food",
           "lat": 34.6641368,
@@ -96859,8 +97000,59 @@
                 34.6641368
               ],
               [
+                135.5046761,
+                34.665875
+              ]
+            ],
+            "durationMin": 7,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-urananba",
+          "time": "19:40",
+          "title": "Ura-Namba standing bars",
+          "category": "bar",
+          "lat": 34.665875,
+          "lng": 135.5046761,
+          "mapsQuery": "Stand Aida Sennichimae",
+          "address": "2-3-24 Sennichimae, Chuo-ku (Kyūtomi Sennichi Plaza 2F)",
+          "description": "Three Tabelog Standing-Bar Hyakumeiten 2025 picks within 2 min of each other — hop 2:\n1. **Stand Aida** (3.57) — yakitori, cash only. 2F of Kyūtomi Sennichi Plaza.\n2. **Ankeraso** (3.59) — horumon (offal), same building and floor as Aida. Order the raw senmai.\n3. **Oisi stand** (3.56) — seafood and natural wine, 2F up a steep stair, cash, 2 min away.\nBackup: Uoya Hidezō Tachinomi. Skip Ushitora (reviews report a no-foreigners vibe).",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5046761,
+                34.665875
+              ],
+              [
                 135.5026104,
                 34.6681187
+              ]
+            ],
+            "durationMin": 5,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-9",
+          "time": "21:20",
+          "title": "Hozenji Yokocho",
+          "description": "Moss-covered Buddha, tiny bars. Map opens at Hozen-ji Temple (moss Buddha).",
+          "category": "walk",
+          "lat": 34.6681187,
+          "lng": 135.5026104,
+          "address": "Hozen-ji Temple, 1-2-16 Namba, Chuo, Osaka",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5026104,
+                34.6681187
+              ],
+              [
+                135.4983297,
+                34.6720318
               ]
             ],
             "durationMin": 10,
@@ -96868,21 +97060,74 @@
           }
         },
         {
-          "id": "d11-9",
-          "time": "19:15",
-          "title": "Hozenji Yokocho",
-          "description": "Moss-covered Buddha, tiny bars. Map opens at Hozen-ji Temple (moss Buddha).",
-          "category": "walk",
-          "lat": 34.6681187,
-          "lng": 135.5026104,
-          "address": "Hozen-ji Temple, 1-2-16 Namba, Chuo, Osaka"
+          "id": "d11-nayuta",
+          "time": "21:45",
+          "title": "Nightcap — Bar Nayuta (speakeasy)",
+          "category": "bar",
+          "lat": 34.6720318,
+          "lng": 135.4983297,
+          "mapsQuery": "Bar Nayuta",
+          "address": "1-6-17 Nishishinsaibashi, Chuo-ku (Mario Bldg 5F/4F)",
+          "description": "No menu: tell the bartender your base spirit and flavor and they build it. Reportedly #100 on Asia's 50 Best Bars 2025 (secondary source). Main bar 5F, calmer sister bar 4F — try 4F if 5F has a wait. Open 17:00–03:00. Google 4.6.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.4983297,
+                34.6720318
+              ],
+              [
+                135.503222,
+                34.6711509
+              ]
+            ],
+            "durationMin": 7,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-sand",
+          "time": "23:15",
+          "title": "Late-night egg sando — Shinsaibashi Sand",
+          "category": "food",
+          "lat": 34.6711509,
+          "lng": 135.503222,
+          "mapsQuery": "Shinsaibashi Sand",
+          "address": "2-8-8 Higashishinsaibashi, Chuo-ku",
+          "description": "Takeout shop open 11:30–05:00 that claims the **original tamago-katsu sando** (soft-scrambled egg, breaded and fried, ~¥1,000). TV-famous; Tabelog 3.39, Google 4.4. Eat on the bench outside, then 5 min home.\n\nThe TikTok-viral one is DekaSan (giant meringue egg-salad sando), but it's a 20-min walk east, closes 18:00 and has 40-min lines — doesn't fit the route.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.503222,
+                34.6711509
+              ],
+              [
+                135.5007625,
+                34.6697148
+              ]
+            ],
+            "durationMin": 5,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-home",
+          "time": "23:35",
+          "title": "Back to Cross Hotel",
+          "category": "hotel",
+          "lat": 34.6697148,
+          "lng": 135.5007625,
+          "mapsQuery": "Cross Hotel Osaka",
+          "address": "2-5-15 Shinsaibashisuji, Chuo-ku",
+          "description": ""
         }
       ]
     },
     {
       "date": "2026-12-05",
       "dayNumber": 12,
-      "theme": "Kuromon + Osaka Castle + Shinsekai",
+      "theme": "Osaka Castle, Tenmangū + Tenjinbashisuji, Nakazakichō, Tenma standing bars",
       "city": "Osaka",
       "activities": [
         {
@@ -96894,7 +97139,7 @@
           "lng": 135.5007625,
           "mapsQuery": "Cross Hotel Osaka",
           "address": "2-5-15 Shinsaibashisuji, Chuo-ku, Osaka",
-          "description": "Hand the big bag to the Cross Hotel front desk on your way out (show the card on Confirmations → Luggage). Osaka → Tokyo is next-day, so sending it this morning gets it to the Hyatt Regency Tokyo on Dec 6, the day you check in. The reservation is under **Madison Fraitag**. About ¥3,000–3,500. Keep the receipt.",
+          "description": "Hand the big bag to the Cross Hotel front desk on your way out (show the card on Confirmations → Luggage). Osaka → Tokyo is next-day, so sending it this morning gets it to the Hyatt Regency Tokyo on Dec 6, the day you check in. The reservation is under **Madison Fraitag**. About ¥3,000–3,500. Keep the receipt.\n\nThen ~09:25: walk 4 min to Shinsaibashi Station, Midosuji line 1 stop to Honmachi, change to the Chuo line 2 stops to Tanimachi 4-chōme, walk 3 min to Gout.",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -96903,8 +97148,258 @@
                 34.6697148
               ],
               [
-                135.5066,
-                34.6655
+                135.5009,
+                34.6747
+              ],
+              [
+                135.501,
+                34.6823
+              ],
+              [
+                135.5172527,
+                34.6821069
+              ],
+              [
+                135.5160414,
+                34.6835119
+              ]
+            ],
+            "durationMin": 25,
+            "mode": "subway"
+          }
+        },
+        {
+          "id": "d12-gout",
+          "time": "09:50",
+          "title": "Breakfast — Boulangerie & Café Gout",
+          "category": "food",
+          "lat": 34.6835119,
+          "lng": 135.5160414,
+          "mapsQuery": "Boulangerie & Cafe Gout",
+          "address": "1-1-10 Uchihonmachi, Chuo-ku (Linsan Bldg 1F)",
+          "description": "Tabelog 3.73, Bakery WEST Hyakumeiten 2026. 150+ breads; morning set with soup ¥770. Open 07:30–20:00, closed Wed–Thu. Cash only per a recent review.\n\n**Backup 1: Machi no Akari** (Tabelog 3.48) — retro kissaten 2 min away; egg toast, pudding, French toast. ⚠️ Saturdays it opens at 11:00, so only works as a late backup. Smoking allowed.\n**Backup 2: Monaco** (Tabelog 3.29) — four-floor retro brick kissaten by the Tanimachi 4 exit.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5160414,
+                34.6835119
+              ],
+              [
+                135.5268492,
+                34.6842749
+              ]
+            ],
+            "durationMin": 16,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d12-hokoku",
+          "time": "10:55",
+          "title": "Hōkoku Shrine (shrine #1)",
+          "category": "history",
+          "lat": 34.6842749,
+          "lng": 135.5268492,
+          "mapsQuery": "Hokoku Shrine Osaka",
+          "address": "2-1 Osakajo, Chuo-ku",
+          "description": "Shrine to Toyotomi Hideyoshi, who built the original castle in 1583 — big bronze statue of him at the entrance. Free; office 09:00–16:50.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5268492,
+                34.6842749
+              ],
+              [
+                135.5258605,
+                34.6872962
+              ]
+            ],
+            "durationMin": 6,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d12-keep",
+          "time": "11:10",
+          "title": "Osaka Castle main keep",
+          "category": "history",
+          "lat": 34.6872962,
+          "lng": 135.5258605,
+          "mapsQuery": "Osaka Castle Main Tower",
+          "address": "1-1 Osakajo, Chuo-ku",
+          "description": "¥1,200; 09:00–18:00 (last entry 17:30). 1931 concrete rebuild housing an 8-floor museum on Hideyoshi; elevator to 5F, stairs to the top-floor 360° deck. Buy same-day tickets online to skip the ticket line.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5258605,
+                34.6872962
+              ],
+              [
+                135.5268133,
+                34.686575
+              ]
+            ],
+            "durationMin": 3,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d12-stone",
+          "time": "12:25",
+          "title": "Toyotomi Stone Wall Museum",
+          "category": "history",
+          "lat": 34.686575,
+          "lng": 135.5268133,
+          "mapsQuery": "Toyotomi Stone Wall Museum Osaka Castle",
+          "address": "1-1 Osakajo, Chuo-ku",
+          "description": "New underground exhibit of Hideyoshi-era walls that were buried when the Tokugawa rebuilt the castle on top. Reviewers say the online castle combo ticket covers it — check at the door. ~20 min.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5268133,
+                34.686575
+              ],
+              [
+                135.5234455,
+                34.6867809
+              ]
+            ],
+            "durationMin": 8,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d12-nishi",
+          "time": "12:55",
+          "title": "Nishinomaru Garden — best castle view",
+          "category": "walk",
+          "lat": 34.6867809,
+          "lng": 135.5234455,
+          "mapsQuery": "Nishinomaru Garden",
+          "address": "2-2 Osakajo, Chuo-ku",
+          "description": "¥300, closes 16:30 (closed Mondays). Lawn with the classic view of the keep — sit-down break.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5234455,
+                34.6867809
+              ],
+              [
+                135.517356,
+                34.6889916
+              ]
+            ],
+            "durationMin": 14,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d12-tenmabashi",
+          "time": "13:40",
+          "title": "Tenmabashi Stn → Minami-morimachi",
+          "category": "transit",
+          "lat": 34.6889916,
+          "lng": 135.517356,
+          "mapsQuery": "Temmabashi Station",
+          "address": "1-2 Tanimachi, Chuo-ku",
+          "description": "Tanimachi line 1 stop north (~2 min) to Minami-morimachi, then 4 min walk to Tenmangū.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.517356,
+                34.6889916
+              ],
+              [
+                135.5108639,
+                34.6975494
+              ],
+              [
+                135.5126556,
+                34.6960576
+              ]
+            ],
+            "durationMin": 10,
+            "mode": "subway"
+          }
+        },
+        {
+          "id": "d12-tenmangu",
+          "time": "13:55",
+          "title": "Osaka Tenmangū (shrine #2)",
+          "category": "history",
+          "lat": 34.6960576,
+          "lng": 135.5126556,
+          "mapsQuery": "Osaka Tenmangu Shrine",
+          "address": "2-1-8 Tenjinbashi, Kita-ku",
+          "description": "Big shrine to Sugawara no Michizane, god of learning, and home of the Tenjin Matsuri. Main hall may be under renovation; grounds open, office 09:00–17:00.\n\n**Then graze north up Tenjinbashisuji** (~14:15–15:15), Japan's longest shopping arcade (~2.6 km): croquettes, fried skewers, taiyaki, cheap housewares. It's 16 min of pure walking to Harukoma; keep room for sushi.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5126556,
+                34.6960576
+              ],
+              [
+                135.5127556,
+                34.69615760000001
+              ]
+            ],
+            "durationMin": 1,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d12-harukoma",
+          "time": "15:15",
+          "title": "Harukoma sushi (TikTok pick)",
+          "category": "food",
+          "lat": 34.7068306,
+          "lng": 135.5114674,
+          "mapsQuery": "Harukoma Branch Shop Tenjinbashi",
+          "address": "5-6-8 Tenjinbashi, Kita-ku",
+          "description": "Tabelog 3.58; viral for big cheap cuts — get the toro and uni. Try the **branch (支店)** first: bigger, 2 floors, faster turnover; main shop is 1 min north. Mid-afternoon is the shortest line. Write your order on the sheet. Closed Tuesdays. Mixed reviews — some say just okay.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5114674,
+                34.7068306
+              ],
+              [
+                135.5053919,
+                34.7078954
+              ]
+            ],
+            "durationMin": 8,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d12-nakazaki",
+          "time": "16:15",
+          "title": "Nakazakichō — Shōwa houses + green pepe",
+          "category": "shop",
+          "lat": 34.7078954,
+          "lng": 135.5053919,
+          "mapsQuery": "green pepe Nakazaki",
+          "address": "3-1-12 Nakazaki, Kita-ku",
+          "description": "Maze of prewar alleys full of tiny vintage and café spots. **green pepe** (Sat 12:00–19:00): Shōwa-era housewares, Seiko clocks, ¥200 cassettes, cheap curios. Turn in at the Café CLICO sign. Wander the lanes around it for more vintage.\n\nHeading to the bars is the one short backtrack of the day (10 min east).",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5053919,
+                34.7078954
+              ],
+              [
+                135.5118141,
+                34.7059074
               ]
             ],
             "durationMin": 10,
@@ -96912,110 +97407,67 @@
           }
         },
         {
-          "id": "d12-1",
-          "time": "09:30",
-          "title": "Kuromon Ichiba Market",
-          "description": "Uni, wagyu, oysters.\n\n**Heads-up:** Kuromon is now ~98% tourist (per the market itself), prices inflated for uni/wagyu. Graze + photo, don't expect value. Vendor picks:\n\n**SEAFOOD**\n1. **Maguroya Kurogin** ⭐ — flagship tuna; akami, chu-toro, o-toro, kama-toro cut to order, eat-in counter. Single must-do.\n2. **Kuromon Sanpei** — colorful uni + tuna kaisen-don bowls. The Instagram seafood-platter spot.\n3. **Grilled scallop stalls** (multiple, ¥500-800/scallop with uni or cheese topping).\n4. **Uni shot stalls** (multiple, ¥1000-1500 in shell).\n5. **Toyo (fugu)** — TV-famous fugu specialist (winter season; the giant-knife guy is a longstanding market figure).\n\n**MEAT**\n6. **Maruzen Meat Shop** — Kobe + Kuroge Wagyu skewers grilled to order, next to Maguroya Kurogin.\n7. **Nikuhoshi** — A4/A5 Matsusaka wagyu skewers.\n8. **Wagyu sushi** (multiple stalls, blowtorched to order, ¥500-1500/piece).\n\n**LOCALS' COUNTERWEIGHT**\n9. **Ishibashi Shokuhin** ⭐ — 50+ year family-run side-dish/pickle/lotus root stall, rare locals' pick.\n\n**SIDES / SWEET**\n10. Eel/anago grilled-skewer stalls; tea + pickle souvenir shops; seasonal fresh strawberry skewers (¥500-800 amaou + condensed milk).\n\nTop 5: **Maguroya Kurogin → Maruzen wagyu → Kuromon Sanpei (photo) → Ishibashi pickle → strawberry skewer.**",
-          "category": "food",
-          "lat": 34.6655,
-          "lng": 135.5066,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "kqqrEecazXCrAATM?iCEU?O?M?oACYAi@?[?eAAK?{@Aq@?e@Ay@AI?U?IAo@?W?M?K?w@AgBAIAI?mCCM?KAI?}BCQ?S?aCEK?O?eCAK?O?cCAMAI?eAAO?I?YAS?Y??_@?E?}A?GAs@?eA?_@?K?y@?E?E?O?M?EA]?mC?qA?ECeC?CA_@A]?IAwAAK?I?Q?}@Dc@Kk@yBoJAMASEqFAO?MAwF?M?e@As@?c@?KBeB?E?[@KHyD@w@DyALqDuAGiDQsAImEUuBIwAIwFSIAo@Ck@Cm@CKAeCMSAkBIm@?i@?O?wEz@oDv@A@MBSFYFsAZ_B\\QFaARsCn@W@SAQC_@IeAmBmBoDGMAGAIOiCCICECC",
-            "durationMin": 22,
-            "distanceM": 4137,
-            "mode": "subway",
-            "osrmMin": 7,
-            "corrected": true,
-            "formulaMin": 17,
-            "pinned": "Google Maps verified: Kuromon→Osaka Castle 20-22min median"
-          }
-        },
-        {
-          "id": "d12-2",
-          "time": "12:00",
-          "title": "Osaka Castle Park",
-          "description": "Castle keep + museum + park grounds. Fall foliage peaks late November — momiji + ginkgo around the moats. Grab a quick lunch inside the park (food carts) or at Jo-Terrace Osaka before climbing to the observation deck.",
-          "address": "1-1 Osakajo, Chuo Ward, Osaka 540-0002",
-          "category": "history",
-          "costPerPerson": 600,
-          "currency": "JPY",
-          "lat": 34.6873,
-          "lng": 135.5258,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "sgvrE{fdzXBBBDBHNhC@H@FFLlBnDdAlBATGtAI~AOnDADObC?HARRDr@@dFCZ?R?`@A|BA^AR?~AAhE@lC@f@@\\@zGFZ?vABV?xCB`A@vEDN?bBBF?F?L?B?l@@h@HnFFhDHnHZv@ChADH@J?pH\\V@VBfKbATBLBhEf@tB\\jBTZDPBtDd@vEl@fCVpALD@XBVBXBzD`@bALbCVH@N@F@dEb@p@HlBPXDTBpCXR@LBf@Dr@HjBR^D\\BnANtEf@r@?|@?R?N?hFD`@?d@?fBAn@@Qb@KZa@pAGP]tAk@hBK^UL@Z@`A?X]pGU~DGhACZCX?FCVE^QvAQtACT??RBn@Pp@PdAVrBf@BKDMBGFGFIHCJCLAF@D@ObA",
-            "durationMin": 26,
-            "distanceM": 5437,
-            "mode": "subway",
-            "osrmMin": 8,
-            "corrected": true,
-            "formulaMin": 19,
-            "pinned": "Google Maps verified: Castle→Tsutenkaku 23-29min median"
-          }
-        },
-        {
-          "id": "d12-4",
-          "time": "16:00",
-          "title": "Tsutenkaku Tower",
-          "description": "1956 retro neon.",
-          "category": "walk",
-          "lat": 34.6524,
-          "lng": 135.5063,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "k`orEiaazXAHbAVxA\\F]",
-            "durationMin": 2,
-            "distanceM": 129,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d12-5",
-          "time": "17:30",
-          "title": "Janjan Yokocho",
-          "description": "Lantern alley. Map opens at the entrance arch.\n\n**SHINSEKAI KUSHIKATSU PICKS:**\n\n1. **Yaekatsu** ⭐ — 70+ years on the alley (since 1949 era); Reddit/locals' #1, expect a line.\n2. **Tengu** — long-established izakaya next to Yaekatsu; thick voluminous breading, both locals + tourists love.\n3. **Kushikatsu Daruma Shinsekai Honten** — the 1929 mothership of the Daruma chain (different from your Day 11 Dotonbori branch).\n4. **Hatena** — lower-profile kushikatsu alternative.\n\n**SIDES TO ORDER:** Doteyaki (beef tendon + konnyaku in white miso — Shinsekai signature pairing) at any of these.\n\n**ATMOSPHERE EXTRAS:**\n- **Mihashi Shogi Club** — watch shogi games through the glass storefronts mid-alley.\n- **Standing sake/beer bars** — shoulder-to-shoulder with regulars.\n- **Smartball / pinball parlors** — vintage pachinko-ish Shinsekai specialty.\n- **Tsutenkaku Tower base** — Billiken statue: rub the feet for luck before you enter.",
-          "category": "walk",
-          "lat": 34.65149,
-          "lng": 135.50609,
-          "address": "Janjan Yokocho arcade entrance, Naniwa, Osaka",
-          "routeToNext": {
-            "format": "polyline",
-            "data": "g{nrEg`azXG\\yA]Jq@",
-            "durationMin": 1,
-            "distanceM": 49,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d12-6",
-          "time": "19:00",
-          "title": "Kushikatsu Daruma Shinsekai",
-          "description": "Original location.\n\n**Note:** You already did the Daruma chain on Day 11 Dotonbori. Consider **Yaekatsu** instead (locals' #1, 70+ years, just up the alley) for a different operator. Daruma Shinsekai Honten is 1929 original if you want the chain heritage.",
-          "category": "food",
-          "lat": 34.6518,
-          "lng": 135.5063,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "}}nrEyaazXKp@cAWGCk@MIAsBg@eAWq@Qo@QSC??CPGf@E^AH?BE`@ELKlAIn@Gt@Ir@K`AMx@?\\@^@VBRLfBHnABX@ZJxAMjAC^DRIx@KPE`@ATEf@CTOvACRMzAE^CXEZKfAU`CE`@Cb@e@?kC?}C@g@?u@As@@W@[@eAAwC?e@@wA?W?SAaBEa@AaAEWAU?qCGaAC_BEa@Aa@AiBAkAAS@S?cA?g@?{BB]BWHiBj@[@YBiDfAk@Nk@RaDfA_AVOBSB_BPC?O@S@{@DwA?MAWAyACK?WA?YByAEQAw@@w@@_BE?{CSKAK?qBM",
-            "durationMin": 13,
-            "distanceM": 3238,
-            "mode": "subway",
-            "osrmMin": 4,
-            "corrected": true
-          }
-        },
-        {
-          "id": "d12-7",
-          "time": "21:30",
-          "title": "Bar Nayuta · speakeasy",
-          "description": "Dotonbori-area speakeasy. Hidden door, classic + creative cocktails, intimate bar. Walk 15 min back from Shinsekai to Namba. Cocktails ¥1500–2500. Cash preferred.",
-          "address": "1-6-17 Nishi-Shinsaibashi, Mario Bldg 5F, Chuo-ku, Osaka 542-0086",
+          "id": "d12-okuda",
+          "time": "18:45",
+          "title": "Sake no Okuda — standing bar",
           "category": "bar",
-          "costPerPerson": 4000,
-          "currency": "JPY",
-          "lat": 34.672034,
-          "lng": 135.498379
+          "lat": 34.7059074,
+          "lng": 135.5118141,
+          "mapsQuery": "SAKE no Okuda Tenjinbashi",
+          "address": "4-12-22 Tenjinbashi, Kita-ku",
+          "description": "Tabelog 3.49. Old family-run standing bar, Japanese menu only, toothpick-tally bill. No interior photos. Sat 15:00–21:00 (closed Sun), so go here first.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5118141,
+                34.7059074
+              ],
+              [
+                135.5110484,
+                34.7072344
+              ]
+            ],
+            "durationMin": 3,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d12-uosho",
+          "time": "20:00",
+          "title": "Uo Shō — standing bar",
+          "category": "bar",
+          "lat": 34.7072344,
+          "lng": 135.5110484,
+          "mapsQuery": "立ち呑み処 魚しょう 天満店",
+          "address": "5-7-12 Tenjinbashi, Kita-ku",
+          "description": "Tabelog 3.54, Standing-Bar Hyakumeiten 2025. Husband-and-wife counter: bluefin sashimi, wagyu, tamagoyaki. Sat 16:00–24:00.\n\nAfter: taxi back to Cross Hotel (~15–20 min).",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5110484,
+                34.7072344
+              ],
+              [
+                135.5007625,
+                34.6697148
+              ]
+            ],
+            "durationMin": 18,
+            "mode": "taxi"
+          }
+        },
+        {
+          "id": "d12-home",
+          "time": "21:30",
+          "title": "Taxi back to Cross Hotel",
+          "category": "hotel",
+          "lat": 34.6697148,
+          "lng": 135.5007625,
+          "mapsQuery": "Cross Hotel Osaka",
+          "address": "2-5-15 Shinsaibashisuji, Chuo-ku",
+          "description": ""
         }
       ]
     },
@@ -97026,10 +97478,88 @@
       "city": "Tokyo",
       "activities": [
         {
+          "id": "d13-checkout",
+          "time": "08:40",
+          "title": "Check out, leave bags at the front desk",
+          "category": "hotel",
+          "lat": 34.6697148,
+          "lng": 135.5007625,
+          "mapsQuery": "Cross Hotel Osaka",
+          "address": "2-5-15 Shinsaibashisuji, Chuo-ku",
+          "description": "Check out now so the 11:00 deadline isn't a worry; the big bag already went to the Hyatt yesterday.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5007625,
+                34.6697148
+              ],
+              [
+                135.4967039,
+                34.6615592
+              ]
+            ],
+            "durationMin": 14,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d13-yasaka",
+          "time": "09:00",
+          "title": "Namba Yasaka Shrine — giant lion head",
+          "category": "history",
+          "lat": 34.6615592,
+          "lng": 135.4967039,
+          "mapsQuery": "Namba Yasaka Jinja",
+          "address": "2-9-19 Motomachi, Naniwa-ku",
+          "description": "12-m lion-head stage said to swallow bad luck. Free, 06:30–17:00; mornings are quieter. Shrine #3.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.4967039,
+                34.6615592
+              ],
+              [
+                135.5068361,
+                34.6638494
+              ]
+            ],
+            "durationMin": 14,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d13-kuromon",
+          "time": "09:35",
+          "title": "Kuromon Market + melon soft serve",
+          "category": "food",
+          "lat": 34.6638494,
+          "lng": 135.5068361,
+          "mapsQuery": "kuromonmaru Kuromon Market",
+          "address": "2-11-8 Nipponbashi, Chuo-ku",
+          "description": "Browse the market, then **Kuromonmaru** (opens 10:00, cash only): half a sweet Japanese melon topped with milk soft serve — creamy, not matcha. Google 4.7; Tabelog not checked.\n\nThen do last-minute shopping walking back through Sennichimae and the Shinsaibashi arcade (14 min of walking total). Be at the hotel by 11:15.\n\nNote: Maguroya Kurogin (tuna) is closed Sundays per Tabelog.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5068361,
+                34.6638494
+              ],
+              [
+                135.5007625,
+                34.6697148
+              ]
+            ],
+            "durationMin": 14,
+            "mode": "walk"
+          }
+        },
+        {
           "id": "d13-0a",
-          "time": "09:30",
-          "title": "Slow morning at Cross Hotel Osaka",
-          "description": "Breakfast, pack the carry-ons (the big bag went ahead to the Hyatt Regency Tokyo yesterday). Check out by 11:00. Coffee around Dotonbori, last takoyaki if you didn't get enough Day 11.",
+          "time": "11:15",
+          "title": "Grab bags at Cross Hotel → Shin-Osaka",
+          "description": "Pick up the bags, walk to Shinsaibashi Station and take the Midosuji line to Shin-Osaka (~23 min door to door).",
           "category": "hotel",
           "lat": 34.6697148,
           "lng": 135.5007625,
