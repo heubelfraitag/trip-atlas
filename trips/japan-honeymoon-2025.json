@@ -96542,7 +96542,7 @@
     {
       "date": "2026-12-04",
       "dayNumber": 11,
-      "theme": "Taxi to Osaka + Dotonbori",
+      "theme": "Taxi to Osaka, Amemura thrift + Dotonbori street food",
       "city": "Osaka",
       "activities": [
         {
@@ -96589,8 +96589,8 @@
                 34.6697148
               ],
               [
-                135.5014,
-                34.6688
+                135.4987968,
+                34.6724243
               ]
             ],
             "durationMin": 6,
@@ -96598,23 +96598,133 @@
           }
         },
         {
+          "id": "d11-kinji",
+          "time": "11:20",
+          "title": "Thrift — Kinji used clothing (Amerikamura)",
+          "category": "shop",
+          "lat": 34.6724243,
+          "lng": 135.4987968,
+          "mapsQuery": "Kinji used clothing Amerikamura Osaka",
+          "address": "Big Step 2F, 1-6-14 Nishishinsaibashi, Chuo-ku",
+          "description": "Locals' cheap used-clothing shop, open 11:00–20:00. Google reviewers put most items at ¥2,000–4,000, with some jackets for a few hundred yen, so jeans under ~$25 to customise are realistic. Dig toward the back by the fitting rooms.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.4987968,
+                34.6724243
+              ],
+              [
+                135.4973499,
+                34.669803
+              ]
+            ],
+            "durationMin": 5,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-chappie",
+          "time": "12:15",
+          "title": "Thrift — Chappie Used Clothing",
+          "category": "shop",
+          "lat": 34.669803,
+          "lng": 135.4973499,
+          "mapsQuery": "Chappie Used Clothing Osaka",
+          "address": "La Cienega Shinsaibashi 1F, 2-16-9 Nishishinsaibashi, Chuo-ku",
+          "description": "4.9 on Google, opens 12:00. Reviewers say it runs frequent sales (sometimes half off), so ask what's on.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.4973499,
+                34.669803
+              ],
+              [
+                135.5032226,
+                34.6683548
+              ]
+            ],
+            "durationMin": 8,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-7",
+          "time": "13:00",
+          "title": "Lunch — Okonomiyaki Mizuno",
+          "description": "Since 1945, open 11:00–22:00. Going at lunch instead of dinner to dodge the worst of the line. Get a couple of the mini okonomiyaki to try more flavours.",
+          "category": "food",
+          "lat": 34.6683548,
+          "lng": 135.5032226,
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5032226,
+                34.6683548
+              ],
+              [
+                135.5033155,
+                34.6686734
+              ]
+            ],
+            "durationMin": 1,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-otako",
+          "time": "13:45",
+          "title": "Takoyaki — Honke Ōtako",
+          "category": "food",
+          "lat": 34.6686734,
+          "lng": 135.5033155,
+          "mapsQuery": "Honke Ootako Dotonbori Honten",
+          "address": "1-4-16 Dotonbori, Chuo-ku",
+          "description": "Old stall two doors from Mizuno. Tabelog 3.49 (same as Wanaka), known for much bigger octopus pieces. Takoyaki taste-off: compare with Wanaka next.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5033155,
+                34.6686734
+              ],
+              [
+                135.5014,
+                34.6688
+              ]
+            ],
+            "durationMin": 3,
+            "mode": "walk"
+          }
+        },
+        {
           "id": "d11-4",
-          "time": "14:00",
+          "time": "14:15",
           "title": "Dotonbori Glico sign",
           "category": "walk",
           "lat": 34.6688,
           "lng": 135.5014,
           "routeToNext": {
-            "format": "polyline",
-            "data": "}jrrEub`zXCyDoC?c@?CrD?R?P?|B?D?B?L?\\J?BA`A?\\?t@?D?B?N@H?B?XAbA?N?N?J?bB?|@AlABD?F?ZG@_@@{C?I?I@sD@yCB_F?KB{D@uA@}@@c@@e@@wC@QBkC@W?Q@q@B_C@Ul@??VA`CAn@?PAVGlCANEvCAb@?d@A~@ApAC|BA|@?LCnD?PCbFTAn@?j@CF?H?jBEHAZC",
-            "durationMin": 6,
-            "distanceM": 473,
+            "format": "geojson",
+            "data": [
+              [
+                135.5014,
+                34.6688
+              ],
+              [
+                135.5031,
+                34.6657
+              ]
+            ],
+            "durationMin": 2,
             "mode": "walk"
           }
         },
         {
           "id": "d11-5",
-          "time": "14:30",
+          "time": "14:35",
           "title": "Takoyaki Wanaka",
           "description": "¥600 for 8.\n\n**BONUS DOTONBORI CRAWL PICKS** beyond your 6 planned anchors:\n\n**OTHER TAKOYAKI**\n- **Otako** — oldest takoyaki in Dotonbori, larger octopus chunks (locals').\n- **Takoya Dotonbori Kukuru** — softer/creamier interior, giant octopus signboard, eat-in upstairs.\n- **Konamon Museum (Dotonbori)** — 5-brand takoyaki sampler under one roof (Aizuya + Kukuru + Juhachiban + Yamachan + Kogaryu).\n\n**ALT OKONOMIYAKI**\n- **Hozenji Sanpei** ⭐ — Time Out Osaka #1 pick, 40+ years, tiny counter inside Hozenji Yokocho (overlaps your anchor).\n- **Chibo Dotonbori** — big chain, reliable, less touristy than Mizuno.\n- **Negiyaki Yamamoto** (Namba branch) — green-onion pancake, locals' niche pick.\n\n**CRAB / SUSHI / ICONIC**\n- **Kani Doraku Honten** — giant moving crab sign; streetside stall has grilled crab legs + crab shumai.\n- **Kura Sushi Dotonbori** — ¥115/plate conveyor belt, gacha-prize gimmick.\n\n**PORK BUNS / RAMEN / LATE-NIGHT**\n- **551 Horai Namba/Dotonbori** ⭐ — Osaka butaman (pork buns) since 1945; red box is THE Osaka souvenir. Steam-grab-and-go.\n- **Ichiran Dotonbori Main Building** — 24-hour tonkotsu, the flagship destination branch.\n\n**DESSERT / PHOTO**\n- **Pablo Cheese Tart** (Shinsaibashi 1-chome flagship) — founding location, freshly baked half-baked tart.\n- **Strawberry Mania Dotonbori** — strawberry tanghulu (crystal-glazed skewer, ¥600).\n- **Rikuro's Cheesecake Namba Honten** — jiggly cheesecake from the oven with branded bell ring, 5 min south.",
           "category": "food",
@@ -96623,16 +96733,24 @@
           "lat": 34.6657,
           "lng": 135.5031,
           "routeToNext": {
-            "format": "polyline",
-            "data": "csqrEqg`zX[BI@kBDI?G?k@Bo@?U@AbC?F?LAnC?JA^?l@CdC?JApAElBOfACPe@FJ_AFaADiA@uA]?uAB{@@iB@G?W?kA?a@AqA?qB?sCCC?AM?yB?E?C?M@[?[?M?CAgC?Q?K@uA?cBmBAo@AG?G?yC??pD?R?T",
-            "durationMin": 12,
-            "distanceM": 1007,
+            "format": "geojson",
+            "data": [
+              [
+                135.5031,
+                34.6657
+              ],
+              [
+                135.50125,
+                34.67278
+              ]
+            ],
+            "durationMin": 8,
             "mode": "walk"
           }
         },
         {
           "id": "d11-6",
-          "time": "15:30",
+          "time": "15:15",
           "title": "Shinsaibashi arcade",
           "description": "Covered shopping street running 600m. Map opens mid-arcade — Street View to walk it.",
           "category": "shop",
@@ -96640,48 +96758,76 @@
           "lng": 135.50125,
           "address": "Shinsaibashi-suji Shopping Street, Chuo, Osaka",
           "routeToNext": {
-            "format": "polyline",
-            "data": "u_srEya`zX??B|B?H?F?F?\\H?B?rB?B?D?P?L?D?xB?D?B?L?J@B?pB?B?B?H?J?BA`A?\\?t@?D?B?N@H?B?XAbA?N?N?J?bB?@ZA[?[?K?E",
-            "durationMin": 7,
-            "distanceM": 595,
+            "format": "geojson",
+            "data": [
+              [
+                135.50125,
+                34.67278
+              ],
+              [
+                135.5035063,
+                34.6640141
+              ]
+            ],
+            "durationMin": 20,
             "mode": "walk"
           }
         },
         {
-          "id": "d11-7",
+          "id": "d11-dogu",
+          "time": "16:45",
+          "title": "Sennichimae Doguyasuji — kitchenware street",
+          "category": "shop",
+          "lat": 34.6640141,
+          "lng": 135.5035063,
+          "mapsQuery": "Sennichimae Doguyasuji Shopping Street",
+          "address": "Nanbasennichimae, Chuo-ku",
+          "description": "Knives, ceramics, chopsticks, cooking gear. Shops close at 18:00, so this is the last shopping stop. Most take cards.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5035063,
+                34.6640141
+              ],
+              [
+                135.4993239,
+                34.6662343
+              ]
+            ],
+            "durationMin": 8,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-dinner",
           "time": "17:30",
-          "title": "Mizuno okonomiyaki",
-          "description": "Michelin Bib Gourmand.",
+          "title": "Dinner — Atariya Shokudō (standing bar, walk-in)",
           "category": "food",
-          "lat": 34.6685,
-          "lng": 135.5011,
+          "lat": 34.6662343,
+          "lng": 135.4993239,
+          "mapsQuery": "Atariyashokudo Nanba",
+          "address": "Nanba Shinei Bldg 1F, 4-6-5 Namba, Chuo-ku",
+          "description": "Tabelog 3.47 standing izakaya, open 15:00–24:00. Tempura fried in front of you and abalone grilled whole over binchōtan. It fills fast, so earlier is better. Ask for the English menu, but note that reviewers say the Japanese menu has extra items.",
           "routeToNext": {
-            "format": "polyline",
-            "data": "}brrEq}_zX?D?J?Z@Z?L@tCiB@G?W?kA?a@AEiC?KAK?[A]?M?CAqCAaB",
-            "durationMin": 1,
-            "distanceM": 90,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d11-8",
-          "time": "19:00",
-          "title": "Kushikatsu Daruma Dotonbori",
-          "description": "ONE-DIP rule!",
-          "category": "food",
-          "lat": 34.6688,
-          "lng": 135.5018,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "_krrEee`zXAiBoC?c@?CrD?R?P?|B?D?B?L?\\J?BA`A?\\?t@?D?B?N@H?B?XAbA?N?N?J?bB?|@A?^?_@?Y?M?ACyB",
-            "durationMin": 1,
-            "distanceM": 90,
+            "format": "geojson",
+            "data": [
+              [
+                135.4993239,
+                34.6662343
+              ],
+              [
+                135.50171,
+                34.66816
+              ]
+            ],
+            "durationMin": 10,
             "mode": "walk"
           }
         },
         {
           "id": "d11-9",
-          "time": "20:30",
+          "time": "19:15",
           "title": "Hozenji Yokocho",
           "description": "Moss-covered Buddha, tiny bars. Map opens at Hozen-ji Temple (moss Buddha).",
           "category": "walk",
