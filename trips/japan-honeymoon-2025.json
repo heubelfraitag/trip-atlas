@@ -96546,109 +96546,15 @@
       "city": "Osaka",
       "activities": [
         {
-          "id": "d11-bgo",
-          "time": "06:35",
-          "title": "B: Keihan to Osaka for the flea market",
-          "category": "transit",
-          "lat": 35.0037,
-          "lng": 135.7722,
-          "mapsQuery": "Gion-Shijo Station Keihan",
-          "address": "Keihan Gion-Shijō Station, Kyoto",
-          "description": "B goes ahead solo while Madison sleeps in. Walk 12 min (about 1 km) to Keihan Gion-Shijō, then take a limited express to **Yodoyabashi** (~50 min, ¥490). From Yodoyabashi it's a 10-min walk (800 m) north to Ohatsu Tenjin.",
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.7722,
-                35.0037
-              ],
-              [
-                135.5338,
-                34.6967
-              ],
-              [
-                135.5013,
-                34.6927
-              ],
-              [
-                135.5007629,
-                34.6992683
-              ]
-            ],
-            "durationMin": 60,
-            "mode": "train"
-          }
-        },
-        {
-          "id": "d11-flea",
-          "time": "07:45",
-          "title": "B: Ohatsu Tenjin flea market",
-          "category": "shop",
-          "lat": 34.6992683,
-          "lng": 135.5007629,
-          "mapsQuery": "Tsuyuno Shrine Ohatsu Tenjin",
-          "address": "2-5-4 Sonezaki, Kita-ku, Osaka",
-          "description": "Held on the first Friday and third Sunday of every month, 7:00–16:30, free. About 30–40 stalls of antiques, ceramics and Shōwa-retro goods under the shrine's stone lanterns. Bring cash. **Check @ohatsutenjin_nominoichi on Instagram before you leave in case rain cancels it.** If it's off, ride the taxi with Madison instead.",
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.5007629,
-                34.6992683
-              ],
-              [
-                135.4998389,
-                34.699138
-              ]
-            ],
-            "durationMin": 3,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d11-bbreak",
-          "time": "09:30",
-          "title": "B: Breakfast — Kissaten Sunshine",
-          "category": "food",
-          "lat": 34.699138,
-          "lng": 135.4998389,
-          "mapsQuery": "Sunshine coffee Osaka Station 3 Building",
-          "address": "Osaka Ekimae Dai-3 Bldg B2, 1-1-3 Umeda, Kita-ku",
-          "description": "50-plus-year-old kissaten, Tabelog 3.69 and a past Kissaten Hyakumeiten pick. Famous for its fluffy hot cakes. Fridays it opens at 7:30. Expect a queue (take a numbered ticket). Backup: Umeda Coffee-kan YC (Tabelog 3.59) in the Shin-Umeda food street, open early daily.\n\nAround 10:40, take the Midosuji line from Umeda to Shinsaibashi (~8 min) and walk to Cross Hotel to meet Madison at 11:15.",
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.4998389,
-                34.699138
-              ],
-              [
-                135.4985,
-                34.7016
-              ],
-              [
-                135.5006,
-                34.675
-              ],
-              [
-                135.5007625,
-                34.6697148
-              ]
-            ],
-            "durationMin": 30,
-            "mode": "subway"
-          }
-        },
-        {
           "id": "d11-1",
           "time": "10:00",
-          "title": "Madison: taxi to Cross Hotel Osaka with all bags",
+          "title": "Taxi to Cross Hotel Osaka with all bags",
           "category": "transit",
           "lat": 35.0,
           "lng": 135.7793,
           "mapsQuery": "Cross Hotel Osaka",
           "address": "Apartment Hotel 11 Yasaka → 2-5-15 Shinsaibashisuji, Chuo-ku, Osaka",
-          "description": "Madison checks out of 11 Yasaka by 10:00 and rides with all the bags (B is coming from the flea market) (reception is on the 1st floor). Order the car around 9:45 in GO or Uber, destination **Cross Hotel Osaka** (クロスホテル大阪, 2-5-15 Shinsaibashisuji). If the big bag plus carry-ons won't fit a normal taxi trunk, pick a larger car class.\n\nAbout **54 km / ~70 min** via the Daini-Keihan expressway (TomTom, 10:00 departure). Fare is an **estimate of ¥22,000–27,000 including ~¥1,500 tolls**, not a quote; the app shows the real figure before you confirm.",
+          "description": "Check out of 11 Yasaka by 10:00 (reception is on the 1st floor). Order the car around 9:45 in GO or Uber, destination **Cross Hotel Osaka** (クロスホテル大阪, 2-5-15 Shinsaibashisuji). If the big bag plus carry-ons won't fit a normal taxi trunk, pick a larger car class.\n\nAbout **54 km / ~70 min** via the Daini-Keihan expressway (TomTom, 10:00 departure). Fare is an **estimate of ¥22,000–27,000 including ~¥1,500 tolls**, not a quote; the app shows the real figure before you confirm.",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -96674,7 +96580,7 @@
           "lng": 135.5007625,
           "mapsQuery": "Cross Hotel Osaka",
           "address": "2-5-15 Shinsaibashisuji, Chuo-ku, Osaka",
-          "description": "Check-in is from 15:00, so leave all the bags at the front desk and head out. While you're there: ask them to **add Brian to the reservation** (it's under Madison) and whether the exterior renovation is still noisy. Dotonbori is a 5-minute walk, so you can start the afternoon early or grab an early lunch nearby.",
+          "description": "Check-in is from 15:00, so leave all the bags at the front desk. While you're there: ask them to **add Brian to the reservation** (it's under Madison) and whether the exterior renovation is still noisy.\n\nThen head to the flea market: walk 7 min (600 m) to Shinsaibashi Station, Midosuji line 3 stops to Umeda (~8 min), then 6 min (500 m) to the shrine.",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -96683,69 +96589,59 @@
                 34.6697148
               ],
               [
-                135.4987968,
-                34.6724243
-              ]
-            ],
-            "durationMin": 6,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d11-kinji",
-          "time": "11:20",
-          "title": "Thrift — Kinji used clothing (Amerikamura)",
-          "category": "shop",
-          "lat": 34.6724243,
-          "lng": 135.4987968,
-          "mapsQuery": "Kinji used clothing Amerikamura Osaka",
-          "address": "Big Step 2F, 1-6-14 Nishishinsaibashi, Chuo-ku",
-          "description": "Locals' cheap used-clothing shop, open 11:00–20:00. Google reviewers put most items at ¥2,000–4,000, with some jackets for a few hundred yen, so jeans under ~$25 to customise are realistic. Dig toward the back by the fitting rooms.\n\n**Other cheap Amemura stops (all within a few minutes):**\n- **LOWECO by JAM** — JAM's budget line, American/European used clothing; reviewers call it cheaper than the shops around it. Big Step South B2 or 1-8-16 Nishishinsaibashi. 11:00–20:00.\n- **Chappie** — frequent sales, sometimes half off (next stop).\n- **BB Amemura / American Village Free Market** — junk-shop mix of vintage Seiko watches, cameras, records and knick-knacks; staff test the watches in front of you. 11:00–22:00. Good for your under-$100 watch hunt, but the Omegas will be over budget.\n- Skip TreFac Style for cheap finds: it skews to designer streetwear, and one reviewer got fake Nikes.",
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.4987968,
-                34.6724243
+                135.5006,
+                34.675
               ],
               [
-                135.4973499,
-                34.669803
+                135.4983,
+                34.7023
+              ],
+              [
+                135.5007629,
+                34.6992683
               ]
             ],
-            "durationMin": 5,
-            "mode": "walk"
+            "durationMin": 25,
+            "mode": "subway"
           }
         },
         {
-          "id": "d11-chappie",
-          "time": "12:15",
-          "title": "Thrift — Chappie Used Clothing",
+          "id": "d11-flea",
+          "time": "11:45",
+          "title": "Ohatsu Tenjin flea market",
           "category": "shop",
-          "lat": 34.669803,
-          "lng": 135.4973499,
-          "mapsQuery": "Chappie Used Clothing Osaka",
-          "address": "La Cienega Shinsaibashi 1F, 2-16-9 Nishishinsaibashi, Chuo-ku",
-          "description": "4.9 on Google, opens 12:00. Reviewers say it runs frequent sales (sometimes half off), so ask what's on.",
+          "lat": 34.6992683,
+          "lng": 135.5007629,
+          "mapsQuery": "Tsuyuno Shrine Ohatsu Tenjin",
+          "address": "2-5-4 Sonezaki, Kita-ku, Osaka",
+          "description": "Held on the first Friday of the month (today), 7:00–16:30, free. Antiques, ceramics and Shōwa-retro goods under the shrine's stone lanterns. Size varies: sources say 10–40 stalls. Bring cash. **Check @ohatsutenjin_nominoichi on Instagram in the morning in case rain cancels it** — if it's off, go straight to the Amemura thrift shops instead.\n\nAround 12:45, Midosuji line from Umeda to Namba (~10 min), then walk to Mizuno.",
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
-                135.4973499,
-                34.669803
+                135.5007629,
+                34.6992683
+              ],
+              [
+                135.4983,
+                34.7023
+              ],
+              [
+                135.5013,
+                34.6664
               ],
               [
                 135.5032226,
                 34.6683548
               ]
             ],
-            "durationMin": 8,
-            "mode": "walk"
+            "durationMin": 30,
+            "mode": "subway"
           }
         },
         {
           "id": "d11-7",
-          "time": "13:00",
+          "time": "13:15",
           "title": "Lunch — Okonomiyaki Mizuno",
           "description": "Since 1945, open 11:00–22:00. Going at lunch instead of dinner to dodge the worst of the line. Get a couple of the mini okonomiyaki to try more flavours.",
           "category": "food",
@@ -96769,7 +96665,7 @@
         },
         {
           "id": "d11-otako",
-          "time": "13:45",
+          "time": "14:00",
           "title": "Takoyaki — Honke Ōtako",
           "category": "food",
           "lat": 34.6686734,
@@ -96795,7 +96691,7 @@
         },
         {
           "id": "d11-4",
-          "time": "14:15",
+          "time": "14:20",
           "title": "Dotonbori Glico sign",
           "category": "walk",
           "lat": 34.6688,
@@ -96818,7 +96714,7 @@
         },
         {
           "id": "d11-5",
-          "time": "14:35",
+          "time": "14:40",
           "title": "Takoyaki Wanaka",
           "description": "¥600 for 8.\n\n**BONUS DOTONBORI CRAWL PICKS** beyond your 6 planned anchors:\n\n**OTHER TAKOYAKI**\n- **Otako** — oldest takoyaki in Dotonbori, larger octopus chunks (locals').\n- **Takoya Dotonbori Kukuru** — softer/creamier interior, giant octopus signboard, eat-in upstairs.\n- **Konamon Museum (Dotonbori)** — 5-brand takoyaki sampler under one roof (Aizuya + Kukuru + Juhachiban + Yamachan + Kogaryu).\n\n**ALT OKONOMIYAKI**\n- **Hozenji Sanpei** ⭐ — Time Out Osaka #1 pick, 40+ years, tiny counter inside Hozenji Yokocho (overlaps your anchor).\n- **Chibo Dotonbori** — big chain, reliable, less touristy than Mizuno.\n- **Negiyaki Yamamoto** (Namba branch) — green-onion pancake, locals' niche pick.\n\n**CRAB / SUSHI / ICONIC**\n- **Kani Doraku Honten** — giant moving crab sign; streetside stall has grilled crab legs + crab shumai.\n- **Kura Sushi Dotonbori** — ¥115/plate conveyor belt, gacha-prize gimmick.\n\n**PORK BUNS / RAMEN / LATE-NIGHT**\n- **551 Horai Namba/Dotonbori** ⭐ — Osaka butaman (pork buns) since 1945; red box is THE Osaka souvenir. Steam-grab-and-go.\n- **Ichiran Dotonbori Main Building** — 24-hour tonkotsu, the flagship destination branch.\n\n**DESSERT / PHOTO**\n- **Pablo Cheese Tart** (Shinsaibashi 1-chome flagship) — founding location, freshly baked half-baked tart.\n- **Strawberry Mania Dotonbori** — strawberry tanghulu (crystal-glazed skewer, ¥600).\n- **Rikuro's Cheesecake Namba Honten** — jiggly cheesecake from the oven with branded bell ring, 5 min south.",
           "category": "food",
@@ -96844,7 +96740,7 @@
         },
         {
           "id": "d11-6",
-          "time": "15:15",
+          "time": "15:10",
           "title": "Shinsaibashi arcade",
           "description": "Covered shopping street running 600m. Map opens mid-arcade — Street View to walk it.",
           "category": "shop",
@@ -96859,17 +96755,69 @@
                 34.67278
               ],
               [
+                135.4987968,
+                34.6724243
+              ]
+            ],
+            "durationMin": 6,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-kinji",
+          "time": "15:40",
+          "title": "Thrift — Kinji used clothing (Amerikamura)",
+          "category": "shop",
+          "lat": 34.6724243,
+          "lng": 135.4987968,
+          "mapsQuery": "Kinji used clothing Amerikamura Osaka",
+          "address": "Big Step 2F, 1-6-14 Nishishinsaibashi, Chuo-ku",
+          "description": "Locals' cheap used-clothing shop, open 11:00–20:00. Google reviewers put most items at ¥2,000–4,000, with some jackets for a few hundred yen, so jeans under ~$25 to customise are realistic. Dig toward the back by the fitting rooms.\n\n**Other cheap Amemura stops (all within a few minutes):**\n- **LOWECO by JAM** — JAM's budget line, American/European used clothing; reviewers call it cheaper than the shops around it. Big Step South B2 or 1-8-16 Nishishinsaibashi. 11:00–20:00.\n- **Chappie** — frequent sales, sometimes half off (next stop).\n- **BB Amemura / American Village Free Market** — junk-shop mix of vintage Seiko watches, cameras, records and knick-knacks; staff test the watches in front of you. 11:00–22:00. Good for your under-$100 watch hunt, but the Omegas will be over budget.\n- Skip TreFac Style for cheap finds: it skews to designer streetwear, and one reviewer got fake Nikes.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.4987968,
+                34.6724243
+              ],
+              [
+                135.4973499,
+                34.669803
+              ]
+            ],
+            "durationMin": 5,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-chappie",
+          "time": "16:15",
+          "title": "Thrift — Chappie Used Clothing",
+          "category": "shop",
+          "lat": 34.669803,
+          "lng": 135.4973499,
+          "mapsQuery": "Chappie Used Clothing Osaka",
+          "address": "La Cienega Shinsaibashi 1F, 2-16-9 Nishishinsaibashi, Chuo-ku",
+          "description": "4.9 on Google, opens 12:00. Reviewers say it runs frequent sales (sometimes half off), so ask what's on.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.4973499,
+                34.669803
+              ],
+              [
                 135.5035063,
                 34.6640141
               ]
             ],
-            "durationMin": 20,
+            "durationMin": 13,
             "mode": "walk"
           }
         },
         {
           "id": "d11-dogu",
-          "time": "16:45",
+          "time": "16:55",
           "title": "Sennichimae Doguyasuji — kitchenware street",
           "category": "shop",
           "lat": 34.6640141,
@@ -96895,7 +96843,7 @@
         },
         {
           "id": "d11-dinner",
-          "time": "17:30",
+          "time": "17:40",
           "title": "Dinner — Tahei, old-school yakiniku (walk-in)",
           "category": "food",
           "lat": 34.6641368,
