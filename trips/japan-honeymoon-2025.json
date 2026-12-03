@@ -96791,30 +96791,30 @@
                 34.6640141
               ],
               [
-                135.4993239,
-                34.6662343
+                135.4999768,
+                34.6641368
               ]
             ],
-            "durationMin": 8,
+            "durationMin": 5,
             "mode": "walk"
           }
         },
         {
           "id": "d11-dinner",
           "time": "17:30",
-          "title": "Dinner — Atariya Shokudō (standing bar, walk-in)",
+          "title": "Dinner — Tahei, old-school yakiniku (walk-in)",
           "category": "food",
-          "lat": 34.6662343,
-          "lng": 135.4993239,
-          "mapsQuery": "Atariyashokudo Nanba",
-          "address": "Nanba Shinei Bldg 1F, 4-6-5 Namba, Chuo-ku",
-          "description": "Tabelog 3.47 standing izakaya, open 15:00–24:00. Tempura fried in front of you and abalone grilled whole over binchōtan. It fills fast, so earlier is better. Ask for the English menu, but note that reviewers say the Japanese menu has extra items.",
+          "lat": 34.6641368,
+          "lng": 135.4999768,
+          "mapsQuery": "Tahei yakiniku Namba",
+          "address": "1-15-3 Nanbanaka, Naniwa-ku, Osaka",
+          "description": "Tabelog 3.68, Yakiniku WEST Hyakumeiten 2026. About ¥4,000–5,000 per person. Friday dinner 16:00–21:00 (closed Wednesdays), so 17:30 is a good time to walk in. Smoky, gritty, **cash only**. Get the harami (skirt steak).\n\n**Backup 1: Uoya Hidezō Tachinomi** (9-1 Nanbasennichimae, on Doguyasuji). A fish wholesaler's seafood standing bar: Tabelog 3.54, Standing-Bar Hyakumeiten 2025. Cheap, very fresh sashimi platters. Open 17:00–24:00 daily.\n\n**Backup 2: Yakiniku Seoul** (2-7-24 Motomachi, Naniwa-ku, ~10 min walk). Wagyu over binchōtan, Tabelog 3.70, Hyakumeiten 2026. Open Fri 17:00–24:00 (closed Thursdays). One reviewer said they were turned away as English speakers, so it's the last resort.",
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
-                135.4993239,
-                34.6662343
+                135.4999768,
+                34.6641368
               ],
               [
                 135.50171,
