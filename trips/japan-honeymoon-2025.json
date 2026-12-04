@@ -96656,13 +96656,39 @@
           "lng": 135.5033155,
           "mapsQuery": "Honke Ootako Dotonbori Honten",
           "address": "1-4-16 Dotonbori, Chuo-ku",
-          "description": "Graze #2, a few doors east. Old stall known for much bigger octopus pieces (Tabelog 3.49, same as Wanaka). Get the 6-piece and compare.\n\nThen turn north up the side street toward Higashi-Shinsaibashi (~4 min) — no backtracking.",
+          "description": "Graze #2, a few doors east. Old stall known for much bigger octopus pieces (Tabelog 3.49, same as Wanaka). Get the 6-piece and compare.\n\nMelon pan is next door.",
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
                 135.5033155,
                 34.6686734
+              ],
+              [
+                135.5034912,
+                34.6687838
+              ]
+            ],
+            "durationMin": 1,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-melonpan",
+          "time": "11:55",
+          "title": "Graze — warm melon pan (+ ice cream)",
+          "category": "food",
+          "lat": 34.6687838,
+          "lng": 135.5034912,
+          "mapsQuery": "Melon Bread Dotonbori 1-5-8",
+          "address": "1-5-8 Dotonbori, Chuo-ku (Shibata Bldg)",
+          "description": "Street stall baking melon pan fresh all day — crisp sugar crust, soft middle. Plain ~¥400, or ~¥600 split open and stuffed with ice cream (vanilla, chocolate, matcha — vanilla for Madison). Google 4.5 (760+ reviews); Tabelog not checked. Lines grow in the evening, so midday is ideal.\n\nBackup: Namba Gūte (Tabelog 3.55), a takeout bakery in the Namba Walk underground mall whose regulars rave about the melon pan; open 08:00–21:00.\n\nThen turn north up the side street toward Higashi-Shinsaibashi (~4 min) — no backtracking.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5034912,
+                34.6687838
               ],
               [
                 135.503222,
@@ -96675,7 +96701,7 @@
         },
         {
           "id": "d11-sand",
-          "time": "12:00",
+          "time": "12:10",
           "title": "Graze — egg-katsu sando, Shinsaibashi Sand",
           "category": "food",
           "lat": 34.6711509,
@@ -96701,7 +96727,7 @@
         },
         {
           "id": "d11-watchnian",
-          "time": "12:25",
+          "time": "12:30",
           "title": "Look only — Watchnian (used luxury watches)",
           "category": "shop",
           "lat": 34.6721086,
@@ -96727,7 +96753,7 @@
         },
         {
           "id": "d11-mooken",
-          "time": "12:40",
+          "time": "12:45",
           "title": "MooKEN — viral mini cream puffs",
           "category": "food",
           "lat": 34.6726828,
