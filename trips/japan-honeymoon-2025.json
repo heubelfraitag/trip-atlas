@@ -97094,7 +97094,7 @@
           "lng": 135.503222,
           "mapsQuery": "Shinsaibashi Sand",
           "address": "2-8-8 Higashishinsaibashi, Chuo-ku",
-          "description": "Takeout shop open 11:30–05:00 that claims the **original tamago-katsu sando** (soft-scrambled egg, breaded and fried, ~¥1,000). TV-famous; Tabelog 3.39, Google 4.4. Eat on the bench outside, then 5 min home.\n\nThe TikTok-viral one is DekaSan (giant meringue egg-salad sando), but it's a 20-min walk east, closes 18:00 and has 40-min lines — doesn't fit the route.",
+          "description": "Takeout shop open 11:30–05:00 that claims the **original tamago-katsu sando** (soft-scrambled egg, breaded and fried, ~¥1,000). TV-famous; Tabelog 3.39, Google 4.4. Eat on the bench outside, then 5 min home.\n\nThe TikTok-viral DekaSan is on Sunday morning instead (it closes at 18:00).",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -97538,7 +97538,7 @@
           "lng": 135.5068361,
           "mapsQuery": "kuromonmaru Kuromon Market",
           "address": "2-11-8 Nipponbashi, Chuo-ku",
-          "description": "Browse the market, then **Kuromonmaru** (opens 10:00, cash only): half a sweet Japanese melon topped with milk soft serve — creamy, not matcha. Google 4.7; Tabelog not checked.\n\nThen do last-minute shopping walking back through Sennichimae and the Shinsaibashi arcade (14 min of walking total). Be at the hotel by 11:15.\n\nNote: Maguroya Kurogin (tuna) is closed Sundays per Tabelog.",
+          "description": "Browse the market, then **Kuromonmaru** (opens 10:00, cash only): half a sweet Japanese melon topped with milk soft serve — creamy, not matcha. Google 4.7; Tabelog not checked. Do any last-minute shopping in the market.\n\nNote: Maguroya Kurogin (tuna) is closed Sundays per Tabelog.\n\nLeave by 10:15 and walk 13 min east to DekaSan.",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -97547,39 +97547,69 @@
                 34.6638494
               ],
               [
-                135.5007625,
-                34.6697148
+                135.5118796,
+                34.6697236
               ]
             ],
-            "durationMin": 14,
+            "durationMin": 13,
             "mode": "walk"
           }
         },
         {
+          "id": "d13-dekasan",
+          "time": "10:30",
+          "title": "DekaSan — viral giant egg sando (takeaway)",
+          "category": "food",
+          "lat": 34.6697236,
+          "lng": 135.5118796,
+          "mapsQuery": "Dekasan sandwich Kawarayamachi",
+          "address": "3-5-17 Kawarayamachi, Chuo-ku (こんなにデカいサンドイッチは反則だ)",
+          "description": "TikTok-famous egg sando: egg salad under a cloud of whipped egg white with a yolk sauce. Tabelog 3.40, Google 4.1 (1,500+ reviews). Opens 11:00; only 11 seats, so **join the takeaway line** (reviews say it moves faster, and they take your order while you queue). Arrive ~30 min before opening. Get the **fluffy egg sando**; reviewers are split on the pricey harami steak one. It's messy and huge — eat it on the Shinkansen.\n\nIf the line is clearly more than ~30 min past opening, bail: Shinsaibashi Sand's egg-katsu sando was last night.\n\nThen grab a taxi (~6 min) to Cross Hotel.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5118796,
+                34.6697236
+              ],
+              [
+                135.5007625,
+                34.6697148
+              ]
+            ],
+            "durationMin": 6,
+            "mode": "taxi"
+          }
+        },
+        {
           "id": "d13-0a",
-          "time": "11:15",
-          "title": "Grab bags at Cross Hotel → Shin-Osaka",
-          "description": "Pick up the bags, walk to Shinsaibashi Station and take the Midosuji line to Shin-Osaka (~23 min door to door).",
+          "time": "11:20",
+          "title": "Grab bags at Cross Hotel → taxi to Shin-Osaka",
+          "description": "Keep the same taxi waiting (or hail another) and ride to Shin-Osaka, ~18 min. Aim to be at the station by ~11:45.",
           "category": "hotel",
           "lat": 34.6697148,
           "lng": 135.5007625,
           "routeToNext": {
-            "format": "polyline",
-            "data": "o}rrEoi_zXyEUiEU}BK{BIqBGuIQsCG_FIqEKaEImA?iA?uB?wB@wFB_@?_EBwB@{J`@qA^kDTyE^O@S?E@GBEFIFGJGJEB?P@hB?TM@y@Hw@Je@BG@WBI@gAJA?Q@OB}@HaBPUB]DE@{BVA?WBQBsANi@FOBM@mCXS@O@c@@q@Cw@CI?MA}@CQ?s@GK?UC]Cg@Cc@AkBGQ?K@u@C_AC]Cq@Ag@KGUIQIWk@yAEIM[KW{@yBs@iBCIG[Aa@P{@AYEi@C_@AW_@Sc@WGCSKKCGGIGSSQSEIeBaCEGGGa@o@QKIMEIGIGKa@k@GIKOGK[DoBPUD[HYJGBSLIFu@n@GDGFOLk@\\c@RWH_@H]D_@?G?K@s@Aw@?mA?_A?S?G?KAQ?_CBM?S@]?a@IQEu@BuALwCXYB{AZkBPsBLkILgHHcDDeA@s@Bs@HoD\\{ALc@DyALuGn@uFh@uALy@L_CV[DgAJ}BT]Bc@@qABgF@wB?qCIqA?aI@QASAWGYKUKg@WUKKCKCOCKC]?sA?oB?KAKCMEIKUWGG[q@CKQu@EMEMa@{A",
-            "durationMin": 23,
-            "distanceM": 7257,
-            "mode": "subway",
-            "osrmMin": 11,
-            "corrected": true,
-            "formulaMin": 23,
-            "pinned": "Google Maps verified: Cross Hotel→Shin-Osaka 22-23min median"
+            "format": "geojson",
+            "data": [
+              [
+                135.5007625,
+                34.6697148
+              ],
+              [
+                135.50034,
+                34.73319
+              ]
+            ],
+            "durationMin": 18,
+            "mode": "taxi"
           }
         },
         {
           "id": "d13-0b",
-          "time": "12:00",
+          "time": "12:10",
           "title": "Shin-Osaka Station — board Nozomi",
-          "description": "Subway from Namba to Shin-Osaka (~15 min on Midosuji Line). **Take any Nozomi bound for Tokyo** — every ~10 min, ~2h22-2h27 direct, ¥13,720pp ordinary reserved. **Sit D seat in a standard car (right side facing forward)** for ~30 min of Mt Fuji views on a clear day after Maibara. The big bag meets you at the Hyatt Regency Tokyo.",
+          "description": "**Take any Nozomi bound for Tokyo** — every ~10 min, ~2h22–2h27 direct, ¥13,720pp ordinary reserved; buy in smartEX or at the counter. Ask for **seats D+E** in a standard car (right side facing forward; E is the window) for ~30 min of Mt Fuji views on a clear day. The big bag meets you at the Hyatt Regency Tokyo.",
           "address": "Shin-Osaka Station, Higashiyodogawa, Osaka",
           "category": "station",
           "lat": 34.73319,
@@ -100096,7 +100126,7 @@
       "date": "2026-12-06",
       "title": "Shin-Osaka → Tokyo",
       "service": "Tokaido Shinkansen · Nozomi",
-      "departs": "Itinerary: board ~12:00 PM",
+      "departs": "Itinerary: board ~12:10 PM (any Nozomi)",
       "durationMin": 150,
       "price": "≈ ¥14,720 each",
       "status": "not-booked",
