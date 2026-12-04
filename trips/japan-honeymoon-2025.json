@@ -96542,7 +96542,7 @@
     {
       "date": "2026-12-04",
       "dayNumber": 11,
-      "theme": "Osaka: Mizuno, Amemura + Horie thrift, Ura-Namba bars, Nayuta",
+      "theme": "Osaka on foot: Dotonbori grazing → Amemura + Horie thrift → Tahei → Ura-Namba bars → Nayuta",
       "city": "Osaka",
       "activities": [
         {
@@ -96580,7 +96580,7 @@
           "lng": 135.5007625,
           "mapsQuery": "Cross Hotel Osaka",
           "address": "2-5-15 Shinsaibashisuji, Chuo-ku, Osaka",
-          "description": "Check-in is from 15:00, so leave all the bags at the front desk. While you're there: ask them to **add Brian to the reservation** (it's under Madison) and whether the exterior renovation is still noisy.\n\nThen walk 5 min to Mizuno. (Ohatsu Tenjin flea market is now optional — see the Kinji card.)",
+          "description": "Check-in is from 15:00, so leave all the bags at the front desk. While you're there: ask them to **add Brian to the reservation** (it's under Madison) and whether the exterior renovation is still noisy.\n\nThen start walking: Ebisubashi is 2 min away. No sit-down lunch today — you graze your way through.",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -96589,58 +96589,8 @@
                 34.6697148
               ],
               [
-                135.5032226,
-                34.6683548
-              ]
-            ],
-            "durationMin": 5,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d11-7",
-          "time": "11:25",
-          "title": "Lunch — Okonomiyaki Mizuno",
-          "description": "Since 1945; Tabelog 3.57, Okonomiyaki Hyakumeiten 2025. No reservations, so go now, right after opening (11:00). Order the **yamaimo-yaki** (100% mountain-yam batter, no flour — soft at first, crisp later). The mini set lets you try the top three.",
-          "category": "food",
-          "lat": 34.6683548,
-          "lng": 135.5032226,
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.5032226,
-                34.6683548
-              ],
-              [
-                135.5033155,
-                34.6686734
-              ]
-            ],
-            "durationMin": 1,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d11-otako",
-          "time": "12:25",
-          "title": "Takoyaki — Honke Ōtako",
-          "category": "food",
-          "lat": 34.6686734,
-          "lng": 135.5033155,
-          "mapsQuery": "Honke Ootako Dotonbori Honten",
-          "address": "1-4-16 Dotonbori, Chuo-ku",
-          "description": "Old stall two doors from Mizuno. Tabelog 3.49 (same as Wanaka), known for much bigger octopus pieces. Takoyaki taste-off: compare with Wanaka next.",
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.5033155,
-                34.6686734
-              ],
-              [
-                135.5027298,
-                34.6687742
+                135.5010687,
+                34.6689189
               ]
             ],
             "durationMin": 2,
@@ -96648,10 +96598,34 @@
           }
         },
         {
+          "id": "d11-4",
+          "time": "11:20",
+          "title": "Ebisubashi — Glico sign (under renovation)",
+          "category": "walk",
+          "lat": 34.6689189,
+          "lng": 135.5010687,
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.5010687,
+                34.6689189
+              ],
+              [
+                135.5027298,
+                34.6687742
+              ]
+            ],
+            "durationMin": 3,
+            "mode": "walk"
+          },
+          "description": "Heads-up: the 6th-generation Glico Running Man went dark at midnight on Dec 1 for a rebuild; the 7th version is due spring 2027. Glico said there'd be a special construction curtain up meanwhile. Still worth the 2-min walk across Ebisubashi for the canal view on the way to the arcade."
+        },
+        {
           "id": "d11-5",
-          "time": "12:35",
-          "title": "Takoyaki Wanaka",
-          "description": "Takoyaki taste-off #2: Wanaka's Dotonbori branch (the brand dates to the 1960s). Get the 8-piece sampler with four different toppings. Small seating area behind the stall over two floors. Let them cool ~5 min — they're molten.",
+          "time": "11:25",
+          "title": "Graze — Takoyaki Wanaka",
+          "description": "Graze #1. Wanaka's Dotonbori branch (the brand dates to the 1960s). Share the 8-piece sampler with four toppings. Small seating behind the stall. Let them cool ~5 min — they're molten.",
           "category": "food",
           "costPerPerson": 600,
           "currency": "JPY",
@@ -96665,8 +96639,8 @@
                 34.6687742
               ],
               [
-                135.5014,
-                34.6688
+                135.5033155,
+                34.6686734
               ]
             ],
             "durationMin": 2,
@@ -96674,32 +96648,60 @@
           }
         },
         {
-          "id": "d11-4",
-          "time": "12:45",
-          "title": "Ebisubashi — Glico sign (under renovation)",
-          "category": "walk",
-          "lat": 34.6688,
-          "lng": 135.5014,
+          "id": "d11-otako",
+          "time": "11:45",
+          "title": "Graze — Takoyaki Honke Ōtako",
+          "category": "food",
+          "lat": 34.6686734,
+          "lng": 135.5033155,
+          "mapsQuery": "Honke Ootako Dotonbori Honten",
+          "address": "1-4-16 Dotonbori, Chuo-ku",
+          "description": "Graze #2, a few doors east. Old stall known for much bigger octopus pieces (Tabelog 3.49, same as Wanaka). Get the 6-piece and compare.\n\nThen turn north up the side street toward Higashi-Shinsaibashi (~4 min) — no backtracking.",
           "routeToNext": {
             "format": "geojson",
             "data": [
               [
-                135.5014,
-                34.6688
+                135.5033155,
+                34.6686734
+              ],
+              [
+                135.503222,
+                34.6711509
+              ]
+            ],
+            "durationMin": 4,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d11-sand",
+          "time": "12:00",
+          "title": "Graze — egg-katsu sando, Shinsaibashi Sand",
+          "category": "food",
+          "lat": 34.6711509,
+          "lng": 135.503222,
+          "mapsQuery": "Shinsaibashi Sand",
+          "address": "2-8-8 Higashishinsaibashi, Chuo-ku",
+          "description": "Graze #3. Takeout shop that claims the **original tamago-katsu sando** (soft-scrambled egg, breaded and fried, ~¥1,000). Opens 11:30. TV-famous; Tabelog 3.39, Google 4.4. Share one on the bench outside.\n\nThe TikTok-viral DekaSan is Sunday morning.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                135.503222,
+                34.6711509
               ],
               [
                 135.5015412,
                 34.6721086
               ]
             ],
-            "durationMin": 5,
+            "durationMin": 3,
             "mode": "walk"
-          },
-          "description": "Heads-up: the 6th-generation Glico Running Man went dark at midnight on Dec 1 for a rebuild; the 7th version is due spring 2027. Glico said there'd be a special construction curtain up meanwhile. Still worth the 2-min walk across Ebisubashi for the canal view on the way to the arcade."
+          }
         },
         {
           "id": "d11-watchnian",
-          "time": "12:55",
+          "time": "12:25",
           "title": "Look only — Watchnian (used luxury watches)",
           "category": "shop",
           "lat": 34.6721086,
@@ -96725,7 +96727,7 @@
         },
         {
           "id": "d11-mooken",
-          "time": "13:10",
+          "time": "12:40",
           "title": "MooKEN — viral mini cream puffs",
           "category": "food",
           "lat": 34.6726828,
@@ -96751,7 +96753,7 @@
         },
         {
           "id": "d11-kinji",
-          "time": "13:30",
+          "time": "13:00",
           "title": "Thrift — Kinji used clothing (Amerikamura)",
           "category": "shop",
           "lat": 34.6724243,
@@ -96777,7 +96779,7 @@
         },
         {
           "id": "d11-bb",
-          "time": "13:57",
+          "time": "13:27",
           "title": "Watches — BB Amemura (vintage Seiko)",
           "category": "shop",
           "lat": 34.6727347,
@@ -96803,7 +96805,7 @@
         },
         {
           "id": "d11-calico",
-          "time": "14:30",
+          "time": "14:00",
           "title": "CALICO — curated vintage (6F)",
           "category": "shop",
           "lat": 34.6732131,
@@ -96829,7 +96831,7 @@
         },
         {
           "id": "d11-kindal",
-          "time": "15:05",
+          "time": "14:35",
           "title": "Kindal Horie — secondhand Japanese labels",
           "category": "shop",
           "lat": 34.671285,
@@ -96855,7 +96857,7 @@
         },
         {
           "id": "d11-jamhorie",
-          "time": "15:30",
+          "time": "15:00",
           "title": "JAM Horie — big vintage on Orange Street",
           "category": "shop",
           "lat": 34.6707821,
@@ -96881,7 +96883,7 @@
         },
         {
           "id": "d11-oni",
-          "time": "15:55",
+          "time": "15:25",
           "title": "Sit-down break — Oni Coffee",
           "category": "food",
           "lat": 34.6705038,
@@ -96907,7 +96909,7 @@
         },
         {
           "id": "d11-loweco",
-          "time": "16:35",
+          "time": "16:05",
           "title": "LOWECO by JAM — cheap racks",
           "category": "shop",
           "lat": 34.670903,
@@ -96933,7 +96935,7 @@
         },
         {
           "id": "d11-chappie",
-          "time": "17:00",
+          "time": "16:30",
           "title": "Thrift — Chappie Used Clothing",
           "category": "shop",
           "lat": 34.669803,
@@ -96959,7 +96961,7 @@
         },
         {
           "id": "d11-dogu",
-          "time": "17:30",
+          "time": "17:05",
           "title": "Browse — Sennichimae Doguyasuji",
           "category": "shop",
           "lat": 34.6640141,
@@ -96985,14 +96987,14 @@
         },
         {
           "id": "d11-dinner",
-          "time": "18:00",
+          "time": "17:45",
           "title": "Dinner — Tahei, old-school yakiniku (walk-in)",
           "category": "food",
           "lat": 34.6641368,
           "lng": 135.4999768,
           "mapsQuery": "Tahei yakiniku Namba",
           "address": "1-15-3 Nanbanaka, Naniwa-ku, Osaka",
-          "description": "Tabelog 3.68, Yakiniku WEST Hyakumeiten 2026. About ¥4,000–5,000 per person. Friday dinner 16:00–21:00 (closed Wednesdays), so an 18:00 walk-in is fine. Smoky, gritty, **cash only**. Get the harami (skirt steak).\n\n**Backup 1: Uoya Hidezō Tachinomi** (9-1 Nanbasennichimae, on Doguyasuji). A fish wholesaler's seafood standing bar: Tabelog 3.54, Standing-Bar Hyakumeiten 2025. Cheap, very fresh sashimi platters. Open 17:00–24:00 daily.\n\n**Backup 2: Yakiniku Seoul** (2-7-24 Motomachi, Naniwa-ku, ~10 min walk). Wagyu over binchōtan, Tabelog 3.70, Hyakumeiten 2026. Open Fri 17:00–24:00 (closed Thursdays). One reviewer said they were turned away as English speakers, so it's the last resort.",
+          "description": "Tabelog 3.68, Yakiniku WEST Hyakumeiten 2026. About ¥4,000–5,000 per person. Friday dinner 16:00–21:00 (closed Wednesdays), so a ~17:45 walk-in should beat the rush. Smoky, gritty, **cash only**. Get the harami (skirt steak).\n\n**Backup 1: Uoya Hidezō Tachinomi** (9-1 Nanbasennichimae, on Doguyasuji). A fish wholesaler's seafood standing bar: Tabelog 3.54, Standing-Bar Hyakumeiten 2025. Cheap, very fresh sashimi platters. Open 17:00–24:00 daily.\n\n**Backup 2: Yakiniku Seoul** (2-7-24 Motomachi, Naniwa-ku, ~10 min walk). Wagyu over binchōtan, Tabelog 3.70, Hyakumeiten 2026. Open Fri 17:00–24:00 (closed Thursdays). One reviewer said they were turned away as English speakers, so it's the last resort.",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -97011,7 +97013,7 @@
         },
         {
           "id": "d11-urananba",
-          "time": "19:40",
+          "time": "19:25",
           "title": "Ura-Namba standing bars — Stand Aida + Ankeraso",
           "category": "bar",
           "lat": 34.665875,
@@ -97037,7 +97039,7 @@
         },
         {
           "id": "d11-9",
-          "time": "21:20",
+          "time": "21:05",
           "title": "Hozenji Yokocho",
           "description": "Moss-covered Buddha, tiny bars. Map opens at Hozen-ji Temple (moss Buddha).",
           "category": "walk",
@@ -97062,14 +97064,14 @@
         },
         {
           "id": "d11-nayuta",
-          "time": "21:45",
+          "time": "21:20",
           "title": "Nightcap — Bar Nayuta (speakeasy)",
           "category": "bar",
           "lat": 34.6720318,
           "lng": 135.4983297,
           "mapsQuery": "Bar Nayuta",
           "address": "1-6-17 Nishishinsaibashi, Chuo-ku (Mario Bldg 5F/4F)",
-          "description": "No menu: tell the bartender your base spirit and flavor and they build it. Reportedly #100 on Asia's 50 Best Bars 2025 (secondary source). Main bar 5F, calmer sister bar 4F — try 4F if 5F has a wait. Open 17:00–03:00. Google 4.6.",
+          "description": "No menu: tell the bartender your base spirit and flavor and they build it. Reportedly #100 on Asia's 50 Best Bars 2025 (secondary source). Main bar 5F, calmer sister bar 4F — try 4F if 5F has a wait. Open 17:00–03:00. Google 4.6.\n\nThen 6 min walk back to the hotel.",
           "routeToNext": {
             "format": "geojson",
             "data": [
@@ -97078,43 +97080,17 @@
                 34.6720318
               ],
               [
-                135.503222,
-                34.6711509
-              ]
-            ],
-            "durationMin": 7,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d11-sand",
-          "time": "23:15",
-          "title": "Late-night egg sando — Shinsaibashi Sand",
-          "category": "food",
-          "lat": 34.6711509,
-          "lng": 135.503222,
-          "mapsQuery": "Shinsaibashi Sand",
-          "address": "2-8-8 Higashishinsaibashi, Chuo-ku",
-          "description": "Takeout shop open 11:30–05:00 that claims the **original tamago-katsu sando** (soft-scrambled egg, breaded and fried, ~¥1,000). TV-famous; Tabelog 3.39, Google 4.4. Eat on the bench outside, then 5 min home.\n\nThe TikTok-viral DekaSan is on Sunday morning instead (it closes at 18:00).",
-          "routeToNext": {
-            "format": "geojson",
-            "data": [
-              [
-                135.503222,
-                34.6711509
-              ],
-              [
                 135.5007625,
                 34.6697148
               ]
             ],
-            "durationMin": 5,
+            "durationMin": 6,
             "mode": "walk"
           }
         },
         {
           "id": "d11-home",
-          "time": "23:35",
+          "time": "23:00",
           "title": "Back to Cross Hotel",
           "category": "hotel",
           "lat": 34.6697148,
