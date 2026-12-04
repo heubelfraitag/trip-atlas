@@ -97018,9 +97018,9 @@
           "category": "bar",
           "lat": 34.665875,
           "lng": 135.5046761,
-          "mapsQuery": "Stand Aida Sennichimae",
+          "mapsQuery": "スタンドアイダ 千日前",
           "address": "2-3-24 Sennichimae, Chuo-ku (Kyūtomi Sennichi Plaza 2F)",
-          "description": "Three Tabelog Standing-Bar Hyakumeiten 2025 picks within 2 min of each other — hop 2:\n1. **Stand Aida** (3.57) — yakitori, cash only. 2F of Kyūtomi Sennichi Plaza.\n2. **Ankeraso** (3.59) — horumon (offal), same building and floor as Aida. Order the raw senmai.\n3. **Oisi stand** (3.56) — seafood and natural wine, 2F up a steep stair, cash, 2 min away.\nBackup: Uoya Hidezō Tachinomi. Skip Ushitora (reviews report a no-foreigners vibe).",
+          "description": "Three Tabelog Standing-Bar Hyakumeiten 2025 picks within 2 min of each other — hop 2:\n1. **Stand Aida / スタンドアイダ** (3.57) — standing yakitori bar, cash only. 2F of Kyūtomi Sennichi Plaza (Google lists it as an izakaya; it's a tachinomi).\n2. **Ankeraso** (3.59) — horumon (offal), same building and floor as Aida. Order the raw senmai.\n3. **Oisi stand** (3.56) — seafood and natural wine, 2F up a steep stair, cash, 2 min away.\nBackup: Uoya Hidezō Tachinomi. Skip Ushitora (reviews report a no-foreigners vibe).",
           "routeToNext": {
             "format": "geojson",
             "data": [
