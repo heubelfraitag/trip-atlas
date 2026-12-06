@@ -97799,165 +97799,442 @@
     {
       "date": "2026-12-07",
       "dayNumber": 14,
-      "theme": "Roppongi Art + Omakase",
+      "theme": "Rainy-day loop: Shinjuku, cat temple, Shimokitazawa, Roppongi",
       "city": "Tokyo",
       "activities": [
         {
-          "id": "d14-1",
+          "id": "d14-bfast",
           "time": "09:30",
-          "title": "Roppongi Station",
-          "category": "transit",
-          "lat": 35.6627,
-          "lng": 139.7311,
+          "title": "Breakfast — Flipper's Shinjuku",
+          "category": "food",
+          "lat": 35.6886667,
+          "lng": 139.7026495,
+          "mapsQuery": "FLIPPER'S 新宿店",
+          "address": "2F, 4-1-7 Shinjuku, Shinjuku-ku",
+          "description": "Soufflé pancakes, same Flipper's you loved. Opens 09:00; walk-in only before 11:00 and Google flags Monday mornings as busy, so arrive 09:15–09:30. **Backup if there's a queue:** Sarabeth's in Lumine 2 (2F, inside the station building, 3 min away) — lemon ricotta pancakes, French toast.\n\nGetting here in the rain: Oedo line from Tochomae (beside the Hyatt) one stop to Shinjuku, then a short walk to the south-east side.",
           "routeToNext": {
-            "format": "polyline",
-            "data": "ujtxEofzsY~BrGfApCbAdCTj@Rp@z@bD~CrMLn@Lr@Lz@J~@JbAHt@Fr@Dp@Bf@NbAF|APxF@d@F`B@dA@\\U@[kFQuGKwCE_A[sDYyBMo@c@cB_@}A_@mC_AwD{@iDQk@Ys@KUAEAK?K@WD{@DIFGJYr@aDBEBC@@B@DDFNDL@DRd@HCPGVIFAB?D?BB@B@F?DADC@KDa@JKBQTCDAD@BVrAJJ",
-            "durationMin": 5,
-            "distanceM": 387,
+            "format": "geojson",
+            "data": [
+              [
+                139.7026495,
+                35.6886667
+              ],
+              [
+                139.697452,
+                35.6893075
+              ]
+            ],
+            "durationMin": 8,
             "mode": "walk"
+          }
+        },
+        {
+          "id": "d14-film",
+          "time": "10:40",
+          "title": "Drop film — Kitamura Camera Shinjuku West",
+          "category": "shopping",
+          "lat": 35.6893075,
+          "lng": 139.697452,
+          "mapsQuery": "カメラのキタムラ 新宿西口店",
+          "address": "1F, 1-15-13 Nishi-Shinjuku, Shinjuku-ku",
+          "description": "Open 10:00–20:00. Drop the rolls for develop + scan now; collect at ~16:35 on the way back through Shinjuku. Keep the receipt.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                139.697452,
+                35.6893075
+              ],
+              [
+                139.6993097,
+                35.689211
+              ]
+            ],
+            "durationMin": 3,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d14-jins",
+          "time": "10:55",
+          "title": "JINS — pick up Madison's glasses",
+          "category": "shopping",
+          "lat": 35.689211,
+          "lng": 139.6993097,
+          "mapsQuery": "JINS ルミネ新宿店",
+          "address": "Shinjuku Station west/south side",
+          "description": "**Check the pickup slip for the branch.** Two JINS sit at Shinjuku Station, both a few minutes from Kitamura: Odakyu building 2F (1-5-1 Nishi-Shinjuku, opens 10:00) and Lumine 1 6F (1-1-5 Nishi-Shinjuku, opens 11:00). The pin is the Lumine 1 store.\n\nThen the Odakyu line from Shinjuku: take a **local** train to Gotokuji, about 15–20 min (expresses skip it).",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                139.6993097,
+                35.689211
+              ],
+              [
+                139.6463682,
+                35.6515703
+              ]
+            ],
+            "durationMin": 20,
+            "mode": "subway"
+          }
+        },
+        {
+          "id": "d14-rara",
+          "time": "11:45",
+          "title": "RARASAND — lucky-cat taiyaki",
+          "category": "food",
+          "lat": 35.6515703,
+          "lng": 139.6463682,
+          "mapsQuery": "RARASAND 豪徳寺",
+          "address": "1-8-5 Gotokuji, Setagaya-ku",
+          "description": "Tiny gallery café halfway between Gotokuji Station and the temple, so it splits the walk in two. Lucky-cat-shaped taiyaki (custard and other fillings), cat baby castella, coffee and matcha latte. Open 10:10–17:00. Google 4.6.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                139.6463682,
+                35.6515703
+              ],
+              [
+                139.647481,
+                35.6488124
+              ]
+            ],
+            "durationMin": 4,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d14-gotoku",
+          "time": "12:05",
+          "title": "Gotokuji — the lucky-cat temple",
+          "category": "temple",
+          "lat": 35.6488124,
+          "lng": 139.647481,
+          "mapsQuery": "豪徳寺",
+          "address": "2-24-7 Gotokuji, Setagaya-ku",
+          "description": "Said to be the birthplace of the maneki-neko: thousands of white beckoning cats crowd the shelves beside the Shōfuku-den hall. Grounds 06:00–17:00; the office selling cat figurines is open 08:00–17:00 per Google, but reviewers say sales stop mid-afternoon, so buy early. About 30–40 min. **Skip this stop if it's pouring** and ride straight on to Shimokitazawa.\n\nLeaving: walk 5 min to Miyanosaka and ride the Setagaya tram one stop to Yamashita (some trams are painted as lucky cats), which sits next to Gotokuji Station. Then Odakyu local two stops to Setagaya-Daita.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                139.647481,
+                35.6488124
+              ],
+              [
+                139.6627349,
+                35.6589646
+              ]
+            ],
+            "durationMin": 15,
+            "mode": "subway"
+          }
+        },
+        {
+          "id": "d14-puff",
+          "time": "13:10",
+          "title": "Shiro-Hige's Cream Puff Factory — Totoro cream puffs",
+          "category": "food",
+          "lat": 35.6589646,
+          "lng": 139.6627349,
+          "mapsQuery": "白髭のシュークリーム工房",
+          "address": "1F, 5-3-1 Daita, Setagaya-ku",
+          "description": "Ghibli-themed bakery selling Totoro-shaped cream puffs (custard, chocolate, seasonal). Takeout counter; open Mon and Wed–Sun 10:30–18:00. Google 4.4. A few minutes from Setagaya-Daita Station.\n\nThen either walk ~10 min to Shimokitazawa, or go back to the station and ride one stop if it's raining hard.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                139.6627349,
+                35.6589646
+              ],
+              [
+                139.6687441,
+                35.663486
+              ]
+            ],
+            "durationMin": 10,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d14-lunch",
+          "time": "13:40",
+          "title": "Lunch — Soba & Chicken Handsome",
+          "category": "food",
+          "lat": 35.663486,
+          "lng": 139.6687441,
+          "mapsQuery": "Soba & Chicken Handsome 下北沢",
+          "address": "MT Bldg 102, 3-25-1 Kitazawa, Setagaya-ku",
+          "description": "Hand-made soba and charcoal-grilled chicken; tempura soba and oyakodon sets. Weekday lunch runs 11:30–16:00, reviewers say weekdays are quiet and sets come out fast. Google 4.3; Tabelog not checked. Takes cards.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                139.6687441,
+                35.663486
+              ],
+              [
+                139.6681502,
+                35.6639104
+              ]
+            ],
+            "durationMin": 2,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d14-nyjoe",
+          "time": "14:25",
+          "title": "Thrift: New York Joe Exchange (old bathhouse)",
+          "category": "shopping",
+          "lat": 35.6639104,
+          "lng": 139.6681502,
+          "mapsQuery": "NEW YORK JOE 下北沢",
+          "address": "3-26-4 Kitazawa, Setagaya-ku",
+          "description": "Secondhand shop inside a former public bathhouse, tiles still on the walls. Mixed labels at reasonable prices, good menswear. Open 12:00–20:00.\n\n**Also on the north side, all within 3 min:** JAM Vintage & Select (2F, 2-31-7 Kitazawa; ~8,000 pieces of overseas vintage, 11:00–20:00) and Tokyo Retro a.m.a. store (3-34-2 Kitazawa; 1970s housewares, lamps and kitchen pieces, 13:30–19:00).",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                139.6681502,
+                35.6639104
+              ],
+              [
+                139.6675785,
+                35.6638047
+              ]
+            ],
+            "durationMin": 1,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d14-lookup",
+          "time": "14:50",
+          "title": "Coffee break — LOOK UP COFFEE",
+          "category": "food",
+          "lat": 35.6638047,
+          "lng": 139.6675785,
+          "mapsQuery": "LOOK UP COFFEE 下北沢",
+          "address": "Garden Terrace Shimokitazawa 1F, 2-36-14 Kitazawa, Setagaya-ku",
+          "description": "Quiet specialty-coffee spot off the main drag: espresso and drip from different beans, matcha and hojicha lattes, cheesecake, cheese toast. Indoor seats. Open 08:00–19:00. Google 4.6.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                139.6675785,
+                35.6638047
+              ],
+              [
+                139.6678997,
+                35.662616
+              ]
+            ],
+            "durationMin": 2,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d14-sonora",
+          "time": "15:15",
+          "title": "sonora (antique housewares) + flour+water bakery",
+          "category": "shopping",
+          "lat": 35.662616,
+          "lng": 139.6678997,
+          "mapsQuery": "sonora 下北沢 アンティーク",
+          "address": "Shimokita Mariba 1F, 2-31-3 Kitazawa, Setagaya-ku",
+          "description": "Small antique shop that leans to housewares: tableware, lighting, wind-up clocks, odds and ends at friendly prices. Open 12:00–20:00.\n\n**Next door-ish:** flour+water (Mikita 1F, 2-34-3 Kitazawa) — bakery-café with fresh pastries and ricotta pancakes, open 10:00–23:00, Google 4.8. Good second sit-down if the rain picks up.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                139.6678997,
+                35.662616
+              ],
+              [
+                139.6676346,
+                35.6598118
+              ]
+            ],
+            "durationMin": 5,
+            "mode": "walk"
+          }
+        },
+        {
+          "id": "d14-stickout",
+          "time": "15:40",
+          "title": "Thrift: Stick Out (everything ~¥800–990)",
+          "category": "shopping",
+          "lat": 35.6598118,
+          "lng": 139.6676346,
+          "mapsQuery": "スティックアウト 下北沢",
+          "address": "Kitazawa Plaza 2F, 2-14-16 Kitazawa, Setagaya-ku",
+          "description": "B's ¥1,000-jeans stop: nearly everything is one low price (¥800, with recent reviewers reporting ~¥990), including a big denim pile where Levi's and Lee turn up. Weekdays 12:00–20:00. South side of the station.\n\n**Two more on the way back to the station:** Treasure Factory Style (1F, 2-3-9 Kitazawa; big secondhand store from no-name to Japanese designer labels, 10:00–21:00) and Antiqualle (1F, 2-5-8 Kitazawa; tiny shop of old paper goods and curios, Monday 11:00–18:00).\n\nThen Odakyu from Shimokitazawa back to Shinjuku, about 7 min.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                139.6676346,
+                35.6598118
+              ],
+              [
+                139.697452,
+                35.6893075
+              ]
+            ],
+            "durationMin": 12,
+            "mode": "subway"
+          }
+        },
+        {
+          "id": "d14-filmpick",
+          "time": "16:35",
+          "title": "Collect film — Kitamura Camera Shinjuku West",
+          "category": "shopping",
+          "lat": 35.6893075,
+          "lng": 139.697452,
+          "mapsQuery": "カメラのキタムラ 新宿西口店",
+          "address": "1F, 1-15-13 Nishi-Shinjuku, Shinjuku-ku",
+          "description": "Pick up the developed film with the receipt (open until 20:00). If it isn't ready, collect it tomorrow.\n\nThen the Oedo line from Shinjuku to Roppongi, about 9 min direct.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                139.697452,
+                35.6893075
+              ],
+              [
+                139.7292785,
+                35.6604621
+              ]
+            ],
+            "durationMin": 15,
+            "mode": "subway"
           }
         },
         {
           "id": "d14-2",
-          "time": "10:00",
+          "time": "17:10",
           "title": "Mori Art Museum",
-          "description": "53rd floor Roppongi Hills.",
           "category": "art",
+          "lat": 35.6604621,
+          "lng": 139.7292785,
           "costPerPerson": 2200,
           "currency": "JPY",
-          "lat": 35.6605,
-          "lng": 139.729,
+          "mapsQuery": "森美術館",
+          "address": "Roppongi Hills Mori Tower 53F, 6-10-1 Roppongi, Minato-ku",
+          "description": "53rd floor of Roppongi Hills, open until 22:00 on Mondays. Current show: the Mariko Mori retrospective (about 40 works across 30+ years, including the walk-in *Wave UFO*). Coming at dusk means the night skyline on the way out.",
           "routeToNext": {
-            "format": "polyline",
-            "data": "y}sxEoxysY??@FADCJKEOUEOMo@EYCSJ[BGBEDAFEHCPGVIFAB?D?BB@B@F?DADC@KDOD",
-            "durationMin": 1,
-            "distanceM": 56,
+            "format": "geojson",
+            "data": [
+              [
+                139.7292785,
+                35.6604621
+              ],
+              [
+                139.7340117,
+                35.6634244
+              ]
+            ],
+            "durationMin": 9,
             "mode": "walk"
           }
         },
         {
-          "id": "d14-3",
-          "time": "13:00",
-          "title": "Lunch in Roppongi Hills",
-          "description": "Roppongi Hills mall and the surrounding streets have everything — Toraya for sweets, Tsurutontan for udon, Bricolage Bread & Co for casual.",
-          "address": "Roppongi Hills, Minato City",
+          "id": "d14-dinner",
+          "time": "18:50",
+          "title": "Dinner — Kohien (香妃園)",
           "category": "food",
-          "costPerPerson": 2500,
-          "currency": "JPY",
-          "lat": 35.6605,
-          "lng": 139.7295,
+          "lat": 35.6634244,
+          "lng": 139.7340117,
+          "mapsQuery": "香妃園 六本木",
+          "address": "Serina Village 2F, 3-8-15 Roppongi, Minato-ku",
+          "description": "Old-school Roppongi Chinese restaurant, open since 1963. The dish to order is the 特製鶏煮込みそば (special chicken noodle soup); also spring rolls, fried rice, mapo tofu. Dinner from 17:00. Google 4.2. Reviewers suggest reserving for dinner — early on a Monday a walk-in is likely fine, but not guaranteed.",
           "routeToNext": {
-            "format": "polyline",
-            "data": "i}sxE_}ysYQDKBK@I?ECGCBGBEDAFESe@AEEMGOkA~Ek@jAk@lAo@pAQZU\\WZUREDyBtByCvCgEjDGFKJYRFa@BGHMHGb@]DCKOCEEKS]@EBKDQFMJGDEDG@G@I@O?K@I?IBI@G?K?MAICICG?K??",
-            "durationMin": 8,
-            "distanceM": 708,
+            "format": "geojson",
+            "data": [
+              [
+                139.7340117,
+                35.6634244
+              ],
+              [
+                139.7338598,
+                35.662348
+              ]
+            ],
+            "durationMin": 3,
             "mode": "walk"
           }
         },
         {
-          "id": "d14-4",
-          "time": "14:00",
-          "title": "National Art Center",
-          "description": "Kurokawa's wavy glass facade — the building itself is the attraction even if the rotating exhibit doesn't grab you. Free to wander the atrium + cone-shaped cafe inside.",
-          "category": "art",
-          "lat": 35.6651,
-          "lng": 139.7268,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "cwtxE}jysY???JBFBH@H?L?JAFCH?HAH?JANAHAFEFEDKFGLEPCJADR\\DJBDJN\\U`CkBjBiBn@m@f@c@pAoADEJYHS`@e@LWT]f@_ABEZMDAPGNEJ?L@n@nBV|@z@fD\\tALf@j@bCL`@Hb@b@`CLr@X~BRrBFv@LrCDlARtGBb@L`B@dA@\\@VF~ALdCRfFDv@LrC@VB\\Bb@FpAZrG@PFtADr@@`@PjERpEDv@FfAJhCDv@@\\Bf@B^@PLjEF`EDtD@N?vA?p@@VDvBDx@BZBV_@Zk@TgBp@_Bj@IBGBUFDj@@XHrB?dAA\\?X??AFAf@C`@",
-            "durationMin": 14,
-            "distanceM": 3340,
-            "mode": "subway",
-            "osrmMin": 5,
-            "corrected": true
-          }
-        },
-        {
-          "id": "d14-4b",
-          "time": "16:30",
-          "title": "Shibuya Scramble Crossing",
-          "description": "Walk across Tokyo's iconic intersection — 3,000 people per light cycle. Take the photo from the Starbucks above (Tsutaya 2F, free). 3 min walk to the Hachiko statue. 20-30 min total before going up Sky.",
-          "address": "Shibuya Crossing, Shibuya City",
-          "category": "walk",
-          "lat": 35.6595,
-          "lng": 139.7004,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "{vsxEoftsYBa@@g@@G???Y@]?eAAK",
-            "durationMin": 2,
-            "distanceM": 175,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d14-5",
-          "time": "17:00",
-          "title": "Shibuya Sky",
-          "description": "Sunset rooftop — you'll be looking DOWN at the Scramble you just walked. Pre-book the 5pm slot online.",
-          "category": "walk",
-          "costPerPerson": 3100,
-          "currency": "JPY",
-          "lat": 35.6587,
-          "lng": 139.7016,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "svsxEkmtsYGgBAYEk@CSC_@AOMiAAUWkCKgAIu@KgAWaBGk@CSCQAO@KEEEEMQsA}BOYmAwB]q@CE]o@CES]qBoDyBgEe@}@GMIK[_@k@i@yAuAk@i@{@u@uBmBGESSEEOMUSaCsBqCcCq@k@GESOgAcAi@e@sBaBkCkBa@[YUeAy@e@a@OOMOSWMSKSEMESAEeB{Gm@iBq@wBIS{@mCYgAMa@Kc@Qw@u@{Ca@_BeAkEKe@GWKc@iAqFGWAKuB_KI[gB}GEWG]_@cDM{@O{@IWGYQg@Qc@yAyCWg@We@qB}D}CmGm@}Au@_BQ[Yc@kAyAOUIKEMGOCQEUASI_CKeAE}@IgBKgBMyACOSaBiA{KCWIq@Gk@y@mIOgBAMAMAO?M@OBUDa@H[h@gCDSFUHSHSHOLQX_@Z]p@s@b@_@t@i@hA}@`@a@FGJQR[LWFUDOBQBSB]@OBm@HsA@]?YEs@Em@Ky@[cB]uAUmACMAE?EAG?E?G?G?O?G?E?C@EDWH[dCyH^kARo@BKBIJYbEgNn@{AR_@BIT[DIRWXY\\c@`@o@j@_A\\i@JO?AXc@FMd@w@JSh@aAFKLUXi@hAuBv@uAFKPWJOPYVc@^m@JQFMt@iA^g@h@y@HKNUHKNSz@qAlAaBbAsARUh@s@PUWWmC_CWSSSwCiCSQQQi@c@wAmAi@e@}@y@[c@i@c@iAaAOWIIMKBOBOBW@MF_@De@@MBKf@mBH]@IJ_@F_@TgADiADgAFB~@ZSbAWK",
-            "durationMin": 20,
-            "distanceM": 8077,
-            "mode": "subway",
-            "osrmMin": 9,
-            "corrected": true
-          }
-        },
-        {
-          "id": "d14-6",
-          "time": "19:00",
-          "title": "Sushi Hashimoto omakase",
-          "description": "Book 4–6 weeks ahead.",
-          "category": "food",
-          "costPerPerson": 35000,
-          "currency": "JPY",
-          "lat": 35.673,
-          "lng": 139.7733,
-          "address": "Grandir Ginza East 1F, 1-8-2 Shintomi, Chuo-ku, Tokyo 104-0041",
-          "routeToNext": {
-            "format": "polyline",
-            "data": "ckvxEqnbtYWKICEhAUfAG^K^AHI\\g@lBCJALEd@G^ALCVLLX`@jAbAp@h@\\T`At@tAjAtAlARNPPpAjAfA~@TPRRVTzBpBXVNL]b@QRc@j@}ApBoA`Bs@fAGJORGJQVo@~@_@j@y@hAGJKPYd@Yb@EFOXKLQXYl@eB~CcBjCkAvBuExHc@hA[`AaBlFYTsAvECFITCHELu@vB}A|E[dAMd@K`@CX?TBN@LTdAZ~A^jBL`ALdAF~@@hB?z@?V?TAB?FADCFCDk@|@aB~AoAbAu@h@]Z{@z@QT[^KPINGNIVGV[xAI\\AJMb@CJGLIPKJOJOJeAj@kAl@mCpA_@ROH[Nk@X]N]J]Jk@JwANE?]NSBUBODQHGFGHGJGNEPEPATGxAAJAPAVInBE`AAL?\\A`@At@?l@?p@Bj@Bj@HfBBb@D`ABn@JlB?HBZDhA@V?d@@j@@h@?PAz@CzAAJ?JQrDGn@Gb@G^AFCJELITe@fAk@nAADGLMVGP[x@U|@}@xD]rACNIh@Gd@AHM~AM`BAJE`@Gb@I\\i@~Bw@hDCJIZI\\Uz@_@|As@`CADK^W`AU~@AJIXEVk@lDU|ACHGf@Ih@EVMbAGx@Cr@Ad@Br@HdBFrA@N@\\@R@XRtEPbEBX@^PrDPpC?JD`@LbADb@TzBPlCDrADtBElBQzB_AxGm@nDs@lCmDzJgBrDWj@M^K`@GZEXCXC`@@~ABX?RB\\@R@X@ZDj@FfAHz@PtANz@F^DRRpAL`AXfCLhAF^F`@J\\J^Nb@FPPj@UHUTmAJw@FeBLM@WBC@E@CDCDIZCFCFGBE@E@O?O@_@@e@BK@K?EBEDADAFAF?F@ZDxBFrB?LD`ABd@TxEB\\KZg@HyC`@cBV_@DQBDYJk@h@wCKEUGw@W",
-            "durationMin": 23,
-            "distanceM": 8937,
-            "mode": "subway",
-            "osrmMin": 11,
-            "corrected": true
-          }
-        },
-        {
-          "id": "d14-7",
-          "time": "22:00",
-          "title": "Bar Benfiddich · nightcap",
-          "description": "Hiroyasu Kayama's apothecary cocktail bar — World's 50 Best #18 (2025), Asia's top cocktail destination. He farms his own herbs in Chichibu, prepares drinks with mortar + pestle at the 17-seat counter. Absinthe specialist with original macerations. 5-min walk from Hyatt Regency back to hotel after. ⚠️ Reservations MANDATORY in 2025 — book via Tablecheck day-before 3-6pm Japan time, or BEFORE you fly via concierge. Closed Sundays (Dec 7 = Sat OK, Dec 8 = Sun OUT if scheduling on the wrong night). Walk-ins essentially impossible.",
-          "address": "9F, 1-13-7 Nishi-Shinjuku, Shinjuku-ku, Tokyo",
+          "id": "d14-musium",
+          "time": "20:00",
+          "title": "MUSIUM — the record vault bar",
           "category": "bar",
-          "costPerPerson": 6000,
-          "currency": "JPY",
-          "lat": 35.6929,
-          "lng": 139.6953
+          "lat": 35.662348,
+          "lng": 139.7338598,
+          "mapsQuery": "MUSIUM ミュージーアム 六本木",
+          "address": "Asahi Seimei Roppongi Bldg 1F, 5-2-4 Roppongi, Minato-ku",
+          "description": "Listening bar built like a vault: copper counter, walls of thousands of vinyl records and bottles, vintage speakers. Opens 20:00 (Mon–Sat, until 04:00). Around ¥3,000–6,000 each. Google 4.5.\n\nThen the Oedo line from Roppongi back to Shinjuku, about 9 min.",
+          "routeToNext": {
+            "format": "geojson",
+            "data": [
+              [
+                139.7338598,
+                35.662348
+              ],
+              [
+                139.7023757,
+                35.6897554
+              ]
+            ],
+            "durationMin": 12,
+            "mode": "subway"
+          }
+        },
+        {
+          "id": "d14-samurai",
+          "time": "21:40",
+          "title": "Nightcap — Jazz Bar Samurai (optional)",
+          "category": "bar",
+          "lat": 35.6897554,
+          "lng": 139.7023757,
+          "mapsQuery": "JAZZ BAR サムライ 新宿",
+          "address": "Mamoru Bldg 5F, 3-35-5 Shinjuku, Shinjuku-ku",
+          "description": "Shōwa-era jazz record bar stuffed with lucky-cat figurines — a fitting end to the cat-temple day. Records, not live music. Open 18:00–24:00, walk-in only, non-smoking, ¥1,000–2,000. Skip it and ride straight to Tochomae if you're done for the night.\n\n(Shinjuku Pit Inn has live jazz tonight — the Ludi Nomadi quartet, 19:30, ¥4,400 with a drink — but it overlaps dinner and MUSIUM.)\n\nHome: Oedo line Shinjuku → Tochomae, one stop, or a short taxi."
         }
       ],
       "routeFromHotel": {
-        "format": "polyline",
-        "data": "q}yxEgorsYq@LGIEc@AMBWtAU~AUfAQZENCbBYbBWLCLAx@MbAOvCe@h@I\\GCS_@iEE[CUFCFE|@o@VQo@iBa@mAGQIWMc@Uo@Ww@Sq@eAwDI[q@eCMa@CIMe@Sq@Me@Qi@GYMi@E_@Ge@_@iDMcAM{@G_@WcBSyAI{@Go@Ek@Ew@AMC[ASC]?SCm@?e@@a@Ba@Fa@H_@Je@Pe@Xq@jBoDdD}Jt@sCn@uDx@gGNoBFgBCmBWyFW_CEUE_@Ke@E_@OsBEk@OaDAQA_@KgCMyCKeC?OC[ASA]OmCEs@Cs@@k@@k@Bk@RsABKNgAFc@\\yB\\{BDWBOFYDUZmARs@DIJ_@fBwGBIH[H_@DOx@mD^_BBOF]Fe@D_@NmBL}A?IHm@Fe@DQDQj@_Cd@kBJc@Po@Tq@DGFQLWFOlAkC@EBGNa@FUDYFe@Dk@LuC@Q?SFeB@}@?w@?[AQAa@EuA?MAYSkDAc@A[AQKwBEk@Ak@Am@@aB?K?W@c@RyD?I@U@STkE@O@]NY\\BZ@z@Av@Gv@Kd@K`@I\\KVMd@UFEZOjBaAnAo@jCsAFEp@]ZQHCRKFCXEnEu@PC\\ERMdASvDq@XGHCTEPCTGLCTEh@IfFaAXGNCJCLGFKBE@E@EJWDQFQ`@TXNDBf@^b@b@`@b@lBnBV\\TXHLHLFLDLFPHTJd@H\\Jn@Lp@PzALdAFb@FXFXHTJXNVJNJLPTZ\\b@d@|BbCzBdChAhAtAnAxApAlAdAbBbBhAdAj@n@j@x@n@`Az@tAx@tA|AzCzAlDjBvEhBjEfBhEXr@|BrG",
-        "durationMin": 21,
-        "distanceM": 8672,
-        "mode": "subway",
-        "osrmMin": 10,
-        "corrected": true
+        "format": "geojson",
+        "data": [
+          [
+            139.69126,
+            35.6912457
+          ],
+          [
+            139.7026495,
+            35.6886667
+          ]
+        ],
+        "durationMin": 12,
+        "mode": "subway"
       },
       "routeToHotel": {
-        "format": "polyline",
-        "data": "_gzxEyhssYaBi@C?e@jC@DVJ^P@DCFENXNVJx@^PHLCAXBV\\bED^BTBX\\|DBZTCXE|@OtAUNRBLDd@EHOB[D",
-        "durationMin": 6,
-        "distanceM": 511,
-        "mode": "walk"
+        "format": "geojson",
+        "data": [
+          [
+            139.7023757,
+            35.6897554
+          ],
+          [
+            139.69126,
+            35.6912457
+          ]
+        ],
+        "durationMin": 10,
+        "mode": "subway"
       }
     },
     {
@@ -98055,49 +98332,12 @@
                 35.6726
               ],
               [
-                139.7068,
-                35.6692
+                139.6671,
+                35.6614
               ]
             ],
-            "durationMin": 25,
+            "durationMin": 35,
             "mode": "subway"
-          }
-        },
-        {
-          "id": "d15-3",
-          "time": "15:30",
-          "title": "Cat Street vintage cluster (Harajuku)",
-          "description": "Better fit-odds than Shimokita for tall/broader bodies — these are US-sourced. Walk Cat Street + side alleys: 2nd Street (consistent sizing), BerBerJin (Western Levi's including bigger waists), Komehyo Harajuku (used designer, accurate sizing), Atlantis Vintage (US/EU vintage). Skip Kinji/Pin Nap (small Japanese-only sizing).",
-          "address": "Cat Street, Jingumae, Shibuya City",
-          "category": "shop",
-          "lat": 35.6692,
-          "lng": 139.7068,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "osuxEonusYZNj@^j@\\]f@ODE@GH[ZMHHF`At@LH^TNJEJO`@{AfESl@O^e@pAELCLEVAH?H?H?JBLBJTt@Vr@DHHTZbAjApDLb@H^Hf@Fv@HbHDnE^dX@XBZDj@Hn@d@rCH`@Fb@d@rCDXD\\Bd@?f@Cd@MvAKpAKjAEbACnAATA`@?P?JSrIAZOvI?NKdF?LCt@C~@?JARAXUjOAZAVCdBObHAZExBE|DCnC?P?NExGAFATTEHA~@MTE^Gn@KPCPGDZPl@L`@BJZdA@HTr@^pAZjAPt@j@|AFNDHRb@N\\DJDFDDF?VA|@?H?`A?`AAHAPMBEJCZBd@HNDv@Tp@Pz@VXJNOFGDHJR`@HPF|@Vl@RJD~@ZAF[vAUf@ALx@tAXVB@ZFNBPB@JEf@@H@B",
-            "durationMin": 20,
-            "distanceM": 4424,
-            "mode": "subway",
-            "osrmMin": 9,
-            "corrected": true
-          }
-        },
-        {
-          "id": "d15-cam",
-          "time": "17:30",
-          "title": "Collect developed film — Kitamura Shinjuku West",
-          "description": "Directly en route: Cat Street/Harajuku → Shinjuku is ~5 min, and Shinjuku → Shimokitazawa is ~7 min, so this slots between the 15:30 Harajuku block and the 18:30 Shimokitazawa live-house block with no detour. Store closes 20:00. Bring the receipt.",
-          "category": "shop",
-          "lat": 35.6905,
-          "lng": 139.6976,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "qxyxEmsssYeBHQ@FrB?LD`AZAJ?bAEnAEJAF?dAEJ?XARARAL?jBIr@CJ?vAEX?d@JJZZbAPf@FP\\hAn@fBHTNXNZNXT\\h@x@d@r@RXpAlBb@p@h@v@DHn@bArBfDJNRXVd@n@jAxAjCxBrDtCfF|BdEjB`DrAdCd@bA\\v@\\z@f@|A~BrHtAvDv@rB`@fAPv@VnAZ|AlAjGBHt@`EjB|Ih@vC^pBh@dCvBpKJh@PCpAQdAOn@Ih@KTCPCfAOHAt@K`@GJAfAOp@MhAWrBi@BADAx@S~Bm@h@MPGREFCtA]^Kv@SlAYDADAPCPETEHA~@MTE^Gn@KPEPGDb@DL@DBLBFDNDN@BBFLb@Lb@BF?@Tr@\\pAXhAPn@BFVr@BHBHJVFLBFTd@LZFJDFDDB@B?NABA`A?J?~@?`A@JANMDEDEDAJ@L@d@JPDt@Rp@Px@VJBH@H?BAFGFEDHHRD@\\FPD|@Vl@RJD~@\\AD[vAYr@z@vAXVB@ZFNBPB@JEf@@H@B",
-            "durationMin": 20,
-            "distanceM": 5223,
-            "mode": "subway",
-            "osrmMin": 9,
-            "corrected": true
           }
         },
         {
