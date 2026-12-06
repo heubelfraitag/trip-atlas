@@ -98048,30 +98048,19 @@
           "lat": 35.6726,
           "lng": 139.766,
           "routeToNext": {
-            "format": "polyline",
-            "data": "mivxEq_atYeBkBGGEEaDkDEGGEu@w@{AaBGGReADQDUUUiAq@QKIEIE{@g@u@_@IGSKSKWMeAi@mAo@MIUMOI{@e@GCQKQIq@a@eCqAc@UOG]Q]Q[Q_@SeAk@QKm@_@w@_@IESKQKuAw@IEIEKGyAw@wAu@GEUKQKDOPJTLfB`ADOZaAVy@@C",
-            "durationMin": 18,
-            "distanceM": 1532,
-            "mode": "walk"
-          }
-        },
-        {
-          "id": "d15-2b",
-          "time": "14:00",
-          "title": "Pokemon Center DX Tokyo",
-          "description": "The flagship Pokemon Center — Nihombashi Takashimaya 5F, 5 min walk from Tokyo Station Yaesu side. Pokemon TCG, plushies, exclusive Tokyo-only merch. Cafe attached (reservation-only, may be booked). Browsing 60-90 min is enough.",
-          "address": "Nihombashi Takashimaya S.C. East Bldg 5F, 2-11-2 Nihombashi, Chuo-ku, Tokyo",
-          "category": "shopping",
-          "lat": 35.6815,
-          "lng": 139.774,
-          "routeToNext": {
-            "format": "polyline",
-            "data": "u`xxEurbtYPm@\\eA@GNHXNVNTJDBFBl@Z~@f@NHHD`Af@B@VNh@VHFZNB@VNFBd@VPJXPCJ_@jAGTm@nBCHOb@GPKXk@hB[bAIVGPGRELk@fBAZQf@AF?F@FBHlAvAjDnBPJ^RHDZRr@\\fCvALHZJTLC\\Ej@_@|CG`@WdBAJCVIl@Gb@M~@_@rCAJE\\G\\e@lDAFCTCVg@pDAJEXZHtD|@lEhA~Ct@TFTHVLBBPJXXPPW\\QTs@nAYr@qA`E_@nAKZsAvECFITCHELu@vB}A|E[dAMd@K`@CX?TBN@LTdAZ~A^jBL`ALdAF~@@hB?z@?V?TAB?FADCFCDk@|@aB~AoAbAu@h@]Z{@z@QT[^KPINGNIVGV[xAI\\AJAPALAHE~@AL?L@P?PBNBVD`@z@|HBPD\\Hv@nAhL@NJ|@D^BVTnDJ|C?hAJlC@TBTDRDLDLHNJPjAzAV`@R\\lAlCx@rAnAfCvC|FHPDFd@x@JR`BbDN\\Rj@FXDTJh@ZzCFh@Fb@H^FZNj@zAzFl@vChAjFBPBHnAhGHd@FTLf@\\rAFXv@~Ct@|CZpAJb@J\\Nj@J^z@fCJXt@bCb@tATx@j@vBJb@ZjA@FFRFNPXVb@LLPN`BnAVR`@Z|ElDpCdCTRbCrBb@^|@t@b@`@|@x@DBZXBBI^O`@sCvHADO^m@bBm@dB{AfEe@pAADc@lAg@vAwAzDq@lBKVGLM^EJOIDMN_@j@cBMIaAo@k@]k@_@[O",
-            "durationMin": 20,
-            "distanceM": 8119,
-            "mode": "subway",
-            "osrmMin": 9,
-            "corrected": true
+            "format": "geojson",
+            "data": [
+              [
+                139.766,
+                35.6726
+              ],
+              [
+                139.7068,
+                35.6692
+              ]
+            ],
+            "durationMin": 25,
+            "mode": "subway"
           }
         },
         {
