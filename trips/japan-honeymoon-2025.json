@@ -100214,12 +100214,14 @@
           "seats": "39H (Madison) · 39K (Brian)"
         }
       ],
+      "checkIn": "Online with ANA, not Air Canada. Opens 11:35 AM Tue, Dec 8 and closes 10:20 AM Wed, Dec 9 (Tokyo time). Choose “e-Ticket number” and use the ticket numbers on your private page.",
+      "checkInUrl": "https://aswbe-i.ana.co.jp/international_asw/pages/webcheckin/checkin_search_input.xhtml?CONNECTION_KIND=JPN&amp=&LANG=en",
       "phone": "Air Canada 1-888-247-2262",
       "manageUrl": "https://www.aircanada.com/ca/en/aco/home/app.html#/retrieve",
       "warnings": [
         "Haneda TERMINAL 2, not Terminal 3 (per Air Canada's Nov 22 itinerary).",
         "You land at JFK Terminal 7 — not Newark, where you left from. Don't leave a car at Newark.",
-        "Flown by ANA but booked through Air Canada. If ANA's check-in asks for its own reservation number, find it under Manage Booking on aircanada.com or ask at the ANA counter.",
+        "Flown by ANA but booked through Air Canada. Check in with ANA using your e-ticket numbers (on the private page); Air Canada's booking reference may not work there. If the site can't find you, check in at the ANA counter in Terminal 2.",
         "Itinerary: hotel checkout 07:30, Limousine Bus 08:00, at Haneda Terminal 2 by 09:00."
       ]
     }

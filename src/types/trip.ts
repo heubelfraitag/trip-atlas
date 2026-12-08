@@ -292,6 +292,8 @@ export interface FlightBooking {
   segments: FlightSegment[];
   baggage?: string;
   checkIn?: string;
+  /** The operating airline's online check-in page. */
+  checkInUrl?: string;
   phone?: string;
   manageUrl?: string;
   confirmationLocation?: string;

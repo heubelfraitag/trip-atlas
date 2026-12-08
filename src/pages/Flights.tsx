@@ -101,7 +101,23 @@ function FlightCard({ booking, privateUrl }: { booking: FlightBooking; privateUr
           <Row label="Tickets">{booking.ticketNumbers.join(' · ')}</Row>
         )}
         {booking.baggage && <Row label="Baggage">{booking.baggage}</Row>}
-        {booking.checkIn && <Row label="Check-in">{booking.checkIn}</Row>}
+        {(booking.checkIn || booking.checkInUrl) && (
+          <Row label="Check-in">
+            <span className="flex flex-col gap-1">
+              {booking.checkIn && <span>{booking.checkIn}</span>}
+              {booking.checkInUrl && (
+                <a
+                  href={booking.checkInUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-vermillion"
+                >
+                  Check in online ↗
+                </a>
+              )}
+            </span>
+          </Row>
+        )}
         {booking.phone && (
           <Row label="Phone">
             <a href={`tel:${booking.phone.replace(/[^+\d]/g, '')}`} className="text-vermillion">
